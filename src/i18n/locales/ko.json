@@ -16,6 +16,7 @@
   "theme": {
     "label": "테마",
     "system": "자동",
+    "systemHint": "기기 설정에 맞춤",
     "light": "라이트",
     "dark": "다크"
   },

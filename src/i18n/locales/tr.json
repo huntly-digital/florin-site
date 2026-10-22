@@ -16,6 +16,7 @@
   "theme": {
     "label": "Tema",
     "system": "Otomatik",
+    "systemHint": "Cihaz ayarına göre",
     "light": "Açık",
     "dark": "Koyu"
   },

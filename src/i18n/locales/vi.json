@@ -16,6 +16,7 @@
   "theme": {
     "label": "Giao diện",
     "system": "Tự động",
+    "systemHint": "Theo thiết bị",
     "light": "Sáng",
     "dark": "Tối"
   },

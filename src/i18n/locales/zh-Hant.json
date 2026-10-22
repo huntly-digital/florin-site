@@ -16,6 +16,7 @@
   "theme": {
     "label": "主題",
     "system": "自動",
+    "systemHint": "跟隨裝置設定",
     "light": "淺色",
     "dark": "深色"
   },

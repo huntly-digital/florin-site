@@ -16,6 +16,7 @@
   "theme": {
     "label": "Motyw",
     "system": "Auto",
+    "systemHint": "Jak na urządzeniu",
     "light": "Jasny",
     "dark": "Ciemny"
   },

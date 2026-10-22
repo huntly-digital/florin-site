@@ -16,6 +16,7 @@
   "theme": {
     "label": "テーマ",
     "system": "自動",
+    "systemHint": "デバイスの設定に合わせる",
     "light": "ライト",
     "dark": "ダーク"
   },

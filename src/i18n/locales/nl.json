@@ -16,6 +16,7 @@
   "theme": {
     "label": "Weergave",
     "system": "Auto",
+    "systemHint": "Zoals op je apparaat",
     "light": "Licht",
     "dark": "Donker"
   },

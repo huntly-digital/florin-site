@@ -16,6 +16,7 @@
   "theme": {
     "label": "Aspetto",
     "system": "Auto",
+    "systemHint": "Come sul tuo dispositivo",
     "light": "Chiaro",
     "dark": "Scuro"
   },
