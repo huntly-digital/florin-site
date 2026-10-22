@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Florin — przelicznik walut na iPhone’a i iPada",
-    "description": "Spokojny i precyzyjny przelicznik walut. Jedna kwota od razu we wszystkich Twoich walutach, prawdziwy kalkulator, kryptowaluty i metale szlachetne — a do tego działa offline."
+    "description": "Wpisz kwotę raz i zobacz ją we wszystkich walutach, które Cię interesują. Florin naprawdę liczy, zna kryptowaluty i złoto, a w samolocie też działa."
   },
   "nav": {
     "home": "Strona główna",
-    "guide": "Przewodnik",
+    "guide": "Poradnik",
     "support": "Pomoc",
     "privacy": "Prywatność",
     "terms": "Warunki",
@@ -13,231 +13,237 @@
     "menu": "Menu",
     "language": "Język"
   },
+  "theme": {
+    "label": "Motyw",
+    "system": "Auto",
+    "light": "Jasny",
+    "dark": "Ciemny"
+  },
   "appStore": {
     "badgeTop": "Pobierz z",
     "badgeBottom": "App Store"
   },
   "hero": {
     "eyebrow": "Przelicznik walut na iPhone’a i iPada",
-    "title": "Jedna kwota.\nKażda waluta.",
-    "lede": "Florin pokazuje jedną kwotę jednocześnie we wszystkich Twoich walutach. Wpisuj ją w prawdziwym kalkulatorze, dodawaj kryptowaluty i metale szlachetne i przeliczaj dalej, nawet gdy jesteś offline.",
-    "note": "Za darmo · Bez konta · Bez reklam · Działa offline"
+    "title": "Jedna kwota.\nWszystkie waluty.",
+    "lede": "Wpisz cenę raz i od razu zobacz ją we wszystkich swoich walutach. Florin działa offline, porządnie liczy i nie pomyli bitcoina ze złotem.",
+    "note": "Za darmo. Bez konta. Bez reklam."
   },
   "features": {
-    "title": "Spokojny, precyzyjny, prywatny",
-    "lede": "Wszystko, co powinien umieć przelicznik walut — i nic ponadto.",
+    "title": "Kiedy trzeba szybko policzyć",
+    "lede": "Przy straganie na targu, na stronie z noclegami, w połowie dzielenia rachunku. Florin otwiera się szybko i nie wchodzi Ci w drogę.",
     "items": [
       {
-        "title": "Wszystkie waluty na jednym ekranie",
-        "text": "Stuknij dowolny wiersz i wpisz kwotę — pozostałe waluty przeliczą się natychmiast. Dodawaj, usuwaj i zmieniaj kolejność wierszy pod wyjazd, pensję albo oszczędności."
+        "title": "Wszystkie waluty naraz",
+        "text": "Stuknij wiersz i zacznij pisać. Pozostałe wiersze przeliczają się na bieżąco. Zostaw tylko te waluty, których naprawdę używasz, i poukładaj je tak, jak Ci wygodnie."
       },
       {
-        "title": "Kalkulator, który działa jak kalkulator",
-        "text": "Dodawaj, odejmuj, mnóż i dziel bezpośrednio w polu kwoty — z zachowaniem kolejności działań. Podziel rachunek, dolicz napiwek i przelicz wynik."
+        "title": "Rachunki prosto w kwocie",
+        "text": "Trzy noce po 89 euro plus 12 euro opłaty miejscowej? Wpisz 89 × 3 + 12 i odczytaj wynik w dolarach. Florin najpierw mnoży, a potem dodaje, jak każdy porządny kalkulator."
       },
       {
-        "title": "Działa offline",
-        "text": "Kursy są zapisane na urządzeniu, więc Florin otwiera się i przelicza bez połączenia — w samolocie, za granicą, wszędzie. Mały wskaźnik zawsze pokazuje, jak świeże są kursy."
+        "title": "Brak zasięgu? Żaden problem",
+        "text": "Kursy są zapisane w telefonie, więc Florin działa w trybie samolotowym, na promie i z wyłączonym roamingiem. Mały napis u góry podpowie, jak stare są kursy."
       },
       {
-        "title": "Kryptowaluty i metale szlachetne",
-        "text": "Ponad 40 walut, Bitcoin, Ethereum i inne popularne kryptowaluty, a także złoto, srebro, platyna i pallad — za uncję trojańską, gram lub kilogram."
+        "title": "Krypto i metale też",
+        "text": "Ponad 40 walut, a do tego Bitcoin, Ethereum i inne popularne kryptowaluty. Złoto, srebro, platyna i pallad za uncję trojańską, gram albo kilogram."
       },
       {
-        "title": "Ty wybierasz źródło",
-        "text": "Zdecyduj, skąd pochodzą kursy — osobno dla walut, kryptowalut i metali: od oficjalnych kursów Europejskiego Banku Centralnego po bieżące ceny kryptowalut."
+        "title": "Ty wybierasz, komu ufać",
+        "text": "Kursy pochodzą z darmowych, publicznych źródeł, a Ty decydujesz, z którego, osobno dla walut, kryptowalut i metali. Europejski Bank Centralny dla euro, giełda na żywo dla bitcoina: jak wolisz."
       },
       {
-        "title": "Dopasuj do siebie",
-        "text": "Cztery motywy, pięć kolorów akcentu i cztery czcionki liczb. Twój format liczb, Twój format kopiowania, a do tego dźwięk klawiszy i haptyka — jeśli lubisz."
+        "title": "Po Twojemu",
+        "text": "Cztery motywy, pięć kolorów akcentu i cztery czcionki do liczb. Ustaw format liczb, który znasz od zawsze, wybierz wygląd kopiowanego tekstu i włącz albo wyłącz klikanie klawiszy."
       }
     ]
   },
   "gallery": {
-    "title": "Z bliska",
+    "title": "Rzuć okiem",
     "captions": [
-      "Jedna kwota, każda waluta",
-      "Prawdziwy kalkulator w środku",
-      "Także kryptowaluty i metale szlachetne"
+      "Jedna kwota, wszystkie waluty",
+      "Rachunki prosto w kwocie",
+      "Krypto i metale też"
     ]
   },
   "sources": {
-    "title": "Ty wybierasz, skąd są kursy",
-    "lede": "Florin łączy się z każdym źródłem bezpośrednio — nie ma po drodze żadnego serwera Florin. Wybierz źródło dla każdego rodzaju aktywów w Ustawieniach → Źródła kursów.",
+    "title": "Skąd biorą się kursy",
+    "lede": "Florin łączy się z każdym źródłem bezpośrednio. Po drodze nie ma żadnego serwera Florin, więc nikt, łącznie z nami, nie widzi, co przeliczasz. Źródło zmienisz w każdej chwili w Ustawieniach → Źródła kursów.",
     "kinds": {
       "fiat": "Waluty",
       "crypto": "Kryptowaluty",
       "metal": "Metale"
     },
     "frequency": {
-      "daily": "Aktualizacja codziennie",
+      "daily": "Aktualizacja raz dziennie",
       "twiceDaily": "Aktualizacja dwa razy dziennie",
       "live": "Na żywo"
     },
     "default": "Domyślne",
-    "note": "Wszystkie źródła są darmowe i nie wymagają konta. Kursy mają charakter wyłącznie informacyjny i mogą się różnić od kursów oferowanych przez Twój bank lub kantor."
+    "note": "Wszystkie źródła są darmowe i żadne nie wymaga konta. To kursy referencyjne: bank, karta albo kantor doliczą swoją marżę."
   },
   "privacyTeaser": {
-    "title": "Prywatność od podstaw",
-    "text": "Bez konta, bez reklam, bez analityki, bez śledzenia. Twoje waluty i ustawienia nigdy nie opuszczają urządzenia.",
+    "title": "Nie chcemy Twoich danych",
+    "text": "Bez konta, bez reklam, bez analityki. Twoje waluty i ustawienia zostają na urządzeniu i nigdy ich nie widzimy.",
     "link": "Przeczytaj politykę prywatności"
   },
   "cta": {
-    "title": "Przeliczaj wszystko, wszędzie",
-    "text": "Za darmo w App Store na iPhone’a i iPada."
+    "title": "Zabierz Florin w następną podróż",
+    "text": "Florin pobierzesz za darmo z App Store na iPhone’a i iPada."
   },
   "guide": {
-    "title": "Przewodnik",
-    "lede": "Wszystko, co potrafi Florin, w kilka minut.",
+    "title": "Jak korzystać z Florin",
+    "lede": "Krótka wycieczka. Większość i tak załapiesz w minutę.",
     "sections": [
       {
-        "title": "Pierwsze kroki",
+        "title": "Pierwsze uruchomienie",
         "body": [
-          "Przy pierwszym uruchomieniu Florin proponuje walutę główną na podstawie Twojego regionu i pyta, jakich jeszcze walut potrzebujesz. Wszystko możesz później zmienić.",
-          "Kursy dla całego katalogu są już na urządzeniu, więc Florin działa od pierwszego uruchomienia — nawet offline."
+          "Florin zgaduje Twoją główną walutę na podstawie regionu i pyta, jakich jeszcze potrzebujesz. Wybierz teraz kilka, a zmienić je możesz w każdej chwili.",
+          "Aplikacja ma wbudowany pełny zestaw kursów, więc działa od pierwszej sekundy, nawet jeśli instalujesz ją w samolocie."
         ]
       },
       {
         "title": "Przeliczanie",
         "body": [
-          "Stuknij wiersz, aby go aktywować, i wpisz kwotę na klawiaturze. Każdy inny wiersz pokazuje tę samą kwotę w swojej walucie.",
-          "Stuknij inny wiersz, aby zmienić aktywną walutę — kwota zostanie przeniesiona."
+          "Stuknij wiersz, żeby był aktywny, i pisz na klawiaturze. Każdy inny wiersz pokaże tę samą kwotę w swojej walucie.",
+          "Żeby się przełączyć, stuknij inny wiersz. Kwota przeskoczy tam od razu przeliczona."
         ]
       },
       {
         "title": "Kalkulator",
         "body": [
-          "Używaj + − × ÷ bezpośrednio w kwocie. Florin zachowuje zwykłą kolejność działań, tak jak Kalkulator w iOS: 100 + 20 × 3 to 160.",
-          "Aktywny wiersz pokazuje wyrażenie i jego wynik; pozostałe wiersze przeliczają wynik."
+          "Używaj + − × ÷ prosto w kwocie. Florin trzyma się zwykłej kolejności działań, więc 100 + 20 × 3 daje 160, a nie 360.",
+          "W aktywnym wierszu widzisz to, co wpisujesz, i wynik. Pozostałe wiersze przeliczają wynik."
         ]
       },
       {
-        "title": "Dodawanie, usuwanie i zmiana kolejności",
+        "title": "Dodawanie i układanie walut",
         "body": [
-          "Stuknij +, aby dodać walutę: szukaj po kodzie lub nazwie w dowolnym języku — „dolar” wszędzie znajdzie USD.",
-          "Przesuń wiersz w lewo, aby go usunąć. Dotknij wiersza i przytrzymaj, a następnie przeciągnij, aby zmienić kolejność. Ostatniej waluty nie można usunąć."
+          "Stuknij +, żeby dodać walutę. Szukać możesz po kodzie albo po nazwie w dowolnym języku, więc „dolar” znajdzie USD, gdziekolwiek jesteś.",
+          "Przesuń wiersz w lewo, żeby go usunąć, albo przytrzymaj go i przeciągnij w inne miejsce. Florin zawsze zostawia co najmniej jedną walutę."
         ]
       },
       {
-        "title": "Kursy i wskaźnik aktualności",
+        "title": "Jak świeże są kursy?",
         "body": [
-          "Wskaźnik u góry pokazuje, kiedy kursy były ostatnio aktualizowane. Florin odświeża je automatycznie, gdy jest otwarty i w tle; stuknij wskaźnik, aby odświeżyć od razu.",
-          "Jeśli źródło nie obsługuje danej waluty, w jej wierszu widać „—”. Wybierz inne źródło dla tego rodzaju aktywów w Ustawieniach → Źródła kursów."
+          "Napis u góry pokazuje, kiedy kursy były ostatnio aktualizowane. Florin odświeża je sam, gdy jest otwarty, a od czasu do czasu także w tle. Stuknij napis, żeby odświeżyć od razu.",
+          "Jeśli w wierszu widać „—”, wybrane źródło nie ma tej waluty. Wybierz inne w Ustawieniach → Źródła kursów."
         ]
       },
       {
         "title": "Kopiowanie",
         "body": [
-          "Przycisk kopiowania umieszcza wszystkie wiersze w schowku. W Ustawieniach → Format kopiowania wybierz układ — wyrównany tekst, kolumny, zwykły tekst lub CSV — oraz pola do uwzględnienia: flaga, kod, nazwa, kwota."
+          "Przycisk kopiowania wrzuca wszystkie wiersze do schowka, gotowe do wklejenia w wiadomość albo arkusz. W Ustawieniach → Format kopiowania wybierzesz tekst wyrównany, kolumny, zwykły tekst albo CSV, a także pola: flaga, kod, nazwa, kwota."
         ]
       },
       {
-        "title": "Po swojemu",
+        "title": "Ustawienia, do których warto zajrzeć",
         "body": [
-          "Ustawienia → Motyw i czcionka: cztery motywy, pięć kolorów akcentu i cztery czcionki liczb.",
-          "Ustawienia → Format liczb: 1,234.56, 1 234,56, 1.234,56 i inne. Ustawienia → Jednostki: uncje trojańskie, gramy lub kilogramy dla metali. Ustawienia → Dźwięk i haptyka: dźwięk klawiszy i wibracje."
+          "Motyw i czcionka: cztery motywy, pięć kolorów akcentu, cztery czcionki do liczb.",
+          "Format liczb: 1,234.56, 1 234,56, 1.234,56 i kilka innych. Jednostki: uncje trojańskie, gramy albo kilogramy dla metali. Dźwięk i haptyka: klikanie klawiszy i wibracje."
         ]
       },
       {
         "title": "Język",
         "body": [
-          "Florin używa języka urządzenia. Aby używać innego języka tylko w Florin, otwórz na iPhonie aplikację Ustawienia → Aplikacje → Florin → Język."
+          "Florin mówi w tym samym języku co Twój iPhone. Jeśli chcesz mieć inny język tylko w aplikacji Florin, otwórz aplikację Ustawienia → Aplikacje → Florin → Język."
         ]
       },
       {
-        "title": "Skróty klawiszowe na iPadzie i Macu",
+        "title": "Klawiatura na iPadzie i Macu",
         "body": [
-          "Wpisuj cyfry oraz + − * / na klawiaturze sprzętowej, Delete usuwa, ⌘C kopiuje wszystkie wiersze, a Esc zamyka stronę ustawień."
+          "Na fizycznej klawiaturze wpiszesz cyfry i + − * /, klawiszem Delete skasujesz znak, ⌘C skopiuje wszystkie wiersze, a Esc zamknie stronę ustawień."
         ]
       }
     ]
   },
   "support": {
     "title": "Pomoc",
-    "lede": "Znalazłeś błąd, brakuje Ci waluty albo masz pomysł? Napisz do nas — czytamy każdą wiadomość.",
-    "emailCta": "Napisz do pomocy",
+    "lede": "Coś nie działa, brakuje jakiejś waluty albo masz pomysł, o którym powinniśmy usłyszeć? Po prostu napisz. Każdego maila czytamy sami.",
+    "emailCta": "Napisz do nas",
     "response": "Zwykle odpowiadamy w ciągu dwóch dni roboczych.",
-    "include": "Warto podać urządzenie, wersję iOS i wersję Florin (Ustawienia → na samym dole strony).",
-    "faqTitle": "Najczęstsze pytania",
+    "include": "Jeśli to błąd, podaj urządzenie, wersję iOS i wersję Florin (znajdziesz ją na samym dole Ustawień). Oszczędzi nam to jednej rundy dopytywania.",
+    "faqTitle": "O co najczęściej pytacie",
     "faq": [
       {
         "q": "Czy Florin działa bez internetu?",
-        "a": "Tak. Kursy są zapisane na urządzeniu, więc Florin otwiera się i przelicza offline. Gdy znów będziesz online, odświeży je automatycznie."
+        "a": "Tak. Kursy są zapisane na urządzeniu, więc przeliczysz nawet w trybie samolotowym. Gdy tylko wrócisz do sieci, Florin je zaktualizuje."
       },
       {
-        "q": "Jak świeże są kursy?",
-        "a": "To zależy od wybranego źródła: źródła walut, takie jak Europejski Bank Centralny, aktualizują się raz dziennie, a źródła kryptowalut — na żywo. Wskaźnik u góry zawsze pokazuje wiek Twoich kursów."
+        "q": "Jak często aktualizują się kursy?",
+        "a": "To zależy od źródła. Kursy banków centralnych, na przykład EBC, zmieniają się raz na dzień roboczy. Źródła kryptowalut podają kursy na żywo. Napis u góry zawsze pokazuje, jak stare są Twoje kursy."
       },
       {
         "q": "Dlaczego przy walucie widać „—”?",
-        "a": "Wybrane źródło nie obsługuje tej waluty. Wybierz inne źródło w Ustawieniach → Źródła kursów."
+        "a": "Wybrane źródło jej nie obsługuje. Spróbuj innego w Ustawieniach → Źródła kursów."
       },
       {
-        "q": "Dlaczego kurs różni się od kursu w moim banku?",
-        "a": "Florin pokazuje rynkowe kursy referencyjne. Banki, karty i kantory doliczają własną marżę i opłaty, więc kurs, który otrzymasz, zwykle będzie inny."
+        "q": "Dlaczego kurs nie zgadza się z tym w moim banku?",
+        "a": "Florin pokazuje rynkowe kursy referencyjne. Banki, karty i kantory doliczają marżę, a czasem też prowizję, więc ostatecznie zapłacisz trochę inną kwotę."
       },
       {
-        "q": "Czy Florin jest darmowy?",
-        "a": "Tak. Florin jest darmowy, bez reklam i bez konta."
+        "q": "Czy to naprawdę za darmo?",
+        "a": "Tak. Bez reklam, bez konta i bez okresu próbnego, który kiedyś się skończy."
       },
       {
         "q": "Czy zbieracie jakieś dane?",
-        "a": "Nie. Florin nie ma analityki, reklam ani śledzenia. Wszystko zostaje na Twoim urządzeniu. Szczegóły znajdziesz w polityce prywatności."
+        "a": "Nie. W aplikacji Florin nie ma analityki ani śledzenia, a z urządzenia nie wychodzi nic poza zapytaniami o kursy. Szczegóły znajdziesz w polityce prywatności."
       },
       {
-        "q": "Czy mogę używać Florin na iPadzie?",
-        "a": "Tak. Na iPadzie klawiatura jest zawsze obok walut, a kwoty możesz też wpisywać na klawiaturze sprzętowej."
+        "q": "Czy działa na iPadzie?",
+        "a": "Tak. Na iPadzie klawiatura numeryczna jest obok listy, a pisać możesz też na fizycznej klawiaturze."
       },
       {
         "q": "Jak zmienić język?",
-        "a": "Florin używa języka urządzenia. Aby wybrać język tylko dla Florin, otwórz Ustawienia → Aplikacje → Florin → Język."
+        "a": "Florin używa języka Twojego iPhone’a. Jeśli chcesz mieć inny tylko w aplikacji Florin, wejdź w Ustawienia → Aplikacje → Florin → Język."
       },
       {
-        "q": "Brakuje potrzebnej mi waluty. Co mogę zrobić?",
-        "a": "Napisz do nas, jakiej waluty lub kryptowaluty potrzebujesz — nowe dodajemy na podstawie próśb."
+        "q": "Nie ma waluty, której potrzebuję.",
+        "a": "Napisz, o którą chodzi. Dodajemy waluty i kryptowaluty według tego, o co prosicie."
       }
     ]
   },
   "privacy": {
     "title": "Polityka prywatności",
     "updated": "Ostatnia aktualizacja: {date}",
-    "intro": "Aplikację Florin Currency („aplikacja”) tworzy Huntly Digital. Nie zbieramy, nie przechowujemy ani nie udostępniamy żadnych danych osobowych.",
+    "intro": "Florin Currency („aplikacja”) tworzy Huntly Digital. W skrócie: nie zbieramy, nie przechowujemy i nie udostępniamy żadnych danych osobowych. Dalej wyjaśniamy, co to oznacza w praktyce.",
     "sections": [
       {
-        "title": "Dane na Twoim urządzeniu",
+        "title": "Co zostaje na Twoim urządzeniu",
         "body": [
-          "Twoje waluty, ustawienia i zapisane kursy wymiany są przechowywane wyłącznie na Twoim urządzeniu. Nie mamy serwerów ani dostępu do tych danych. Usunięcie aplikacji usuwa je."
+          "Twoje waluty, ustawienia i zapisane kursy są przechowywane wyłącznie na Twoim urządzeniu. Nie prowadzimy żadnych serwerów dla aplikacji i nie widzimy tych danych. Gdy usuniesz aplikację, znikną razem z nią."
         ]
       },
       {
-        "title": "Kursy wymiany",
+        "title": "Kursy walut",
         "body": [
-          "Aby zaktualizować kursy, aplikacja pobiera je bezpośrednio z publicznych źródeł kursów wybranych przez Ciebie w Ustawieniach → Źródła kursów (domyślnie ExchangeRate-API, Coinbase i Fawaz Currency API). Te zapytania zawierają wyłącznie kody walut.",
-          "Jak każde zapytanie internetowe, ujawniają one danemu źródłu Twój adres IP; obowiązują jego własne zasady prywatności."
+          "Aby zaktualizować kursy, aplikacja łączy się bezpośrednio z publicznymi źródłami kursów wybranymi w Ustawieniach → Źródła kursów (domyślnie są to ExchangeRate-API, Coinbase i Fawaz Currency API). Zapytania zawierają kody walut i nic więcej.",
+          "Jak każde zapytanie w internecie, ujawniają one Twój adres IP źródłu, do którego trafiają. Obowiązuje wtedy polityka prywatności tego źródła."
         ]
       },
       {
         "title": "Bez śledzenia",
         "body": [
-          "Aplikacja nie zawiera kodu analitycznego, reklamowego ani śledzącego, ani żadnych zewnętrznych SDK. Nie korzysta z Twojej lokalizacji, kontaktów, zdjęć ani żadnych innych danych osobowych."
+          "W aplikacji nie ma kodu analitycznego, reklamowego ani śledzącego, nie ma też SDK firm trzecich. Aplikacja nie korzysta z Twojej lokalizacji, kontaktów, zdjęć ani żadnych innych informacji osobistych."
         ]
       },
       {
-        "title": "Kontakt z nami",
+        "title": "Jeśli do nas napiszesz",
         "body": [
-          "Jeśli napiszesz do nas e-mail, użyjemy Twojej wiadomości i adresu wyłącznie po to, aby Ci odpowiedzieć. Nikomu ich nie udostępniamy."
+          "Twojej wiadomości i adresu e-mail używamy wyłącznie po to, żeby Ci odpowiedzieć, i nikomu ich nie przekazujemy."
         ]
       },
       {
         "title": "Dzieci",
         "body": [
-          "Aplikacja jest odpowiednia dla osób w każdym wieku i nie zbiera danych od nikogo."
+          "Aplikacja nadaje się dla osób w każdym wieku i nie zbiera danych od nikogo, również od dzieci."
         ]
       },
       {
         "title": "Zmiany",
         "body": [
-          "Jeśli ta polityka się zmieni, nowa wersja zostanie opublikowana na tej stronie z nową datą."
+          "Jeśli zmienimy tę politykę, opublikujemy tu nową wersję z nową datą."
         ]
       },
       {
@@ -251,59 +257,59 @@
   "terms": {
     "title": "Warunki korzystania",
     "updated": "Ostatnia aktualizacja: {date}",
-    "intro": "Niniejsze warunki dotyczą aplikacji Florin Currency („aplikacja”) od Huntly Digital. Aplikacja jest Ci udostępniana na licencji zgodnie ze Standardową umową licencyjną użytkownika końcowego aplikacji licencjonowanej Apple; niniejsze warunki dodają kilka punktów dotyczących wyłącznie Florin.",
+    "intro": "Te warunki dotyczą aplikacji Florin Currency („aplikacja”) od Huntly Digital. Licencja na aplikację jest udzielana na podstawie standardowej umowy licencyjnej Apple z użytkownikiem końcowym (Standard Licensed Application EULA); poniższe punkty dotyczą konkretnie Florin.",
     "sections": [
       {
-        "title": "Wyłącznie w celach informacyjnych",
+        "title": "Kursy mają charakter informacyjny",
         "body": [
-          "Kursy wymiany w aplikacji pochodzą ze źródeł zewnętrznych i są podawane wyłącznie w celach informacyjnych. Mogą być opóźnione, niekompletne lub niedokładne i nie stanowią oferty kupna ani sprzedaży jakiejkolwiek waluty lub aktywa.",
-          "Aplikacja nie udziela porad finansowych, inwestycyjnych ani podatkowych. Przed podjęciem decyzji finansowych sprawdź kursy w swoim banku lub u dostawcy usług wymiany."
+          "Kursy walut w aplikacji pochodzą ze źródeł zewnętrznych i służą wyłącznie do celów informacyjnych. Mogą być opóźnione, niepełne lub błędne i nie stanowią oferty kupna ani sprzedaży jakiejkolwiek waluty czy aktywa.",
+          "Florin nie udziela porad finansowych, inwestycyjnych ani podatkowych. Zanim podejmiesz decyzję finansową, sprawdź kurs w swoim banku albo u dostawcy usług wymiany walut."
         ]
       },
       {
         "title": "Źródła zewnętrzne",
         "body": [
-          "Źródła kursów są prowadzone przez podmioty zewnętrzne na ich własnych warunkach. Nie mamy wpływu na ich dostępność ani dokładność, a każde źródło może w dowolnym momencie przestać działać lub się zmienić."
+          "Źródła kursów prowadzą inne firmy na własnych warunkach. Nie mamy wpływu na ich dostępność ani dokładność, a każde z nich może się zmienić lub przestać działać w dowolnym momencie."
         ]
       },
       {
         "title": "Brak gwarancji",
         "body": [
-          "Aplikacja jest udostępniana „w stanie, w jakim jest”, bez jakichkolwiek gwarancji, w zakresie dozwolonym przez prawo."
+          "Aplikacja jest udostępniana w stanie „takim, jaki jest”, bez jakichkolwiek gwarancji, w zakresie dozwolonym przez prawo."
         ]
       },
       {
         "title": "Ograniczenie odpowiedzialności",
         "body": [
-          "W zakresie dozwolonym przez prawo Huntly Digital nie ponosi odpowiedzialności za jakiekolwiek straty wynikające z korzystania z aplikacji lub z pokazywanych w niej kursów."
+          "W zakresie dozwolonym przez prawo Huntly Digital nie ponosi odpowiedzialności za jakiekolwiek straty wynikające z korzystania z aplikacji lub wyświetlanych w niej kursów."
         ]
       },
       {
         "title": "Zmiany",
         "body": [
-          "Możemy aktualizować niniejsze warunki. Nowa wersja zostanie opublikowana na tej stronie z nową datą."
+          "Możemy aktualizować te warunki. Nowa wersja pojawi się na tej stronie z nową datą."
         ]
       },
       {
         "title": "Kontakt",
         "body": [
-          "Pytania dotyczące niniejszych warunków: {email}."
+          "Pytania dotyczące tych warunków: {email}."
         ]
       }
     ]
   },
   "footer": {
-    "tagline": "Spokojny i precyzyjny przelicznik walut.",
-    "product": "Produkt",
+    "tagline": "Przelicznik walut, który robi jedną rzecz i robi ją dobrze.",
+    "product": "Aplikacja",
     "legal": "Informacje prawne",
     "contact": "Kontakt",
     "eula": "Standardowa umowa licencyjna Apple (EULA)",
-    "madeBy": "Stworzone przez Huntly Digital",
+    "madeBy": "Tworzy Huntly Digital",
     "rights": "© 2026 Huntly Digital. Apple, logo Apple, iPhone i iPad są znakami towarowymi Apple Inc."
   },
   "notFound": {
-    "title": "Nie znaleziono strony",
-    "text": "Strona, której szukasz, nie istnieje.",
+    "title": "Nic tu nie ma",
+    "text": "Ta strona nie istnieje albo została przeniesiona.",
     "back": "Wróć na stronę główną"
   }
 }

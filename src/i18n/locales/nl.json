@@ -1,17 +1,23 @@
 {
   "meta": {
-    "title": "Florin – Valutaomrekenaar voor iPhone en iPad",
-    "description": "Een rustige, nauwkeurige valutaomrekenaar. Eén bedrag in al je valuta, een echte rekenmachine, crypto en edelmetalen – en hij werkt ook offline."
+    "title": "Florin — valutaomrekenaar voor iPhone en iPad",
+    "description": "Typ een bedrag één keer en zie het in alle valuta die jij belangrijk vindt. Florin rekent echt, kent crypto en goud, en werkt gewoon door in het vliegtuig."
   },
   "nav": {
-    "home": "Start",
+    "home": "Home",
     "guide": "Handleiding",
-    "support": "Ondersteuning",
-    "privacy": "Privacybeleid",
+    "support": "Support",
+    "privacy": "Privacy",
     "terms": "Voorwaarden",
     "download": "Downloaden",
     "menu": "Menu",
     "language": "Taal"
+  },
+  "theme": {
+    "label": "Weergave",
+    "system": "Auto",
+    "light": "Licht",
+    "dark": "Donker"
   },
   "appStore": {
     "badgeTop": "Download in de",
@@ -20,224 +26,224 @@
   "hero": {
     "eyebrow": "Valutaomrekenaar voor iPhone en iPad",
     "title": "Eén bedrag.\nAlle valuta.",
-    "lede": "Florin toont één bedrag in al je valuta tegelijk. Typ met een echte rekenmachine, voeg crypto en edelmetalen toe en reken gewoon door als je offline bent.",
-    "note": "Gratis · Geen account · Geen advertenties · Werkt offline"
+    "lede": "Typ een prijs één keer in en zie hem meteen in al je valuta tegelijk. Florin werkt offline, rekent zoals het hoort en haalt bitcoin en goud niet door elkaar.",
+    "note": "Gratis. Geen account. Geen reclame."
   },
   "features": {
-    "title": "Rustig, nauwkeurig en privé",
-    "lede": "Alles wat een valutaomrekenaar moet doen – en niets wat hij niet hoort te doen.",
+    "title": "Voor als je even snel wilt weten wat iets kost",
+    "lede": "Bij een marktkraam, op een boekingssite, halverwege het verdelen van de rekening. Florin staat zo voor je klaar en loopt je niet voor de voeten.",
     "items": [
       {
-        "title": "Al je valuta op één scherm",
-        "text": "Tik op een rij en typ – alle andere valuta worden meteen bijgewerkt. Voeg rijen toe, verwijder ze of zet ze in een andere volgorde, voor je reizen, je salaris of je spaargeld."
+        "title": "Alle valuta tegelijk",
+        "text": "Tik op een regel en begin te typen. De andere regels rekenen gewoon mee. Houd alleen de valuta die je echt gebruikt en sleep ze in de volgorde die voor jou logisch is."
       },
       {
-        "title": "Een rekenmachine die echt rekent",
-        "text": "Optellen, aftrekken, vermenigvuldigen en delen, direct in het bedrag, met de juiste volgorde van bewerkingen. Rekening splitsen, fooi erbij, resultaat omrekenen."
+        "title": "Rekenen in het bedrag zelf",
+        "text": "Drie nachten van 89 euro plus 12 euro toeristenbelasting? Typ 89 × 3 + 12 en lees het antwoord af in dollars. Florin kent Meneer Van Dale: eerst vermenigvuldigen, dan optellen. Zoals elke fatsoenlijke rekenmachine."
       },
       {
-        "title": "Werkt offline",
-        "text": "Koersen worden op je apparaat bewaard, dus Florin opent en rekent om zonder verbinding – in het vliegtuig, in het buitenland, overal. Een kleine indicator laat altijd zien hoe actueel ze zijn."
+        "title": "Geen bereik? Geen probleem",
+        "text": "De koersen staan op je telefoon, dus Florin werkt in vliegtuigmodus, op de veerboot of met roaming uit. Een klein label bovenin laat zien hoe oud ze zijn."
       },
       {
-        "title": "Crypto en edelmetalen",
-        "text": "Meer dan 40 valuta, Bitcoin, Ethereum en andere topmunten, plus goud, zilver, platina en palladium – per troy ounce, gram of kilogram."
+        "title": "Ook crypto en metalen",
+        "text": "Meer dan 40 valuta, plus Bitcoin, Ethereum en andere populaire munten. Goud, zilver, platina en palladium per troy ounce, gram of kilogram."
       },
       {
-        "title": "Jij kiest de bron",
-        "text": "Kies waar de koersen vandaan komen, apart voor valuta, crypto en metalen – van officiële koersen van de Europese Centrale Bank tot live cryptoprijzen."
+        "title": "Kies zelf wie je vertrouwt",
+        "text": "De koersen komen uit gratis openbare bronnen en jij kiest welke, apart voor valuta, crypto en metalen. De Europese Centrale Bank voor de euro, een live beurs voor bitcoin: jij bepaalt het."
       },
       {
-        "title": "Helemaal van jou",
-        "text": "Vier thema's, vijf accentkleuren en vier lettertypen voor cijfers. Jouw getalnotatie, jouw kopieerformaat, toetsklikken en haptiek als je dat fijn vindt."
+        "title": "Helemaal naar jouw smaak",
+        "text": "Vier thema’s, vijf accentkleuren en vier fonts voor de cijfers. Gebruik de getalnotatie die je gewend bent, kies hoe gekopieerde tekst eruitziet en zet toetsgeluiden aan of uit."
       }
     ]
   },
   "gallery": {
-    "title": "Van dichtbij",
+    "title": "Even kijken",
     "captions": [
       "Eén bedrag, alle valuta",
-      "Met een echte rekenmachine",
-      "Ook crypto en edelmetalen"
+      "Rekenen in het bedrag zelf",
+      "Ook crypto en metalen"
     ]
   },
   "sources": {
-    "title": "Jij kiest waar de koersen vandaan komen",
-    "lede": "Florin vraagt elke bron rechtstreeks – er zit geen Florin-server tussen. Kies per soort bezitting een bron in Instellingen → Koersbronnen.",
+    "title": "Waar de koersen vandaan komen",
+    "lede": "Florin praat rechtstreeks met elke bron. Er zit geen Florin-server tussen, dus niemand ziet wat je omrekent, wij ook niet. Je wisselt van bron wanneer je wilt via Instellingen → Koersbronnen.",
     "kinds": {
       "fiat": "Valuta",
-      "crypto": "Cryptomunten",
+      "crypto": "Crypto",
       "metal": "Metalen"
     },
     "frequency": {
       "daily": "Dagelijks bijgewerkt",
       "twiceDaily": "Twee keer per dag bijgewerkt",
-      "live": "Live koersen"
+      "live": "Live"
     },
     "default": "Standaard",
-    "note": "Alle bronnen zijn gratis en vereisen geen account. Koersen zijn alleen ter informatie en kunnen afwijken van de koersen die je bank of wisselkantoor hanteert."
+    "note": "Alle bronnen zijn gratis en geen enkele vraagt om een account. Het gaat om referentiekoersen: je bank, je kaart of het wisselkantoor rekent er nog een eigen marge bovenop."
   },
   "privacyTeaser": {
-    "title": "Privacy voorop",
-    "text": "Geen account, geen advertenties, geen analyse, geen tracking. Je valuta en instellingen verlaten nooit je apparaat.",
+    "title": "Wij hoeven je gegevens niet",
+    "text": "Geen account, geen reclame, geen analytics. Je valuta en instellingen blijven op je apparaat en wij krijgen ze nooit te zien.",
     "link": "Lees het privacybeleid"
   },
   "cta": {
-    "title": "Reken alles om, overal",
-    "text": "Gratis in de App Store voor iPhone en iPad."
+    "title": "Neem Florin mee op je volgende reis",
+    "text": "Florin is gratis in de App Store, voor iPhone en iPad."
   },
   "guide": {
-    "title": "Handleiding",
-    "lede": "Alles wat Florin kan, in een paar minuten.",
+    "title": "Zo gebruik je Florin",
+    "lede": "Een korte rondleiding. Het meeste heb je binnen een minuut toch al door.",
     "sections": [
       {
-        "title": "Aan de slag",
+        "title": "De eerste keer",
         "body": [
-          "Bij de eerste start stelt Florin je thuisvaluta voor op basis van je regio en vraagt welke andere valuta je nodig hebt. Je kunt alles later nog wijzigen.",
-          "De koersen voor de hele catalogus staan al op je apparaat, dus Florin werkt vanaf de allereerste start – ook offline."
+          "Florin raadt je thuisvaluta aan de hand van je regio en vraagt welke je nog meer nodig hebt. Kies er nu een paar. Je kunt ze altijd nog aanpassen.",
+          "De app heeft al een volledige set koersen aan boord. Hij werkt dus vanaf de allereerste seconde, ook als je hem in het vliegtuig installeert."
         ]
       },
       {
         "title": "Omrekenen",
         "body": [
-          "Tik op een rij om die actief te maken en typ het bedrag op het toetsenblok. Elke andere rij toont hetzelfde bedrag in zijn eigen valuta.",
-          "Tik op een andere rij om de actieve valuta te wisselen – het bedrag gaat mee."
+          "Tik op een regel om hem actief te maken en typ dan op het toetsenblok. Alle andere regels tonen hetzelfde bedrag in hun eigen valuta.",
+          "Tik op een andere regel om te wisselen. Het bedrag gaat mee, al omgerekend."
         ]
       },
       {
         "title": "De rekenmachine",
         "body": [
-          "Gebruik + − × ÷ direct in het bedrag. Florin volgt de gebruikelijke volgorde van bewerkingen, net als de Rekenmachine van iOS: 100 + 20 × 3 is 160.",
-          "De actieve rij toont de berekening en de uitkomst; de andere rijen rekenen de uitkomst om."
+          "Gebruik + − × ÷ direct in het bedrag. Florin houdt zich aan de gewone volgorde van bewerkingen, dus 100 + 20 × 3 geeft 160, niet 360.",
+          "De actieve regel laat zien wat je hebt getypt en wat de uitkomst is. De andere regels rekenen de uitkomst om."
         ]
       },
       {
-        "title": "Toevoegen, verwijderen en ordenen",
+        "title": "Valuta toevoegen en ordenen",
         "body": [
-          "Tik op + om een valuta toe te voegen: zoek op code of naam in elke taal – “dollar” vindt overal USD.",
-          "Veeg een rij naar links om hem te verwijderen. Houd een rij ingedrukt en sleep om de volgorde te wijzigen. De laatste valuta kan niet worden verwijderd."
+          "Tik op + om er een toe te voegen. Je kunt zoeken op code of op naam, in elke taal, dus ‘dollar’ vindt USD, waar je ook bent.",
+          "Veeg een regel naar links om hem weg te halen, of houd hem vast en sleep hem naar een andere plek. Florin houdt altijd minstens één valuta over."
         ]
       },
       {
-        "title": "Koersen en de actualiteitsindicator",
+        "title": "Hoe vers zijn de koersen?",
         "body": [
-          "De indicator bovenaan laat zien wanneer de koersen voor het laatst zijn bijgewerkt. Florin ververst ze automatisch terwijl de app open is en op de achtergrond; tik op de indicator om meteen te verversen.",
-          "Als een bron een valuta niet dekt, toont de rij “—”. Kies een andere bron voor die soort bezitting in Instellingen → Koersbronnen."
+          "Het label bovenin laat zien wanneer de koersen voor het laatst zijn bijgewerkt. Zolang Florin open is, ververst de app ze zelf, en af en toe ook op de achtergrond. Tik op het label om meteen te verversen.",
+          "Staat er ‘—’ in een regel, dan heeft de gekozen bron die valuta niet. Kies een andere in Instellingen → Koersbronnen."
         ]
       },
       {
         "title": "Kopiëren",
         "body": [
-          "De kopieerknop zet alle rijen op het klembord. In Instellingen → Kopieerformaat kies je de opmaak – uitgelijnde tekst, kolommen, platte tekst of CSV – en welke velden je wilt opnemen: vlag, code, naam, bedrag."
+          "De kopieerknop zet alle regels op het klembord, klaar om te plakken in een bericht of spreadsheet. In Instellingen → Kopieerformaat kies je uit uitgelijnde tekst, kolommen, platte tekst of CSV, en bepaal je welke velden meegaan: vlag, code, naam, bedrag."
         ]
       },
       {
-        "title": "Maak hem helemaal van jou",
+        "title": "Instellingen die de moeite waard zijn",
         "body": [
-          "Instellingen → Thema en font: vier thema's, vijf accentkleuren en vier lettertypen voor cijfers.",
-          "Instellingen → Getalnotatie: 1,234.56, 1 234,56, 1.234,56 en meer. Instellingen → Eenheden: troy ounces, grammen of kilogrammen voor metalen. Instellingen → Geluid en haptiek: toetsklikken en trillen."
+          "Thema en font: vier thema’s, vijf accentkleuren, vier fonts voor de cijfers.",
+          "Getalnotatie: 1,234.56, 1 234,56, 1.234,56 en nog een paar. Eenheden: troy ounce, gram of kilogram voor metalen. Geluid en haptiek: toetsgeluiden en trillingen."
         ]
       },
       {
         "title": "Taal",
         "body": [
-          "Florin volgt de taal van je apparaat. Wil je alleen voor Florin een andere taal, open dan de Instellingen-app op je iPhone → Apps → Florin → Taal."
+          "Florin spreekt dezelfde taal als je iPhone. Wil je alleen voor Florin een andere taal? Open de Instellingen-app → Apps → Florin → Taal."
         ]
       },
       {
-        "title": "Toetscombinaties op iPad en Mac",
+        "title": "Toetsenbord op iPad en Mac",
         "body": [
-          "Typ cijfers en + − * / op een hardwaretoetsenbord, gebruik Delete om te wissen, ⌘C om alle rijen te kopiëren en Esc om een instellingenpagina te sluiten."
+          "Met een fysiek toetsenbord typ je cijfers en + − * /, wis je met Delete, kopieer je met ⌘C alle regels en sluit je met Esc een instellingenpagina."
         ]
       }
     ]
   },
   "support": {
-    "title": "Ondersteuning",
-    "lede": "Een bug gevonden, mis je een valuta of heb je een idee? Schrijf ons – we lezen elk bericht.",
-    "emailCta": "Mail de ondersteuning",
-    "response": "We reageren meestal binnen twee werkdagen.",
-    "include": "Het helpt als je je apparaat, iOS-versie en Florin-versie vermeldt (Instellingen → onderaan de pagina).",
-    "faqTitle": "Veelgestelde vragen",
+    "title": "Support",
+    "lede": "Iets stuk, mis je een valuta of heb je een idee dat we moeten horen? Mail ons gewoon. We lezen elke mail zelf.",
+    "emailCta": "Mail ons",
+    "response": "Meestal reageren we binnen twee werkdagen.",
+    "include": "Gaat het om een bug? Zet er dan je apparaat, je iOS-versie en je Florin-versie bij (die staat onderaan in Instellingen). Dat scheelt een rondje heen en weer mailen.",
+    "faqTitle": "Vragen die we vaak krijgen",
     "faq": [
       {
         "q": "Werkt Florin zonder internet?",
-        "a": "Ja. Koersen worden op je apparaat bewaard, dus Florin opent en rekent om, ook offline. Zodra je weer online bent, worden ze automatisch ververst."
+        "a": "Ja. De koersen staan op je apparaat, dus je kunt gewoon omrekenen in vliegtuigmodus. Zodra je weer online bent, werkt Florin ze bij."
       },
       {
-        "q": "Hoe actueel zijn de koersen?",
-        "a": "Dat hangt af van de bron die je kiest: valutabronnen zoals de Europese Centrale Bank worden één keer per dag bijgewerkt, cryptobronnen zijn live. De indicator bovenaan laat altijd zien hoe oud je koersen zijn."
+        "q": "Hoe vaak worden de koersen bijgewerkt?",
+        "a": "Dat hangt af van de bron. Koersen van centrale banken, zoals die van de ECB, veranderen één keer per werkdag. Cryptobronnen zijn live. Het label bovenin laat altijd zien hoe oud je koersen zijn."
       },
       {
-        "q": "Waarom toont een valuta “—”?",
-        "a": "De gekozen bron dekt die valuta niet. Kies een andere bron in Instellingen → Koersbronnen."
+        "q": "Waarom staat er ‘—’ bij een valuta?",
+        "a": "De bron die je hebt gekozen heeft die valuta niet. Probeer een andere in Instellingen → Koersbronnen."
       },
       {
-        "q": "Waarom wijkt de koers af van die van mijn bank?",
-        "a": "Florin toont referentiekoersen van de markt. Banken, kaartaanbieders en wisselkantoren rekenen hun eigen marge en kosten, dus de koers die jij krijgt wijkt meestal af."
+        "q": "Waarom klopt de koers niet met die van mijn bank?",
+        "a": "Florin toont referentiekoersen van de markt. Banken, kaarten en wisselkantoren rekenen daar een marge en soms ook kosten bovenop. Wat je echt betaalt, wijkt dus een beetje af."
       },
       {
-        "q": "Is Florin gratis?",
-        "a": "Ja. Florin is gratis, zonder advertenties en zonder account."
+        "q": "Is het echt gratis?",
+        "a": "Ja. Geen reclame, geen account, geen proefperiode die afloopt."
       },
       {
         "q": "Verzamelen jullie gegevens?",
-        "a": "Nee. Florin bevat geen analyse, geen advertenties en geen tracking. Alles blijft op je apparaat. Lees het privacybeleid voor de details."
+        "a": "Nee. Er zit geen analytics of tracking in Florin, en er gaat niets van je apparaat af behalve verzoeken om koersen. In het privacybeleid lees je de details."
       },
       {
-        "q": "Kan ik Florin op de iPad gebruiken?",
-        "a": "Ja. Op de iPad blijft het toetsenblok naast je valuta staan en kun je typen op een hardwaretoetsenbord."
+        "q": "Werkt het op de iPad?",
+        "a": "Ja. Op de iPad staat het toetsenblok naast je lijst, en je kunt typen op een fysiek toetsenbord."
       },
       {
-        "q": "Hoe wijzig ik de taal?",
-        "a": "Florin volgt de taal van je apparaat. Wil je alleen voor Florin een taal kiezen, open dan Instellingen → Apps → Florin → Taal."
+        "q": "Hoe verander ik de taal?",
+        "a": "Florin volgt de taal van je iPhone. Wil je alleen voor Florin een andere taal, ga dan naar Instellingen → Apps → Florin → Taal."
       },
       {
-        "q": "Ik mis een valuta. Wat kan ik doen?",
-        "a": "Laat ons weten welke valuta of munt je nodig hebt – we voegen nieuwe toe op basis van verzoeken."
+        "q": "De valuta die ik nodig heb, staat er niet bij.",
+        "a": "Laat ons weten welke. We voegen valuta en munten toe op basis van wat mensen vragen."
       }
     ]
   },
   "privacy": {
     "title": "Privacybeleid",
     "updated": "Laatst bijgewerkt: {date}",
-    "intro": "Florin Currency (“de app”) wordt gemaakt door Huntly Digital. We verzamelen, bewaren en delen geen persoonsgegevens.",
+    "intro": "Florin Currency (‘de app’) is gemaakt door Huntly Digital. In het kort: we verzamelen, bewaren en delen geen persoonsgegevens. Op de rest van deze pagina lees je wat dat in de praktijk betekent.",
     "sections": [
       {
-        "title": "Gegevens op je apparaat",
+        "title": "Wat op je apparaat blijft",
         "body": [
-          "Je valuta, instellingen en tijdelijk opgeslagen wisselkoersen worden alleen op je apparaat bewaard. We hebben geen servers en geen toegang tot deze gegevens. Als je de app verwijdert, worden ze gewist."
+          "Je valuta, instellingen en opgeslagen wisselkoersen worden alleen op je apparaat bewaard. We hebben geen servers voor de app en kunnen deze gegevens niet zien. Verwijder je de app, dan zijn ze weg."
         ]
       },
       {
         "title": "Wisselkoersen",
         "body": [
-          "Om koersen bij te werken, vraagt de app ze rechtstreeks op bij de openbare koersbronnen die je kiest in Instellingen → Koersbronnen (standaard ExchangeRate-API, Coinbase en Fawaz Currency API). Deze verzoeken bevatten alleen valutacodes.",
-          "Zoals bij elk internetverzoek wordt daarbij je IP-adres zichtbaar voor die bron; hun eigen privacybeleid is van toepassing."
+          "Om de koersen bij te werken, neemt de app rechtstreeks contact op met de openbare koersbronnen die je in Instellingen → Koersbronnen hebt gekozen (standaard ExchangeRate-API, Coinbase en Fawaz Currency API). Die verzoeken bevatten valutacodes en verder niets.",
+          "Zoals elk verzoek op internet maken ze je IP-adres zichtbaar voor de bron die wordt aangesproken. Daarvoor geldt het privacybeleid van die bron."
         ]
       },
       {
         "title": "Geen tracking",
         "body": [
-          "De app bevat geen analyse-, advertentie- of trackingcode en geen SDK's van derden. Hij gebruikt je locatie, contacten, foto's of andere persoonlijke informatie niet."
+          "De app bevat geen code voor analytics, advertenties of tracking, en geen SDK’s van derden. De app gebruikt je locatie, contacten, foto’s of andere persoonlijke gegevens niet."
         ]
       },
       {
-        "title": "Als je contact met ons opneemt",
+        "title": "Als je ons mailt",
         "body": [
-          "Als je ons mailt, gebruiken we je bericht en adres alleen om je te antwoorden. We delen ze met niemand."
+          "We gebruiken je bericht en e-mailadres alleen om je te antwoorden, en we delen ze met niemand."
         ]
       },
       {
         "title": "Kinderen",
         "body": [
-          "De app is geschikt voor alle leeftijden en verzamelt van niemand gegevens."
+          "De app is geschikt voor alle leeftijden en verzamelt van niemand gegevens, ook niet van kinderen."
         ]
       },
       {
         "title": "Wijzigingen",
         "body": [
-          "Als dit beleid verandert, wordt de nieuwe versie met een nieuwe datum op deze pagina gepubliceerd."
+          "Als we dit beleid wijzigen, plaatsen we de nieuwe versie hier met een nieuwe datum."
         ]
       },
       {
@@ -251,37 +257,37 @@
   "terms": {
     "title": "Gebruiksvoorwaarden",
     "updated": "Laatst bijgewerkt: {date}",
-    "intro": "Deze voorwaarden gelden voor Florin Currency (“de app”) van Huntly Digital. De app wordt aan je in licentie gegeven onder de standaard licentieovereenkomst voor eindgebruikers van gelicentieerde apps van Apple; deze voorwaarden voegen daar enkele punten aan toe die specifiek voor Florin gelden.",
+    "intro": "Deze voorwaarden gelden voor Florin Currency (‘de app’) van Huntly Digital. Je krijgt de app in licentie onder Apples standaard licentieovereenkomst voor eindgebruikers (EULA). De punten hieronder gelden specifiek voor Florin.",
     "sections": [
       {
-        "title": "Alleen ter informatie",
+        "title": "Koersen zijn ter informatie",
         "body": [
-          "Wisselkoersen in de app zijn afkomstig van externe bronnen en worden alleen ter informatie verstrekt. Ze kunnen vertraagd, onvolledig of onjuist zijn en vormen geen aanbod om een valuta of bezitting te kopen of te verkopen.",
-          "De app geeft geen financieel, beleggings- of belastingadvies. Controleer koersen bij je bank of wisseldienst voordat je financiële beslissingen neemt."
+          "De wisselkoersen in de app komen van externe bronnen en zijn alleen bedoeld ter informatie. Ze kunnen vertraagd, onvolledig of onjuist zijn, en ze zijn geen aanbod om valuta of andere bezittingen te kopen of te verkopen.",
+          "Florin geeft geen financieel, beleggings- of belastingadvies. Controleer de koers bij je bank of wisselaar voordat je een financiële beslissing neemt."
         ]
       },
       {
         "title": "Externe bronnen",
         "body": [
-          "Koersbronnen worden beheerd door derden onder hun eigen voorwaarden. We hebben geen invloed op hun beschikbaarheid of nauwkeurigheid, en een bron kan op elk moment stoppen of veranderen."
+          "Koersbronnen worden beheerd door andere bedrijven, onder hun eigen voorwaarden. Wij hebben geen invloed op hun beschikbaarheid of juistheid, en elke bron kan op elk moment veranderen of ermee ophouden."
         ]
       },
       {
         "title": "Geen garantie",
         "body": [
-          "De app wordt geleverd “zoals hij is”, zonder enige garantie, voor zover de wet dat toestaat."
+          "De app wordt geleverd ‘zoals hij is’, zonder enige vorm van garantie, voor zover de wet dat toestaat."
         ]
       },
       {
         "title": "Beperking van aansprakelijkheid",
         "body": [
-          "Voor zover de wet dat toestaat, is Huntly Digital niet aansprakelijk voor enig verlies dat voortvloeit uit het gebruik van de app of van de koersen die de app toont."
+          "Voor zover de wet dat toestaat, is Huntly Digital niet aansprakelijk voor enig verlies dat voortvloeit uit het gebruik van de app of de koersen die de app toont."
         ]
       },
       {
         "title": "Wijzigingen",
         "body": [
-          "We kunnen deze voorwaarden bijwerken. De nieuwe versie wordt met een nieuwe datum op deze pagina gepubliceerd."
+          "We kunnen deze voorwaarden aanpassen. De nieuwe versie verschijnt op deze pagina met een nieuwe datum."
         ]
       },
       {
@@ -293,17 +299,17 @@
     ]
   },
   "footer": {
-    "tagline": "Een rustige, nauwkeurige valutaomrekenaar.",
+    "tagline": "Een valutaomrekenaar die één ding doet, en dat goed.",
     "product": "Product",
     "legal": "Juridisch",
     "contact": "Contact",
     "eula": "Standaard-EULA van Apple",
-    "madeBy": "Met zorg gemaakt door Huntly Digital",
+    "madeBy": "Gemaakt door Huntly Digital",
     "rights": "© 2026 Huntly Digital. Apple, het Apple-logo, iPhone en iPad zijn handelsmerken van Apple Inc."
   },
   "notFound": {
-    "title": "Pagina niet gevonden",
-    "text": "De pagina die je zoekt bestaat niet.",
-    "back": "Terug naar start"
+    "title": "Hier is niets",
+    "text": "Deze pagina bestaat niet, of hij is verhuisd.",
+    "back": "Naar de homepage"
   }
 }

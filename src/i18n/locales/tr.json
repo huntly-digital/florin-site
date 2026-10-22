@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — iPhone ve iPad için Döviz Çevirici",
-    "description": "Sakin ve hassas bir döviz çevirici. Tek bir tutar tüm para birimlerinizde, gerçek bir hesap makinesi, kripto paralar ve değerli metaller — üstelik internet olmadan da çalışır."
+    "title": "Florin — iPhone ve iPad için döviz çevirici",
+    "description": "Tutarı bir kez yazın, ilgilendiğiniz tüm para birimlerinde görün. Florin gerçekten hesap yapar, kriptoyu ve altını da bilir, uçakta bile çalışır."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -13,6 +13,12 @@
     "menu": "Menü",
     "language": "Dil"
   },
+  "theme": {
+    "label": "Tema",
+    "system": "Otomatik",
+    "light": "Açık",
+    "dark": "Koyu"
+  },
   "appStore": {
     "badgeTop": "App Store'dan",
     "badgeBottom": "İndirin"
@@ -20,230 +26,230 @@
   "hero": {
     "eyebrow": "iPhone ve iPad için döviz çevirici",
     "title": "Tek tutar.\nTüm para birimleri.",
-    "lede": "Florin tek bir tutarı tüm para birimlerinizde aynı anda gösterir. Gerçek bir hesap makinesiyle yazın, kripto paraları ve değerli metalleri ekleyin, çevrimdışıyken de çevirmeye devam edin.",
-    "note": "Ücretsiz · Hesap gerekmez · Reklam yok · Çevrimdışı çalışır"
+    "lede": "Fiyatı bir kez yazın, tüm para birimlerinizde aynı anda görün. Florin internetsiz çalışır, hesabı doğru yapar ve bitcoin'i altınla karıştırmaz.",
+    "note": "Ücretsiz. Hesap yok. Reklam yok."
   },
   "features": {
-    "title": "Sakin, hassas ve gizli",
-    "lede": "Bir döviz çeviricinin yapması gereken her şey — fazlası değil.",
+    "title": "Bir rakama hemen ihtiyacınız olduğunda",
+    "lede": "Pazarda bir tezgâhın önünde, otel sitesinde ya da hesabı bölüşürken. Florin hemen açılır ve sizi oyalamaz.",
     "items": [
       {
-        "title": "Tüm para birimleriniz tek ekranda",
-        "text": "Herhangi bir satıra dokunup yazın — diğer tüm para birimleri anında güncellenir. Satırları seyahatinize, maaşınıza veya birikimlerinize göre ekleyin, kaldırın ve sıralayın."
+        "title": "Tüm para birimleri bir arada",
+        "text": "Bir satıra dokunun ve yazmaya başlayın. Diğer satırlar siz yazdıkça güncellenir. Yalnızca gerçekten kullandığınız para birimlerini tutun ve onları istediğiniz sıraya sürükleyin."
       },
       {
-        "title": "Gerçek bir hesap makinesi",
-        "text": "Toplama, çıkarma, çarpma ve bölmeyi doğrudan tutar alanında, doğru işlem önceliğiyle yapın. Hesabı bölüşün, bahşiş ekleyin, sonucu çevirin."
+        "title": "Hesap doğrudan tutarda",
+        "text": "Gecesi 89 euro olan üç gece, üstüne 12 euro konaklama vergisi mi? 89 × 3 + 12 yazın, sonucu dolar olarak görün. Florin, her düzgün hesap makinesi gibi önce çarpar, sonra toplar."
       },
       {
-        "title": "Çevrimdışı çalışır",
-        "text": "Kurlar aygıtınızda saklanır; bu sayede Florin bağlantı olmadan da açılır ve çevirir — uçakta, yurt dışında, her yerde. Küçük bir gösterge kurların ne kadar güncel olduğunu her zaman gösterir."
+        "title": "Çekmiyor mu? Dert değil",
+        "text": "Kurlar telefonunuzda saklanır, bu yüzden Florin uçak modunda, vapurda ya da roaming kapalıyken de çalışır. Üstteki küçük etiket kurların ne kadar eski olduğunu gösterir."
       },
       {
-        "title": "Kripto paralar ve değerli metaller",
-        "text": "40+ para birimi, Bitcoin, Ethereum ve diğer popüler kripto paralar; ayrıca altın, gümüş, platin ve paladyum — troy ons, gram veya kilogram başına."
+        "title": "Kripto ve metaller de var",
+        "text": "40'tan fazla para birimi, ayrıca Bitcoin, Ethereum ve diğer popüler kripto paralar. Altın, gümüş, platin ve paladyum; troy ons, gram ya da kilogram cinsinden."
       },
       {
-        "title": "Kaynağı siz seçin",
-        "text": "Kurların nereden geleceğini para birimleri, kripto paralar ve metaller için ayrı ayrı seçin — Avrupa Merkez Bankası'nın resmi kurlarından canlı kripto fiyatlarına kadar."
+        "title": "Kime güveneceğinizi siz seçin",
+        "text": "Kurlar ücretsiz, herkese açık kaynaklardan gelir. Hangisini kullanacağınızı para birimleri, kripto ve metaller için ayrı ayrı siz seçersiniz. Euro için Avrupa Merkez Bankası, bitcoin için canlı bir borsa: karar sizin."
       },
       {
-        "title": "Size göre",
-        "text": "Dört tema, beş vurgu rengi ve dört sayı fontu. Kendi sayı biçiminiz, kendi kopyalama biçiminiz; isterseniz tuş sesi ve dokunuş geri bildirimi."
+        "title": "Zevkinize göre ayarlayın",
+        "text": "Dört tema, beş vurgu rengi ve rakamlar için dört font. Alıştığınız sayı biçimini kullanın, kopyalanan metnin nasıl görüneceğini seçin, tuş seslerini açın ya da kapatın."
       }
     ]
   },
   "gallery": {
-    "title": "Daha yakından",
+    "title": "Bir göz atın",
     "captions": [
       "Tek tutar, tüm para birimleri",
-      "Yerleşik gerçek bir hesap makinesi",
-      "Kripto paralar ve değerli metaller de"
+      "Hesap doğrudan tutarda",
+      "Kripto ve metaller de var"
     ]
   },
   "sources": {
-    "title": "Kurların kaynağını siz seçin",
-    "lede": "Florin her kaynağa doğrudan bağlanır — arada bir Florin sunucusu yoktur. Her varlık türü için kaynağı Ayarlar → Kur Kaynakları bölümünden seçin.",
+    "title": "Kurlar nereden geliyor",
+    "lede": "Florin her kaynağa doğrudan bağlanır. Arada Florin'e ait bir sunucu yok, bu yüzden neyi çevirdiğinizi biz dahil kimse görmez. Kaynakları istediğiniz zaman Ayarlar → Kur Kaynakları bölümünden değiştirebilirsiniz.",
     "kinds": {
       "fiat": "Para birimleri",
       "crypto": "Kripto paralar",
       "metal": "Metaller"
     },
     "frequency": {
-      "daily": "Günlük güncellenir",
+      "daily": "Günde bir kez güncellenir",
       "twiceDaily": "Günde iki kez güncellenir",
       "live": "Canlı"
     },
     "default": "Varsayılan",
-    "note": "Tüm kaynaklar ücretsizdir ve hesap gerektirmez. Kurlar yalnızca bilgi amaçlıdır ve bankanızın veya döviz bürosunun sunduğu kurlardan farklı olabilir."
+    "note": "Tüm kaynaklar ücretsizdir ve hiçbiri hesap istemez. Bunlar referans kurlardır: bankanız, kartınız ya da döviz bürosu üstüne kendi marjını ekler."
   },
   "privacyTeaser": {
-    "title": "Önce gizlilik",
-    "text": "Hesap yok, reklam yok, analiz yok, takip yok. Para birimleriniz ve ayarlarınız aygıtınızdan asla çıkmaz.",
+    "title": "Verilerinizi istemiyoruz",
+    "text": "Hesap yok, reklam yok, analiz yok. Para birimleriniz ve ayarlarınız aygıtınızda kalır, biz onları hiçbir zaman görmeyiz.",
     "link": "Gizlilik politikasını okuyun"
   },
   "cta": {
-    "title": "Her şeyi, her yerde çevirin",
-    "text": "iPhone ve iPad için App Store'da ücretsiz."
+    "title": "Bir sonraki seyahatte yanınızda olsun",
+    "text": "Florin, iPhone ve iPad için App Store'da ücretsiz."
   },
   "guide": {
-    "title": "Kılavuz",
-    "lede": "Florin'in yapabildiği her şey, birkaç dakikada.",
+    "title": "Florin nasıl kullanılır",
+    "lede": "Kısa bir tur. Gerçi çoğunu bir dakikada kendiniz de çözersiniz.",
     "sections": [
       {
-        "title": "Başlarken",
+        "title": "İlk açılış",
         "body": [
-          "İlk açılışta Florin, bölgenize göre ana para biriminizi önerir ve başka hangi para birimlerine ihtiyacınız olduğunu sorar. Her şeyi daha sonra değiştirebilirsiniz.",
-          "Tüm kataloğun kurları aygıtınızda zaten hazırdır; bu sayede Florin daha ilk açılıştan itibaren çalışır — çevrimdışıyken bile."
+          "Florin bölgenize bakarak ana para biriminizi tahmin eder ve başka hangilerine ihtiyacınız olduğunu sorar. Şimdi birkaçını seçin, sonra dilediğiniz zaman değiştirebilirsiniz.",
+          "Uygulama tam bir kur setiyle birlikte gelir, yani ilk saniyeden çalışır. Uçakta yükleseniz bile."
         ]
       },
       {
         "title": "Çevirme",
         "body": [
-          "Bir satırı etkin yapmak için ona dokunun ve tutarı tuş takımında yazın. Diğer tüm satırlar aynı tutarı kendi para biriminde gösterir.",
-          "Etkin para birimini değiştirmek için başka bir satıra dokunun — tutar aktarılır."
+          "Bir satırı etkin yapmak için ona dokunun, sonra tuş takımıyla yazın. Diğer tüm satırlar aynı tutarı kendi para biriminde gösterir.",
+          "Başka bir satıra geçmek için ona dokunun. Tutar da çevrilmiş hâlde oraya taşınır."
         ]
       },
       {
         "title": "Hesap makinesi",
         "body": [
-          "+ − × ÷ işaretlerini doğrudan tutarın içinde kullanın. Florin, iOS Hesap Makinesi gibi alışılmış işlem önceliğine uyar: 100 + 20 × 3, 160 eder.",
-          "Etkin satır ifadeyi ve sonucunu gösterir; diğer satırlar sonucu çevirir."
+          "+ − × ÷ işaretlerini doğrudan tutarın içinde kullanın. Florin bilinen işlem sırasına uyar, yani 100 + 20 × 3 size 360 değil, 160 verir.",
+          "Etkin satırda hem yazdığınız işlem hem de sonucu görünür. Diğer satırlar sonucu çevirir."
         ]
       },
       {
-        "title": "Ekleme, kaldırma ve sıralama",
+        "title": "Para birimi ekleme ve sıralama",
         "body": [
-          "Para birimi eklemek için + simgesine dokunun: herhangi bir dilde koda veya ada göre arayın — “dolar” her yerde USD'yi bulur.",
-          "Bir satırı kaldırmak için sola kaydırın. Sıralamak için bir satıra dokunup basılı tutun, ardından sürükleyin. Son para birimi kaldırılamaz."
+          "Eklemek için + simgesine dokunun. Koda ya da herhangi bir dildeki ada göre arayabilirsiniz, yani nerede olursanız olun “dolar” yazınca USD çıkar.",
+          "Kaldırmak için satırı sola kaydırın, başka bir yere taşımak için basılı tutup sürükleyin. Florin her zaman en az bir para birimini listede tutar."
         ]
       },
       {
-        "title": "Kurlar ve güncellik göstergesi",
+        "title": "Kurlar ne kadar güncel?",
         "body": [
-          "Üstteki gösterge, kurların en son ne zaman güncellendiğini gösterir. Florin açıkken ve arka planda kurları otomatik olarak yeniler; hemen yenilemek için göstergeye dokunun.",
-          "Bir kaynak bir para birimini desteklemiyorsa o satırda “—” görünür. O varlık türü için Ayarlar → Kur Kaynakları bölümünden başka bir kaynak seçin."
+          "Üstteki etiket kurların en son ne zaman güncellendiğini gösterir. Florin kurları uygulama açıkken kendisi yeniler, arada bir de arka planda. Hemen yenilemek için etikete dokunun.",
+          "Bir satırda “—” görüyorsanız seçtiğiniz kaynakta o para birimi yok demektir. Ayarlar → Kur Kaynakları bölümünden başka bir kaynak seçin."
         ]
       },
       {
         "title": "Kopyalama",
         "body": [
-          "Kopyala düğmesi tüm satırları panoya kopyalar. Ayarlar → Kopyalama Biçimi bölümünde düzeni — hizalı metin, sütunlar, düz metin veya CSV — ve hangi alanların ekleneceğini seçin: bayrak, kod, ad, tutar."
+          "Kopyala düğmesi tüm satırları panoya alır, bir mesaja ya da tabloya yapıştırmaya hazır. Ayarlar → Kopyalama Biçimi bölümünde hizalı metin, sütunlar, düz metin ya da CSV arasından seçim yapabilir, alanları da belirleyebilirsiniz: bayrak, kod, ad, tutar."
         ]
       },
       {
-        "title": "Kendinize göre ayarlayın",
+        "title": "Göz atmaya değer ayarlar",
         "body": [
-          "Ayarlar → Tema ve Font: dört tema, beş vurgu rengi ve dört sayı fontu.",
-          "Ayarlar → Sayı Biçimi: 1,234.56, 1 234,56, 1.234,56 ve daha fazlası. Ayarlar → Birimler: metaller için troy ons, gram veya kilogram. Ayarlar → Ses ve Dokunuş: tuş sesi ve titreşim."
+          "Tema ve Font: dört tema, beş vurgu rengi, rakamlar için dört font.",
+          "Sayı Biçimi: 1,234.56, 1 234,56, 1.234,56 ve birkaç tane daha. Birimler: metaller için troy ons, gram ya da kilogram. Ses ve Dokunuş: tuş sesleri ve titreşim."
         ]
       },
       {
         "title": "Dil",
         "body": [
-          "Florin aygıtınızın dilini kullanır. Yalnızca Florin için farklı bir dil kullanmak isterseniz iPhone'daki Ayarlar uygulamasını açın → Uygulamalar → Florin → Dil."
+          "Florin, iPhone'unuz hangi dili konuşuyorsa onu konuşur. Yalnızca Florin için başka bir dil kullanmak isterseniz Ayarlar uygulaması → Uygulamalar → Florin → Dil bölümüne gidin."
         ]
       },
       {
-        "title": "iPad ve Mac'te klavye kısayolları",
+        "title": "iPad ve Mac'te klavye",
         "body": [
-          "Donanım klavyesinde rakamları ve + − * / işaretlerini yazın; silmek için Delete, tüm satırları kopyalamak için ⌘C, bir ayarlar sayfasını kapatmak için Esc tuşunu kullanın."
+          "Donanım klavyesiyle rakamları ve + − * / işaretlerini yazabilir, Delete ile silebilir, ⌘C ile tüm satırları kopyalayabilir, Esc ile bir ayar sayfasını kapatabilirsiniz."
         ]
       }
     ]
   },
   "support": {
     "title": "Destek",
-    "lede": "Bir hata mı buldunuz, bir para birimi mi eksik ya da bir fikriniz mi var? Bize yazın — her mesajı okuyoruz.",
-    "emailCta": "Destek ekibine e-posta gönderin",
-    "response": "Genellikle iki iş günü içinde yanıt veririz.",
-    "include": "Aygıtınızı, iOS sürümünü ve Florin sürümünü (Ayarlar → sayfanın en altı) belirtmeniz işimizi kolaylaştırır.",
-    "faqTitle": "Sık sorulan sorular",
+    "lede": "Bir şey mi bozuldu, bir para birimi mi eksik, yoksa duymamız gereken bir fikriniz mi var? Yazmanız yeterli. Her e-postayı kendimiz okuyoruz.",
+    "emailCta": "Bize yazın",
+    "response": "Genellikle iki iş günü içinde yanıt veriyoruz.",
+    "include": "Bir hataysa aygıtınızı, iOS sürümünü ve Florin sürümünü (Ayarlar'ın en altında yazar) belirtin. Böylece bir tur yazışmadan kurtuluruz.",
+    "faqTitle": "Sık sorulanlar",
     "faq": [
       {
         "q": "Florin internet olmadan çalışır mı?",
-        "a": "Evet. Kurlar aygıtınızda saklanır; bu sayede Florin çevrimdışıyken de açılır ve çevirir. Yeniden çevrimiçi olduğunuzda kurları otomatik olarak yeniler."
+        "a": "Evet. Kurlar aygıtınızda saklanır, yani uçak modunda da çevirebilirsiniz. İnternete yeniden bağlandığınız anda Florin onları günceller."
       },
       {
-        "q": "Kurlar ne kadar güncel?",
-        "a": "Bu, seçtiğiniz kaynağa bağlıdır: Avrupa Merkez Bankası gibi para birimi kaynakları günde bir kez güncellenir, kripto kaynakları canlıdır. Üstteki gösterge kurlarınızın ne kadar eski olduğunu her zaman gösterir."
+        "q": "Kurlar ne sıklıkla güncellenir?",
+        "a": "Kaynağa bağlı. AMB gibi merkez bankalarının kurları her iş günü bir kez değişir. Kripto kaynakları canlıdır. Üstteki etiket kurlarınızın ne kadar eski olduğunu her zaman gösterir."
       },
       {
         "q": "Bir para biriminde neden “—” görünüyor?",
-        "a": "Seçilen kaynak o para birimini desteklemiyor. Ayarlar → Kur Kaynakları bölümünden başka bir kaynak seçin."
+        "a": "Seçtiğiniz kaynak o para birimini desteklemiyor. Ayarlar → Kur Kaynakları bölümünden başka bir kaynak deneyin."
       },
       {
-        "q": "Kur neden bankamınkinden farklı?",
-        "a": "Florin piyasa referans kurlarını gösterir. Bankalar, kartlar ve döviz büroları kendi marjlarını ve ücretlerini ekler; bu nedenle size uygulanan kur genellikle farklı olur."
+        "q": "Kur neden bankamınkiyle tutmuyor?",
+        "a": "Florin piyasadaki referans kurları gösterir. Bankalar, kartlar ve döviz büroları üstüne bir marj, bazen de komisyon ekler. Bu yüzden ödediğiniz tutar biraz farklı olur."
       },
       {
-        "q": "Florin ücretsiz mi?",
-        "a": "Evet. Florin ücretsizdir; reklam yoktur, hesap gerekmez."
+        "q": "Gerçekten ücretsiz mi?",
+        "a": "Evet. Reklam yok, hesap yok, bir gün bitecek deneme süresi de yok."
       },
       {
         "q": "Herhangi bir veri topluyor musunuz?",
-        "a": "Hayır. Florin'de analiz, reklam ve takip yoktur. Her şey aygıtınızda kalır. Ayrıntılar için gizlilik politikasına bakın."
+        "a": "Hayır. Florin'de analiz ya da izleme yok, kur istekleri dışında aygıtınızdan hiçbir şey çıkmaz. Ayrıntılar gizlilik politikasında."
       },
       {
-        "q": "Florin'i iPad'de kullanabilir miyim?",
-        "a": "Evet. iPad'de tuş takımı para birimlerinizin yanında durur ve donanım klavyesiyle de yazabilirsiniz."
+        "q": "iPad'de çalışıyor mu?",
+        "a": "Evet. iPad'de tuş takımı listenin yanında durur, ayrıca donanım klavyesiyle de yazabilirsiniz."
       },
       {
         "q": "Dili nasıl değiştiririm?",
-        "a": "Florin aygıtınızın dilini kullanır. Yalnızca Florin için bir dil seçmek isterseniz Ayarlar → Uygulamalar → Florin → Dil yolunu izleyin."
+        "a": "Florin, iPhone'unuzun dilini kullanır. Yalnızca Florin için başka bir dil seçmek isterseniz Ayarlar → Uygulamalar → Florin → Dil bölümüne gidin."
       },
       {
-        "q": "İhtiyacım olan bir para birimi eksik. Ne yapabilirim?",
-        "a": "Bize yazın ve hangi para birimine ya da kripto paraya ihtiyacınız olduğunu söyleyin — yenilerini gelen isteklere göre ekliyoruz."
+        "q": "İhtiyacım olan para birimi yok.",
+        "a": "Hangisi olduğunu bize yazın. Para birimlerini ve kripto paraları, kullanıcıların isteklerine göre ekliyoruz."
       }
     ]
   },
   "privacy": {
     "title": "Gizlilik Politikası",
     "updated": "Son güncelleme: {date}",
-    "intro": "Florin Currency (“uygulama”) Huntly Digital tarafından geliştirilmiştir. Hiçbir kişisel veriyi toplamıyor, saklamıyor veya paylaşmıyoruz.",
+    "intro": "Florin Currency (“uygulama”) Huntly Digital tarafından geliştirilmiştir. Kısacası: hiçbir kişisel veriyi toplamıyor, saklamıyor ya da paylaşmıyoruz. Bu sayfanın geri kalanı bunun pratikte ne anlama geldiğini anlatıyor.",
     "sections": [
       {
-        "title": "Aygıtınızdaki veriler",
+        "title": "Aygıtınızda kalanlar",
         "body": [
-          "Para birimleriniz, ayarlarınız ve önbelleğe alınmış döviz kurları yalnızca aygıtınızda saklanır. Sunucumuz yoktur ve bu verilere erişimimiz yoktur. Uygulamayı silmek bu verileri de kaldırır."
+          "Para birimleriniz, ayarlarınız ve kaydedilen döviz kurları yalnızca aygıtınızda saklanır. Uygulama için hiçbir sunucu çalıştırmıyoruz ve bu verileri göremeyiz. Uygulamayı silerseniz bunlar da silinir."
         ]
       },
       {
         "title": "Döviz kurları",
         "body": [
-          "Uygulama, kurları güncellemek için bunları Ayarlar → Kur Kaynakları bölümünde seçtiğiniz herkese açık kur kaynaklarından doğrudan ister (varsayılan olarak ExchangeRate-API, Coinbase ve Fawaz Currency API). Bu istekler yalnızca para birimi kodlarını içerir.",
-          "Her internet isteği gibi bu istekler de IP adresinizi ilgili kaynağa gösterir; kaynakların kendi gizlilik politikaları geçerlidir."
+          "Uygulama, kurları güncellemek için Ayarlar → Kur Kaynakları bölümünde seçtiğiniz herkese açık kur kaynaklarına doğrudan bağlanır (varsayılan olarak ExchangeRate-API, Coinbase ve Fawaz Currency API). Bu isteklerde para birimi kodlarından başka hiçbir şey yoktur.",
+          "İnternetteki her istek gibi bunlar da IP adresinizi istek yapılan kaynağa gösterir. O kaynağın kendi gizlilik politikası geçerlidir."
         ]
       },
       {
-        "title": "Takip yok",
+        "title": "İzleme yok",
         "body": [
-          "Uygulama hiçbir analiz, reklam veya takip kodu ya da üçüncü taraf SDK içermez. Konumunuzu, kişilerinizi, fotoğraflarınızı veya başka hiçbir kişisel bilginizi kullanmaz."
+          "Uygulamada analiz, reklam ya da izleme kodu yoktur, üçüncü taraf SDK'lar da yoktur. Uygulama konumunuzu, kişilerinizi, fotoğraflarınızı ya da başka herhangi bir kişisel bilginizi kullanmaz."
         ]
       },
       {
-        "title": "Bizimle iletişim",
+        "title": "Bize e-posta gönderirseniz",
         "body": [
-          "Bize e-posta gönderirseniz mesajınızı ve adresinizi yalnızca size yanıt vermek için kullanırız. Bunları kimseyle paylaşmayız."
+          "Mesajınızı ve e-posta adresinizi yalnızca size yanıt vermek için kullanırız ve kimseyle paylaşmayız."
         ]
       },
       {
         "title": "Çocuklar",
         "body": [
-          "Uygulama her yaşa uygundur ve hiç kimseden veri toplamaz."
+          "Uygulama her yaşa uygundur ve çocuklar dahil hiç kimseden veri toplamaz."
         ]
       },
       {
         "title": "Değişiklikler",
         "body": [
-          "Bu politika değişirse yeni sürüm, yeni bir tarihle bu sayfada yayımlanır."
+          "Bu politikayı değiştirirsek yeni sürümü yeni bir tarihle burada yayımlarız."
         ]
       },
       {
         "title": "İletişim",
         "body": [
-          "Gizlilikle ilgili sorular: {email}."
+          "Gizlilikle ilgili sorularınız için: {email}."
         ]
       }
     ]
@@ -251,59 +257,59 @@
   "terms": {
     "title": "Kullanım Koşulları",
     "updated": "Son güncelleme: {date}",
-    "intro": "Bu koşullar, Huntly Digital tarafından geliştirilen Florin Currency (“uygulama”) için geçerlidir. Uygulama size Apple'ın Standart Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi kapsamında lisanslanır; bu koşullar Florin'e özgü birkaç madde ekler.",
+    "intro": "Bu koşullar, Huntly Digital'in Florin Currency (“uygulama”) uygulaması için geçerlidir. Uygulama size Apple'ın Standart Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi kapsamında lisanslanır. Aşağıdaki maddeler Florin'e özgüdür.",
     "sections": [
       {
-        "title": "Yalnızca bilgi amaçlıdır",
+        "title": "Kurlar bilgi amaçlıdır",
         "body": [
-          "Uygulamadaki döviz kurları üçüncü taraf kaynaklardan gelir ve yalnızca bilgi amacıyla sunulur. Gecikmeli, eksik veya hatalı olabilirler ve herhangi bir para birimini veya varlığı alma ya da satma teklifi niteliği taşımazlar.",
-          "Uygulama finansal, yatırım veya vergi danışmanlığı sağlamaz. Finansal kararlar vermeden önce kurları bankanızla veya döviz hizmeti sağlayıcınızla kontrol edin."
+          "Uygulamadaki döviz kurları üçüncü taraf kaynaklardan gelir ve yalnızca bilgi amaçlıdır. Gecikmeli, eksik ya da hatalı olabilirler ve herhangi bir para birimini veya varlığı alma ya da satma teklifi değildirler.",
+          "Florin finansal, yatırım ya da vergi tavsiyesi vermez. Finansal bir karar vermeden önce kuru bankanızdan ya da döviz hizmeti aldığınız kurumdan teyit edin."
         ]
       },
       {
         "title": "Üçüncü taraf kaynaklar",
         "body": [
-          "Kur kaynakları, kendi koşulları çerçevesinde üçüncü taraflarca işletilir. Bunların erişilebilirliğini veya doğruluğunu kontrol etmeyiz ve bir kaynak herhangi bir zamanda çalışmayı durdurabilir veya değişebilir."
+          "Kur kaynakları başka şirketler tarafından, kendi koşullarıyla işletilir. Erişilebilir ya da doğru olup olmadıkları bizim kontrolümüzde değildir ve herhangi biri her an değişebilir veya çalışmayı bırakabilir."
         ]
       },
       {
-        "title": "Garanti verilmez",
+        "title": "Garanti yok",
         "body": [
-          "Uygulama, yasaların izin verdiği ölçüde, hiçbir türde garanti olmaksızın “olduğu gibi” sunulur."
+          "Uygulama, yasaların izin verdiği ölçüde, hiçbir türde garanti verilmeksizin “olduğu gibi” sunulur."
         ]
       },
       {
         "title": "Sorumluluğun sınırlandırılması",
         "body": [
-          "Yasaların izin verdiği ölçüde Huntly Digital, uygulamanın veya uygulamanın gösterdiği kurların kullanımından doğan hiçbir kayıptan sorumlu değildir."
+          "Yasaların izin verdiği ölçüde Huntly Digital, uygulamanın ya da gösterdiği kurların kullanımından doğan hiçbir kayıptan sorumlu değildir."
         ]
       },
       {
         "title": "Değişiklikler",
         "body": [
-          "Bu koşulları güncelleyebiliriz. Yeni sürüm, yeni bir tarihle bu sayfada yayımlanır."
+          "Bu koşulları güncelleyebiliriz. Yeni sürüm yeni bir tarihle bu sayfada yer alır."
         ]
       },
       {
         "title": "İletişim",
         "body": [
-          "Bu koşullarla ilgili sorular: {email}."
+          "Bu koşullarla ilgili sorularınız için: {email}."
         ]
       }
     ]
   },
   "footer": {
-    "tagline": "Sakin ve hassas bir döviz çevirici.",
+    "tagline": "Tek bir işi olan ve o işi iyi yapan bir döviz çevirici.",
     "product": "Ürün",
     "legal": "Yasal",
     "contact": "İletişim",
     "eula": "Apple Standart Son Kullanıcı Lisans Sözleşmesi",
-    "madeBy": "Huntly Digital tarafından tasarlandı",
+    "madeBy": "Huntly Digital yapımı",
     "rights": "© 2026 Huntly Digital. Apple, Apple logosu, iPhone ve iPad, Apple Inc.'in ticari markalarıdır."
   },
   "notFound": {
-    "title": "Sayfa bulunamadı",
-    "text": "Aradığınız sayfa mevcut değil.",
+    "title": "Burada bir şey yok",
+    "text": "Bu sayfa yok ya da taşınmış.",
     "back": "Ana sayfaya dön"
   }
 }

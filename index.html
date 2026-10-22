@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Florin — Currency Converter for iPhone and iPad</title>
+    <title>Florin — currency converter for iPhone and iPad</title>
     <meta
       name="description"
-      content="A calm, precise currency converter. One amount in all your currencies, a real calculator, crypto and precious metals — and it works offline."
+      content="Type an amount once and see it in every currency you care about. Florin does real math, covers crypto and gold, and keeps working on a plane."
     />
     <meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)" />
     <meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)" />
@@ -16,6 +16,13 @@
     <meta property="og:image" content="/og.png" />
     <link rel="icon" type="image/png" href="/icon.png" />
     <link rel="apple-touch-icon" href="/icon.png" />
+    <script>
+      // Pinned theme before the first paint, so a dark page never flashes light (src/theme.ts).
+      try {
+        var theme = localStorage.getItem("florin.theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

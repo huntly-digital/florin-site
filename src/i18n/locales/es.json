@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — Conversor de divisas para iPhone y iPad",
-    "description": "Un conversor de divisas tranquilo y preciso. Una cantidad en todas tus monedas, una calculadora de verdad, criptomonedas y metales preciosos, y funciona sin conexión."
+    "title": "Florin — conversor de monedas para iPhone y iPad",
+    "description": "Escribe una cantidad una vez y mírala en todas las monedas que te importan. Florin hace cuentas de verdad, incluye criptomonedas y oro, y sigue funcionando en pleno vuelo."
   },
   "nav": {
     "home": "Inicio",
@@ -13,57 +13,63 @@
     "menu": "Menú",
     "language": "Idioma"
   },
+  "theme": {
+    "label": "Tema",
+    "system": "Auto",
+    "light": "Claro",
+    "dark": "Oscuro"
+  },
   "appStore": {
     "badgeTop": "Descárgalo en el",
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Conversor de divisas para iPhone y iPad",
+    "eyebrow": "Conversor de monedas para iPhone y iPad",
     "title": "Una cantidad.\nTodas las monedas.",
-    "lede": "Florin muestra una cantidad en todas tus monedas a la vez. Escribe con una calculadora de verdad, añade criptomonedas y metales preciosos, y sigue convirtiendo aunque no tengas conexión.",
-    "note": "Gratis · Sin cuenta · Sin anuncios · Funciona sin conexión"
+    "lede": "Escribe un precio una vez y míralo en todas tus monedas a la vez. Florin funciona sin conexión, hace bien las cuentas y se maneja igual de bien con bitcoin que con oro.",
+    "note": "Gratis. Sin cuenta. Sin anuncios."
   },
   "features": {
-    "title": "Tranquilo, preciso y privado",
-    "lede": "Todo lo que debe hacer un conversor de divisas, y nada de lo que no debería.",
+    "title": "Para cuando solo quieres saber cuánto es",
+    "lede": "En un puesto del mercado, en una web de reservas, a mitad de dividir la cuenta. Florin se abre rápido y no te estorba.",
     "items": [
       {
-        "title": "Todas tus monedas en una pantalla",
-        "text": "Toca cualquier fila y escribe: el resto de monedas se actualiza al instante. Añade, quita y reordena filas para tus viajes, tu sueldo o tus ahorros."
+        "title": "Todas las monedas a la vez",
+        "text": "Toca una fila y empieza a escribir. Las demás se actualizan sobre la marcha. Quédate solo con las monedas que de verdad usas y ordénalas arrastrándolas como más te convenga."
       },
       {
-        "title": "Una calculadora que funciona como tal",
-        "text": "Suma, resta, multiplica y divide directamente en la cantidad, respetando la prioridad de las operaciones. Divide la cuenta, añade la propina y convierte el resultado."
+        "title": "Cuentas dentro de la cantidad",
+        "text": "¿Tres noches a 89 euros más 12 euros de tasa turística? Escribe 89 × 3 + 12 y lee el resultado en dólares. Florin multiplica antes de sumar, como cualquier calculadora que se precie."
       },
       {
-        "title": "Funciona sin conexión",
-        "text": "Las tasas se guardan en tu dispositivo, así que Florin se abre y convierte sin conexión: en el avión, en el extranjero, donde sea. Un pequeño indicador te muestra siempre lo recientes que son."
+        "title": "Sin señal, sin problema",
+        "text": "Las tasas se guardan en tu teléfono, así que Florin funciona en modo avión, en un ferry o con el roaming desactivado. Una pequeña etiqueta arriba te dice de cuándo son."
       },
       {
-        "title": "Criptomonedas y metales preciosos",
-        "text": "Más de 40 monedas, Bitcoin, Ethereum y otras criptomonedas principales, además de oro, plata, platino y paladio, por onza troy, gramo o kilogramo."
+        "title": "También cripto y metales",
+        "text": "Más de 40 monedas, además de Bitcoin, Ethereum y otras criptomonedas conocidas. Oro, plata, platino y paladio por onza troy, gramo o kilogramo."
       },
       {
-        "title": "Tú eliges la fuente",
-        "text": "Elige de dónde vienen las tasas, por separado para monedas, criptomonedas y metales: desde los tipos oficiales del Banco Central Europeo hasta los precios de criptomonedas en tiempo real."
+        "title": "Tú eliges en quién confiar",
+        "text": "Las tasas vienen de fuentes públicas gratuitas, y tú eliges cuál usar, por separado para monedas, criptomonedas y metales. ¿El Banco Central Europeo para el euro y una plataforma en tiempo real para el bitcoin? Tú decides."
       },
       {
-        "title": "Hecho a tu medida",
-        "text": "Cuatro temas, cinco colores de acento y cuatro fuentes numéricas. Tu formato numérico, tu formato de copia, y clic de teclado y vibración si te gustan."
+        "title": "Que se vea a tu manera",
+        "text": "Cuatro temas, cinco colores de acento y cuatro fuentes para los números. Usa el formato de números de toda la vida, elige cómo queda el texto copiado y activa o desactiva el sonido de las teclas."
       }
     ]
   },
   "gallery": {
-    "title": "Un vistazo más de cerca",
+    "title": "Echa un vistazo",
     "captions": [
       "Una cantidad, todas las monedas",
-      "Una calculadora de verdad integrada",
-      "También criptomonedas y metales preciosos"
+      "Cuentas dentro de la cantidad",
+      "También cripto y metales"
     ]
   },
   "sources": {
-    "title": "Tú eliges de dónde vienen las tasas",
-    "lede": "Florin consulta cada fuente directamente: no hay ningún servidor de Florin de por medio. Elige una fuente para cada tipo de activo en Ajustes → Fuentes de tasas.",
+    "title": "De dónde salen las tasas",
+    "lede": "Florin se conecta directamente con cada fuente. No hay ningún servidor de Florin en medio, así que nadie, ni siquiera nosotros, ve lo que conviertes. Puedes cambiar de fuente cuando quieras en Ajustes → Fuentes de tasas.",
     "kinds": {
       "fiat": "Monedas",
       "crypto": "Criptomonedas",
@@ -75,169 +81,169 @@
       "live": "En tiempo real"
     },
     "default": "Predeterminada",
-    "note": "Todas las fuentes son gratuitas y no requieren cuenta. Las tasas son solo informativas y pueden diferir de las que ofrece tu banco o casa de cambio."
+    "note": "Todas las fuentes son gratuitas y ninguna te pide cuenta. Son tasas de referencia: tu banco, tu tarjeta o la casa de cambio le sumarán su propio margen."
   },
   "privacyTeaser": {
-    "title": "Privado por diseño",
-    "text": "Sin cuenta, sin anuncios, sin analíticas, sin rastreo. Tus monedas y ajustes nunca salen de tu dispositivo.",
+    "title": "Tus datos no nos interesan",
+    "text": "Sin cuenta, sin anuncios, sin analíticas. Tus monedas y tus ajustes se quedan en tu dispositivo y nosotros nunca los vemos.",
     "link": "Lee la política de privacidad"
   },
   "cta": {
-    "title": "Convierte lo que sea, donde sea",
-    "text": "Gratis en el App Store para iPhone y iPad."
+    "title": "Llévatelo en tu próximo viaje",
+    "text": "Florin es gratis en el App Store para iPhone y iPad."
   },
   "guide": {
-    "title": "Guía",
-    "lede": "Todo lo que Florin puede hacer, en unos minutos.",
+    "title": "Cómo usar Florin",
+    "lede": "Un repaso rápido. La verdad es que casi todo se entiende en un minuto.",
     "sections": [
       {
-        "title": "Primeros pasos",
+        "title": "La primera vez",
         "body": [
-          "La primera vez que lo abres, Florin te sugiere tu moneda local según tu región y te pregunta qué otras monedas necesitas. Puedes cambiarlo todo después.",
-          "Las tasas de todo el catálogo ya están en tu dispositivo, así que Florin funciona desde el primer momento, incluso sin conexión."
+          "Florin adivina tu moneda local a partir de tu región y te pregunta qué otras necesitas. Elige unas cuantas ahora; puedes cambiarlas cuando quieras.",
+          "La app ya trae un juego completo de tasas, así que funciona desde el primer segundo, aunque la instales en pleno vuelo."
         ]
       },
       {
         "title": "Convertir",
         "body": [
-          "Toca una fila para activarla y escribe la cantidad en el teclado. Todas las demás filas muestran la misma cantidad en su moneda.",
-          "Toca otra fila para cambiar la moneda activa: la cantidad se mantiene."
+          "Toca una fila para activarla y escribe en el teclado. Cada una de las demás filas muestra esa misma cantidad en su moneda.",
+          "Toca otra fila para cambiar. La cantidad se va con ella, ya convertida."
         ]
       },
       {
         "title": "La calculadora",
         "body": [
-          "Usa + − × ÷ directamente en la cantidad. Florin respeta la prioridad habitual de las operaciones, como la Calculadora de iOS: 100 + 20 × 3 da 160.",
-          "La fila activa muestra la expresión y su resultado; las demás filas convierten el resultado."
+          "Usa + − × ÷ dentro de la cantidad. Florin respeta el orden habitual de las operaciones, así que 100 + 20 × 3 da 160, no 360.",
+          "La fila activa muestra lo que escribes y el resultado. Las demás filas convierten el resultado."
         ]
       },
       {
-        "title": "Añadir, quitar y reordenar",
+        "title": "Añadir y ordenar monedas",
         "body": [
-          "Toca + para añadir una moneda: busca por código o nombre en cualquier idioma; tanto «dollar» como «dólar» encuentran USD.",
-          "Desliza una fila hacia la izquierda para quitarla. Mantén pulsada una fila y arrástrala para reordenarla. La última moneda no se puede quitar."
+          "Toca + para añadir una. Puedes buscar por código o por nombre en cualquier idioma, así que “dólar” encuentra USD estés donde estés.",
+          "Desliza una fila hacia la izquierda para quitarla, o mantenla presionada para arrastrarla a otro sitio. Florin siempre deja al menos una moneda."
         ]
       },
       {
-        "title": "Las tasas y el indicador de actualización",
+        "title": "¿Están al día las tasas?",
         "body": [
-          "El indicador de la parte superior muestra cuándo se actualizaron las tasas por última vez. Florin las actualiza automáticamente mientras está abierto y en segundo plano; toca el indicador para actualizarlas ahora.",
-          "Si una fuente no incluye una moneda, su fila muestra «—». Elige otra fuente para ese tipo de activo en Ajustes → Fuentes de tasas."
+          "La etiqueta de arriba muestra cuándo se actualizaron las tasas por última vez. Florin las actualiza solo mientras está abierto y, de vez en cuando, en segundo plano. Toca la etiqueta para actualizarlas al momento.",
+          "Si una fila muestra “—”, la fuente que elegiste no tiene esa moneda. Elige otra en Ajustes → Fuentes de tasas."
         ]
       },
       {
         "title": "Copiar",
         "body": [
-          "El botón de copiar pone todas las filas en el portapapeles. En Ajustes → Formato de copia elige el diseño (texto alineado, columnas, texto sin formato o CSV) y qué campos incluir: bandera, código, nombre y cantidad."
+          "El botón de copiar pone todas las filas en el portapapeles, listas para pegar en un mensaje o en una hoja de cálculo. En Ajustes → Formato de copia puedes elegir texto alineado, columnas, texto sin formato o CSV, y decidir qué campos incluir: bandera, código, nombre y cantidad."
         ]
       },
       {
-        "title": "Hazlo tuyo",
+        "title": "Ajustes que vale la pena mirar",
         "body": [
-          "Ajustes → Tema y fuente: cuatro temas, cinco colores de acento y cuatro fuentes numéricas.",
-          "Ajustes → Formato numérico: 1,234.56, 1 234,56, 1.234,56 y más. Ajustes → Unidades: onzas troy, gramos o kilogramos para los metales. Ajustes → Sonido y vibración: clic de teclado y vibración."
+          "Tema y fuente: cuatro temas, cinco colores de acento y cuatro fuentes para los números.",
+          "Formato numérico: 1,234.56, 1 234,56, 1.234,56 y algunos más. Unidades: onzas troy, gramos o kilogramos para los metales. Sonido y vibración: el clic de las teclas y la vibración."
         ]
       },
       {
         "title": "Idioma",
         "body": [
-          "Florin usa el idioma de tu dispositivo. Para usar otro idioma solo en Florin, abre la app Ajustes del iPhone → Apps → Florin → Idioma."
+          "Florin habla el mismo idioma que tu iPhone. Para usar otro solo en Florin, abre la app Ajustes → Apps → Florin → Idioma."
         ]
       },
       {
-        "title": "Atajos de teclado en iPad y Mac",
+        "title": "Teclado en iPad y Mac",
         "body": [
-          "Escribe dígitos y + − * / con un teclado físico, Delete para borrar, ⌘C para copiar todas las filas y Esc para cerrar una página de ajustes."
+          "Con un teclado físico puedes escribir números y + − * /, borrar con Delete, copiar todas las filas con ⌘C y cerrar una página de ajustes con Esc."
         ]
       }
     ]
   },
   "support": {
     "title": "Soporte",
-    "lede": "¿Has encontrado un error, te falta una moneda o tienes una idea? Escríbenos: leemos todos los mensajes.",
-    "emailCta": "Escribir a soporte",
-    "response": "Normalmente respondemos en un plazo de dos días hábiles.",
-    "include": "Nos ayuda que indiques tu dispositivo, la versión de iOS y la versión de Florin (Ajustes → al final de la página).",
-    "faqTitle": "Preguntas frecuentes",
+    "lede": "¿Algo no funciona, echas en falta una moneda o tienes una idea que deberíamos oír? Escríbenos sin más. Todos los correos los leemos nosotros.",
+    "emailCta": "Escríbenos",
+    "response": "Solemos responder en dos días hábiles.",
+    "include": "Si es un error, dinos qué dispositivo usas, tu versión de iOS y la de Florin (está al final de Ajustes). Así nos ahorramos un par de correos de ida y vuelta.",
+    "faqTitle": "Lo que más nos preguntan",
     "faq": [
       {
         "q": "¿Florin funciona sin internet?",
-        "a": "Sí. Las tasas se guardan en tu dispositivo, así que Florin se abre y convierte sin conexión. Cuando vuelves a tener conexión, las actualiza automáticamente."
+        "a": "Sí. Las tasas se guardan en tu dispositivo, así que puedes convertir en modo avión. En cuanto vuelvas a tener conexión, Florin las actualiza."
       },
       {
         "q": "¿Cada cuánto se actualizan las tasas?",
-        "a": "Depende de la fuente que elijas: las fuentes de monedas, como el Banco Central Europeo, se actualizan una vez al día; las de criptomonedas, en tiempo real. El indicador de la parte superior siempre muestra la antigüedad de tus tasas."
+        "a": "Depende de la fuente. Las de los bancos centrales, como el BCE, cambian una vez por día hábil. Las fuentes de criptomonedas van en tiempo real. La etiqueta de arriba siempre te dice de cuándo son tus tasas."
       },
       {
-        "q": "¿Por qué una moneda muestra «—»?",
-        "a": "La fuente seleccionada no incluye esa moneda. Elige otra fuente en Ajustes → Fuentes de tasas."
+        "q": "¿Por qué una moneda muestra “—”?",
+        "a": "La fuente que elegiste no la incluye. Prueba con otra en Ajustes → Fuentes de tasas."
       },
       {
-        "q": "¿Por qué la tasa es distinta de la de mi banco?",
-        "a": "Florin muestra tasas de referencia del mercado. Los bancos, las tarjetas y las casas de cambio añaden su propio margen y comisiones, así que la tasa que obtengas normalmente será distinta."
+        "q": "¿Por qué la tasa no coincide con la de mi banco?",
+        "a": "Florin muestra tasas de referencia del mercado. Los bancos, las tarjetas y las casas de cambio les suman un margen y a veces una comisión, así que lo que pagas al final será un poco distinto."
       },
       {
-        "q": "¿Florin es gratis?",
-        "a": "Sí. Florin es gratis, sin anuncios y sin cuenta."
+        "q": "¿De verdad es gratis?",
+        "a": "Sí. Sin anuncios, sin cuenta y sin periodo de prueba que se acabe."
       },
       {
-        "q": "¿Florin recopila algún dato?",
-        "a": "No. Florin no tiene analíticas, anuncios ni rastreo. Todo se queda en tu dispositivo. Consulta la política de privacidad para más detalles."
+        "q": "¿Florin recopila datos?",
+        "a": "No. Florin no tiene analíticas ni rastreo, y de tu dispositivo no sale nada salvo las solicitudes de tasas. Tienes los detalles en la política de privacidad."
       },
       {
-        "q": "¿Puedo usar Florin en el iPad?",
-        "a": "Sí. En el iPad, el teclado numérico se queda junto a tus monedas y puedes escribir con un teclado físico."
+        "q": "¿Funciona en iPad?",
+        "a": "Sí. En el iPad el teclado numérico queda junto a la lista, y puedes escribir con un teclado físico."
       },
       {
         "q": "¿Cómo cambio el idioma?",
-        "a": "Florin usa el idioma de tu dispositivo. Para elegir un idioma solo para Florin, abre Ajustes → Apps → Florin → Idioma."
+        "a": "Florin usa el idioma de tu iPhone. Para usar otro solo en Florin, ve a Ajustes → Apps → Florin → Idioma."
       },
       {
-        "q": "Falta una moneda que necesito. ¿Qué puedo hacer?",
-        "a": "Escríbenos y cuéntanos qué moneda o criptomoneda necesitas: añadimos nuevas según las peticiones que recibimos."
+        "q": "No encuentro la moneda que necesito.",
+        "a": "Dinos cuál es. Añadimos monedas y criptomonedas según lo que nos pide la gente."
       }
     ]
   },
   "privacy": {
     "title": "Política de privacidad",
     "updated": "Última actualización: {date}",
-    "intro": "Florin Currency («la app») está desarrollada por Huntly Digital. No recopilamos, almacenamos ni compartimos ningún dato personal.",
+    "intro": "Florin Currency (“la app”) es un producto de Huntly Digital. En pocas palabras: no recopilamos, guardamos ni compartimos ningún dato personal. El resto de esta página explica qué significa eso en la práctica.",
     "sections": [
       {
-        "title": "Datos en tu dispositivo",
+        "title": "Lo que se queda en tu dispositivo",
         "body": [
-          "Tus monedas, ajustes y tasas de cambio en caché se guardan solo en tu dispositivo. No tenemos servidores ni acceso a estos datos. Al eliminar la app, se eliminan."
+          "Tus monedas, tus ajustes y las tasas de cambio guardadas se almacenan solo en tu dispositivo. No tenemos ningún servidor para la app y no podemos ver estos datos. Si eliminas la app, desaparecen con ella."
         ]
       },
       {
         "title": "Tasas de cambio",
         "body": [
-          "Para actualizar las tasas, la app las solicita directamente a las fuentes públicas de tasas que selecciones en Ajustes → Fuentes de tasas (de forma predeterminada, ExchangeRate-API, Coinbase y Fawaz Currency API). Estas solicitudes solo contienen códigos de moneda.",
-          "Como cualquier solicitud por internet, revelan tu dirección IP a esa fuente; se aplican sus propias políticas de privacidad."
+          "Para actualizar las tasas, la app se conecta directamente con las fuentes públicas que hayas elegido en Ajustes → Fuentes de tasas (por defecto, ExchangeRate-API, Coinbase y Fawaz Currency API). Esas solicitudes contienen códigos de moneda y nada más.",
+          "Como cualquier solicitud por internet, dejan ver tu dirección IP a la fuente consultada. Se aplica la política de privacidad de esa fuente."
         ]
       },
       {
         "title": "Sin rastreo",
         "body": [
-          "La app no contiene código de analíticas, publicidad ni rastreo, ni SDK de terceros. No usa tu ubicación, tus contactos, tus fotos ni ninguna otra información personal."
+          "La app no contiene código de analíticas, publicidad ni rastreo, ni SDK de terceros. Tampoco usa tu ubicación, tus contactos, tus fotos ni ninguna otra información personal."
         ]
       },
       {
-        "title": "Si nos contactas",
+        "title": "Si nos escribes",
         "body": [
-          "Si nos escribes por correo electrónico, usamos tu mensaje y tu dirección solo para responderte. No los compartimos con nadie."
+          "Usamos tu mensaje y tu dirección de correo solo para responderte, y no los compartimos con nadie."
         ]
       },
       {
         "title": "Menores",
         "body": [
-          "La app es apta para todas las edades y no recopila datos de nadie."
+          "La app es apta para todas las edades y no recopila datos de nadie, tampoco de menores."
         ]
       },
       {
         "title": "Cambios",
         "body": [
-          "Si esta política cambia, la nueva versión se publicará en esta página con una nueva fecha."
+          "Si cambiamos esta política, publicaremos aquí la nueva versión con una nueva fecha."
         ]
       },
       {
@@ -251,37 +257,37 @@
   "terms": {
     "title": "Condiciones de uso",
     "updated": "Última actualización: {date}",
-    "intro": "Estas condiciones se aplican a Florin Currency («la app»), de Huntly Digital. La app se te concede bajo licencia conforme al Contrato de licencia de usuario final estándar de Apple para aplicaciones con licencia; estas condiciones añaden algunos puntos específicos de Florin.",
+    "intro": "Estas condiciones se aplican a Florin Currency (“la app”), de Huntly Digital. La app se te concede bajo licencia según el Contrato de licencia de usuario final de aplicaciones con licencia estándar de Apple; los puntos siguientes son específicos de Florin.",
     "sections": [
       {
-        "title": "Solo con fines informativos",
+        "title": "Las tasas son informativas",
         "body": [
-          "Las tasas de cambio de la app proceden de fuentes de terceros y se ofrecen solo con fines informativos. Pueden estar retrasadas, ser incompletas o inexactas, y no constituyen una oferta de compra o venta de ninguna moneda ni activo.",
-          "La app no ofrece asesoramiento financiero, de inversión ni fiscal. Comprueba las tasas con tu banco o proveedor de cambio antes de tomar decisiones financieras."
+          "Las tasas de cambio de la app provienen de fuentes de terceros y son solo informativas. Pueden llegar con retraso, estar incompletas o ser incorrectas, y no constituyen una oferta de compra o venta de ninguna moneda ni de ningún activo.",
+          "Florin no ofrece asesoramiento financiero, de inversión ni fiscal. Antes de tomar una decisión financiera, comprueba la tasa con tu banco o con tu proveedor de cambio."
         ]
       },
       {
         "title": "Fuentes de terceros",
         "body": [
-          "Las fuentes de tasas las gestionan terceros conforme a sus propias condiciones. No controlamos su disponibilidad ni su exactitud, y una fuente puede dejar de funcionar o cambiar en cualquier momento."
+          "Las fuentes de tasas las gestionan otras empresas con sus propias condiciones. No controlamos si están disponibles ni si son exactas, y cualquiera de ellas puede cambiar o dejar de funcionar en cualquier momento."
         ]
       },
       {
         "title": "Sin garantía",
         "body": [
-          "La app se proporciona «tal cual», sin garantías de ningún tipo, en la medida en que lo permita la ley."
+          "La app se ofrece “tal cual”, sin garantías de ningún tipo, en la medida en que lo permita la ley."
         ]
       },
       {
         "title": "Limitación de responsabilidad",
         "body": [
-          "En la medida en que lo permita la ley, Huntly Digital no es responsable de ninguna pérdida derivada del uso de la app o de las tasas que muestra."
+          "En la medida en que lo permita la ley, Huntly Digital no se hace responsable de ninguna pérdida derivada del uso de la app o de las tasas que muestra."
         ]
       },
       {
         "title": "Cambios",
         "body": [
-          "Podemos actualizar estas condiciones. La nueva versión se publicará en esta página con una nueva fecha."
+          "Podemos actualizar estas condiciones. La nueva versión aparecerá en esta página con una nueva fecha."
         ]
       },
       {
@@ -293,17 +299,17 @@
     ]
   },
   "footer": {
-    "tagline": "Un conversor de divisas tranquilo y preciso.",
+    "tagline": "Un conversor de monedas que hace una sola cosa, y la hace bien.",
     "product": "Producto",
-    "legal": "Información legal",
+    "legal": "Legal",
     "contact": "Contacto",
     "eula": "EULA estándar de Apple",
-    "madeBy": "Creado por Huntly Digital",
+    "madeBy": "Hecho por Huntly Digital",
     "rights": "© 2026 Huntly Digital. Apple, el logotipo de Apple, iPhone y iPad son marcas comerciales de Apple Inc."
   },
   "notFound": {
-    "title": "Página no encontrada",
-    "text": "La página que buscas no existe.",
+    "title": "Aquí no hay nada",
+    "text": "Esta página no existe o se ha movido.",
     "back": "Volver al inicio"
   }
 }

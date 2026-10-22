@@ -1,4 +1,5 @@
-/* Florin palette: Midnight theme with the gold accent, Light theme for light mode. */
+/* Florin palette: Midnight theme with the gold accent, Light theme for light mode.
+   `data-theme` on <html> (src/theme.ts) pins either one over the device setting. */
 :root {
   --bg: #0b0c0f;
   --bg-raised: #121419;
@@ -19,7 +20,7 @@
 }
 
 @media (prefers-color-scheme: light) {
-  :root {
+  :root:not([data-theme="dark"]) {
     --bg: #f3f0e8;
     --bg-raised: #ece8dd;
     --surface: #fbf9f4;
@@ -33,6 +34,21 @@
     --shadow: 0 30px 70px rgba(60, 45, 20, 0.18);
     color-scheme: light;
   }
+}
+
+:root[data-theme="light"] {
+  --bg: #f3f0e8;
+  --bg-raised: #ece8dd;
+  --surface: #fbf9f4;
+  --border: rgba(0, 0, 0, 0.08);
+  --text: #1d1b17;
+  --muted: #6f6a60;
+  --accent: #b9831f;
+  --accent-deep: #9a6a12;
+  --accent-soft: rgba(185, 131, 31, 0.12);
+  --on-accent: #ffffff;
+  --shadow: 0 30px 70px rgba(60, 45, 20, 0.18);
+  color-scheme: light;
 }
 
 *,
@@ -281,6 +297,43 @@ p {
 .language-select select option {
   background: var(--surface);
   color: var(--text);
+}
+
+.theme-switch {
+  display: inline-flex;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.theme-switch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.theme-switch button:hover {
+  color: var(--text);
+}
+
+.theme-switch button[aria-checked="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.mobile-settings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 14px 0;
 }
 
 .menu-button {
@@ -748,7 +801,8 @@ p {
 
 @media (max-width: 960px) {
   .header-nav,
-  .header-actions .language-select {
+  .header-actions .language-select,
+  .header-actions .theme-switch {
     display: none;
   }
 
@@ -773,10 +827,6 @@ p {
   .mobile-nav a {
     font-size: 18px;
     padding: 12px 14px;
-  }
-
-  .mobile-nav .language-select {
-    margin: 12px 14px 0;
   }
 
   .hero-grid {

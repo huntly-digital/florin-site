@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { APP_STORE_URL, APPLE_EULA_URL, SUPPORT_EMAIL } from "../config";
 import { languages, useI18n, type Lang } from "../i18n";
+import { setTheme, useTheme, type Theme } from "../theme";
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
@@ -41,6 +42,7 @@ function Header() {
           ))}
         </nav>
         <div className="header-actions">
+          <ThemeSwitch />
           <LanguageSelect />
           <a className="button button-small" href={APP_STORE_URL}>
             {t.nav.download}
@@ -65,9 +67,55 @@ function Header() {
             {link.label}
           </NavLink>
         ))}
-        <LanguageSelect />
+        <div className="mobile-settings">
+          <LanguageSelect />
+          <ThemeSwitch />
+        </div>
       </nav>
     </header>
+  );
+}
+
+const themeOptions: { value: Theme; path: string }[] = [
+  { value: "system", path: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 0v18" },
+  {
+    value: "light",
+    path: "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4",
+  },
+  { value: "dark", path: "M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" },
+];
+
+/** Auto / light / dark, each a button: one tap, no cycling to guess through. */
+function ThemeSwitch() {
+  const { t } = useI18n();
+  const theme = useTheme();
+  return (
+    <div className="theme-switch" role="radiogroup" aria-label={t.theme.label}>
+      {themeOptions.map((option) => (
+        <button
+          key={option.value}
+          type="button"
+          role="radio"
+          aria-checked={theme === option.value}
+          aria-label={t.theme[option.value]}
+          title={t.theme[option.value]}
+          onClick={() => setTheme(option.value)}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinecap="round"
+            aria-hidden="true"
+          >
+            <path d={option.path} />
+          </svg>
+        </button>
+      ))}
+    </div>
   );
 }
 

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin – Währungsrechner für iPhone und iPad",
-    "description": "Ein ruhiger, präziser Währungsrechner. Ein Betrag in all deinen Währungen, ein echter Taschenrechner, Krypto und Edelmetalle – und das alles auch offline."
+    "title": "Florin — Währungsrechner für iPhone und iPad",
+    "description": "Gib einen Betrag einmal ein und sieh ihn in allen Währungen, die dich interessieren. Florin rechnet richtig, kann Krypto und Gold und läuft auch im Flugzeug weiter."
   },
   "nav": {
     "home": "Start",
@@ -9,9 +9,15 @@
     "support": "Hilfe",
     "privacy": "Datenschutz",
     "terms": "Nutzungsbedingungen",
-    "download": "Laden",
+    "download": "Download",
     "menu": "Menü",
     "language": "Sprache"
+  },
+  "theme": {
+    "label": "Darstellung",
+    "system": "Auto",
+    "light": "Hell",
+    "dark": "Dunkel"
   },
   "appStore": {
     "badgeTop": "Laden im",
@@ -20,50 +26,50 @@
   "hero": {
     "eyebrow": "Währungsrechner für iPhone und iPad",
     "title": "Ein Betrag.\nAlle Währungen.",
-    "lede": "Florin zeigt einen Betrag in all deinen Währungen gleichzeitig. Tippe mit einem echten Taschenrechner, füge Krypto und Edelmetalle hinzu und rechne einfach weiter, wenn du offline bist.",
-    "note": "Kostenlos · Kein Konto · Keine Werbung · Funktioniert offline"
+    "lede": "Gib einen Preis einmal ein und sieh ihn sofort in all deinen Währungen. Florin funktioniert offline, rechnet sauber und kann Bitcoin und Gold locker auseinanderhalten.",
+    "note": "Kostenlos. Ohne Konto. Ohne Werbung."
   },
   "features": {
-    "title": "Ruhig, präzise und privat",
-    "lede": "Alles, was ein Währungsrechner können sollte – und nichts, was er nicht sollte.",
+    "title": "Wenn du schnell wissen willst, was es kostet",
+    "lede": "Am Marktstand, auf der Buchungsseite, mitten beim Aufteilen der Rechnung. Florin ist sofort da und steht dir nicht im Weg.",
     "items": [
       {
-        "title": "Alle Währungen auf einen Blick",
-        "text": "Tippe auf eine beliebige Zeile und gib einen Betrag ein – alle anderen Währungen aktualisieren sich sofort. Füge Zeilen hinzu, entferne sie oder ordne sie neu – für deine Reisen, dein Gehalt oder deine Ersparnisse."
+        "title": "Alle Währungen auf einmal",
+        "text": "Tipp auf eine Zeile und leg los. Die anderen Zeilen rechnen mit, während du tippst. Behalte nur die Währungen, die du wirklich brauchst, und schieb sie in die Reihenfolge, die für dich passt."
       },
       {
-        "title": "Ein Rechner, der wirklich rechnet",
-        "text": "Addiere, subtrahiere, multipliziere und dividiere direkt im Betrag – mit korrekter Punkt-vor-Strich-Rechnung. Rechnung teilen, Trinkgeld dazu, Ergebnis umrechnen."
+        "title": "Rechnen direkt im Betrag",
+        "text": "Drei Nächte zu 89 Euro plus 12 Euro Kurtaxe? Tipp 89 × 3 + 12 und lies das Ergebnis gleich in Dollar ab. Florin rechnet Punkt vor Strich, wie jeder anständige Taschenrechner."
       },
       {
-        "title": "Funktioniert offline",
-        "text": "Die Kurse werden auf deinem Gerät gespeichert. So startet Florin auch ohne Verbindung und rechnet um – im Flugzeug, im Ausland, überall. Eine kleine Anzeige zeigt dir jederzeit, wie aktuell sie sind."
+        "title": "Kein Netz? Kein Problem.",
+        "text": "Die Kurse liegen auf deinem Handy. Deshalb funktioniert Florin auch im Flugmodus, auf der Fähre oder mit ausgeschaltetem Roaming. Ein kleiner Hinweis oben zeigt dir, wie alt sie sind."
       },
       {
-        "title": "Krypto und Edelmetalle",
-        "text": "Über 40 Währungen, Bitcoin, Ethereum und weitere Top-Coins, dazu Gold, Silber, Platin und Palladium – pro Feinunze, Gramm oder Kilogramm."
+        "title": "Auch Krypto und Edelmetalle",
+        "text": "Mehr als 40 Währungen, dazu Bitcoin, Ethereum und andere beliebte Coins. Gold, Silber, Platin und Palladium pro Feinunze, Gramm oder Kilogramm."
       },
       {
-        "title": "Du wählst die Quelle",
-        "text": "Lege fest, woher die Kurse kommen – getrennt für Währungen, Krypto und Metalle: von den offiziellen Kursen der Europäischen Zentralbank bis zu Live-Kryptopreisen."
+        "title": "Du entscheidest, wem du vertraust",
+        "text": "Die Kurse kommen aus kostenlosen öffentlichen Quellen, und du suchst dir aus, aus welcher. Getrennt für Währungen, Krypto und Metalle. Die Europäische Zentralbank für den Euro, eine Live-Börse für Bitcoin: ganz wie du willst."
       },
       {
         "title": "Ganz nach deinem Geschmack",
-        "text": "Vier Designs, fünf Akzentfarben und vier Zahlenschriften. Dein Zahlenformat, dein Kopierformat, Tastenklicks und Haptik, wenn du magst."
+        "text": "Vier Designs, fünf Akzentfarben und vier Schriften für die Zahlen. Nimm das Zahlenformat, mit dem du aufgewachsen bist, bestimm, wie kopierter Text aussieht, und schalte Tastenklicks ein oder aus."
       }
     ]
   },
   "gallery": {
-    "title": "Ein genauerer Blick",
+    "title": "Ein Blick in die App",
     "captions": [
       "Ein Betrag, alle Währungen",
-      "Mit echtem Taschenrechner",
+      "Rechnen direkt im Betrag",
       "Auch Krypto und Edelmetalle"
     ]
   },
   "sources": {
-    "title": "Du wählst, woher die Kurse kommen",
-    "lede": "Florin fragt jede Quelle direkt ab – kein Florin-Server dazwischen. Wähle für jede Art von Anlage eine Quelle unter Einstellungen → Kursquellen.",
+    "title": "Woher die Kurse kommen",
+    "lede": "Florin fragt jede Quelle direkt. Es gibt keinen Florin-Server dazwischen, also sieht niemand, was du umrechnest, auch wir nicht. Die Quelle kannst du jederzeit unter Einstellungen → Kursquellen wechseln.",
     "kinds": {
       "fiat": "Währungen",
       "crypto": "Krypto",
@@ -72,172 +78,172 @@
     "frequency": {
       "daily": "Täglich aktualisiert",
       "twiceDaily": "Zweimal täglich aktualisiert",
-      "live": "Live-Kurse"
+      "live": "Live"
     },
     "default": "Standard",
-    "note": "Alle Quellen sind kostenlos und brauchen kein Konto. Die Kurse dienen nur zur Information und können von den Kursen deiner Bank oder Wechselstube abweichen."
+    "note": "Alle Quellen sind kostenlos, und keine braucht ein Konto. Es sind Referenzkurse: Deine Bank, deine Karte oder die Wechselstube schlagen noch ihre eigene Marge drauf."
   },
   "privacyTeaser": {
-    "title": "Privatsphäre ab Werk",
-    "text": "Kein Konto, keine Werbung, keine Analyse, kein Tracking. Deine Währungen und Einstellungen verlassen nie dein Gerät.",
-    "link": "Datenschutzerklärung lesen"
+    "title": "Deine Daten wollen wir gar nicht",
+    "text": "Kein Konto, keine Werbung, keine Analyse-Tools. Deine Währungen und Einstellungen bleiben auf deinem Gerät, und wir bekommen sie nie zu sehen.",
+    "link": "Zur Datenschutzerklärung"
   },
   "cta": {
-    "title": "Alles umrechnen, überall",
-    "text": "Kostenlos im App Store für iPhone und iPad."
+    "title": "Pack Florin für die nächste Reise ein",
+    "text": "Florin gibt es kostenlos im App Store, für iPhone und iPad."
   },
   "guide": {
-    "title": "Anleitung",
-    "lede": "Alles, was Florin kann – in wenigen Minuten.",
+    "title": "So funktioniert Florin",
+    "lede": "Eine kurze Tour. Das meiste hast du ohnehin nach einer Minute raus.",
     "sections": [
       {
-        "title": "Erste Schritte",
+        "title": "Der erste Start",
         "body": [
-          "Beim ersten Start schlägt Florin anhand deiner Region deine Heimatwährung vor und fragt, welche weiteren Währungen du brauchst. Du kannst später alles ändern.",
-          "Die Kurse für den gesamten Katalog sind bereits auf deinem Gerät – Florin funktioniert also vom ersten Start an, auch offline."
+          "Florin errät deine Heimatwährung anhand deiner Region und fragt, welche du sonst noch brauchst. Such dir jetzt ein paar aus. Ändern kannst du sie jederzeit.",
+          "Ein kompletter Satz Kurse ist schon eingebaut. Die App funktioniert also ab der ersten Sekunde, selbst wenn du sie im Flugzeug installierst."
         ]
       },
       {
         "title": "Umrechnen",
         "body": [
-          "Tippe auf eine Zeile, um sie zu aktivieren, und gib den Betrag über das Tastenfeld ein. Jede andere Zeile zeigt denselben Betrag in ihrer Währung.",
-          "Tippe auf eine andere Zeile, um die aktive Währung zu wechseln – der Betrag wird übernommen."
+          "Tipp auf eine Zeile, um sie zu aktivieren, und gib den Betrag über den Ziffernblock ein. Alle anderen Zeilen zeigen denselben Betrag in ihrer Währung.",
+          "Zum Wechseln tippst du einfach auf eine andere Zeile. Der Betrag kommt umgerechnet mit."
         ]
       },
       {
         "title": "Der Taschenrechner",
         "body": [
-          "Nutze + − × ÷ direkt im Betrag. Florin hält sich wie der iOS-Rechner an Punkt vor Strich: 100 + 20 × 3 ergibt 160.",
-          "Die aktive Zeile zeigt den Ausdruck und sein Ergebnis, die anderen Zeilen rechnen das Ergebnis um."
+          "Du kannst + − × ÷ direkt im Betrag verwenden. Florin rechnet Punkt vor Strich, 100 + 20 × 3 ergibt also 160 und nicht 360.",
+          "In der aktiven Zeile siehst du deine Eingabe und das Ergebnis. Die anderen Zeilen rechnen das Ergebnis um."
         ]
       },
       {
-        "title": "Hinzufügen, entfernen und sortieren",
+        "title": "Währungen hinzufügen und sortieren",
         "body": [
-          "Tippe auf +, um eine Währung hinzuzufügen: Suche nach Code oder Name in einer beliebigen Sprache – „dollar“ findet USD überall.",
-          "Streiche eine Zeile nach links, um sie zu entfernen. Halte eine Zeile gedrückt und ziehe sie, um die Reihenfolge zu ändern. Die letzte Währung kann nicht entfernt werden."
+          "Mit + fügst du eine hinzu. Die Suche findet Codes und Namen in jeder Sprache, „Dollar“ findet also USD, egal wo du gerade bist.",
+          "Wisch eine Zeile nach links, um sie zu entfernen, oder halte sie gedrückt und zieh sie an eine andere Stelle. Mindestens eine Währung behält Florin immer."
         ]
       },
       {
-        "title": "Kurse und Aktualitätsanzeige",
+        "title": "Wie aktuell sind die Kurse?",
         "body": [
-          "Die Anzeige oben zeigt, wann die Kurse zuletzt aktualisiert wurden. Florin aktualisiert sie automatisch, solange die App geöffnet ist, und im Hintergrund; tippe auf die Anzeige, um sofort zu aktualisieren.",
-          "Deckt eine Quelle eine Währung nicht ab, zeigt ihre Zeile „—“. Wähle für diese Art von Anlage eine andere Quelle unter Einstellungen → Kursquellen."
+          "Oben siehst du, wann die Kurse zuletzt aktualisiert wurden. Solange Florin offen ist, holt die App sie von selbst, ab und zu auch im Hintergrund. Tipp auf den Hinweis, wenn du sofort aktualisieren willst.",
+          "Steht in einer Zeile „—“, hat die gewählte Quelle diese Währung nicht. Such dir unter Einstellungen → Kursquellen eine andere aus."
         ]
       },
       {
         "title": "Kopieren",
         "body": [
-          "Die Kopiertaste legt alle Zeilen in die Zwischenablage. Unter Einstellungen → Kopierformat wählst du das Layout – ausgerichteter Text, Spalten, reiner Text oder CSV – und welche Felder enthalten sind: Flagge, Code, Name, Betrag."
+          "Der Kopieren-Button legt alle Zeilen in die Zwischenablage, fertig zum Einfügen in eine Nachricht oder Tabelle. Unter Einstellungen → Kopierformat wählst du zwischen ausgerichtetem Text, Spalten, reinem Text oder CSV und legst fest, was mitkommt: Flagge, Code, Name, Betrag."
         ]
       },
       {
-        "title": "Ganz nach deinem Stil",
+        "title": "Einstellungen, die sich lohnen",
         "body": [
-          "Einstellungen → Design & Schrift: vier Designs, fünf Akzentfarben und vier Zahlenschriften.",
-          "Einstellungen → Zahlenformat: 1,234.56, 1 234,56, 1.234,56 und mehr. Einstellungen → Einheiten: Feinunzen, Gramm oder Kilogramm für Metalle. Einstellungen → Töne & Haptik: Tastenklicks und Vibration."
+          "Design & Schrift: vier Designs, fünf Akzentfarben, vier Zahlenschriften.",
+          "Zahlenformat: 1,234.56, 1 234,56, 1.234,56 und ein paar mehr. Einheiten: Feinunzen, Gramm oder Kilogramm für Metalle. Töne & Haptik: Tastenklicks und Vibration."
         ]
       },
       {
         "title": "Sprache",
         "body": [
-          "Florin folgt der Sprache deines Geräts. Um nur für Florin eine andere Sprache zu verwenden, öffne die iPhone-App „Einstellungen“ → Apps → Florin → Sprache."
+          "Florin spricht dieselbe Sprache wie dein iPhone. Willst du nur für Florin eine andere, öffne die App Einstellungen → Apps → Florin → Sprache."
         ]
       },
       {
-        "title": "Tastaturkurzbefehle auf iPad und Mac",
+        "title": "Tastatur am iPad und Mac",
         "body": [
-          "Gib auf einer Hardwaretastatur Ziffern und + − * / ein, lösche mit der Rückschritttaste, kopiere mit ⌘C alle Zeilen und schließe mit Esc eine Einstellungsseite."
+          "Mit einer Hardware-Tastatur tippst du Ziffern und + − * /, löschst mit Delete, kopierst mit ⌘C alle Zeilen und schließt mit Esc eine Einstellungsseite."
         ]
       }
     ]
   },
   "support": {
-    "title": "Hilfe & Support",
-    "lede": "Einen Fehler gefunden, fehlt dir eine Währung oder hast du eine Idee? Schreib uns – wir lesen jede Nachricht.",
-    "emailCta": "E-Mail an den Support",
-    "response": "Wir antworten in der Regel innerhalb von zwei Werktagen.",
-    "include": "Hilfreich sind Angaben zu deinem Gerät, deiner iOS-Version und deiner Florin-Version (Einstellungen → ganz unten auf der Seite).",
+    "title": "Hilfe",
+    "lede": "Etwas klappt nicht, eine Währung fehlt oder du hast eine Idee für uns? Schreib einfach. Wir lesen jede Mail selbst.",
+    "emailCta": "Schreib uns",
+    "response": "Meistens antworten wir innerhalb von zwei Werktagen.",
+    "include": "Bei einem Fehler nenn uns bitte dein Gerät, die iOS-Version und die Florin-Version (steht ganz unten in den Einstellungen). Das spart eine Runde Hin und Her.",
     "faqTitle": "Häufige Fragen",
     "faq": [
       {
         "q": "Funktioniert Florin ohne Internet?",
-        "a": "Ja. Die Kurse werden auf deinem Gerät gespeichert, deshalb startet Florin auch offline und rechnet um. Sobald du wieder online bist, werden sie automatisch aktualisiert."
+        "a": "Ja. Die Kurse sind auf deinem Gerät gespeichert, du kannst also auch im Flugmodus umrechnen. Sobald du wieder online bist, aktualisiert Florin sie."
       },
       {
-        "q": "Wie aktuell sind die Kurse?",
-        "a": "Das hängt von der gewählten Quelle ab: Währungsquellen wie die Europäische Zentralbank aktualisieren einmal täglich, Kryptoquellen liefern Live-Kurse. Die Anzeige oben zeigt immer, wie alt deine Kurse sind."
+        "q": "Wie oft werden die Kurse aktualisiert?",
+        "a": "Das hängt von der Quelle ab. Zentralbankkurse wie die der EZB ändern sich einmal pro Werktag. Krypto-Quellen sind live. Oben in der App siehst du immer, wie alt deine Kurse sind."
       },
       {
-        "q": "Warum zeigt eine Währung „—“?",
-        "a": "Die gewählte Quelle deckt diese Währung nicht ab. Wähle unter Einstellungen → Kursquellen eine andere Quelle."
+        "q": "Warum steht bei einer Währung „—“?",
+        "a": "Die gewählte Quelle führt sie nicht. Probier unter Einstellungen → Kursquellen eine andere."
       },
       {
         "q": "Warum weicht der Kurs von dem meiner Bank ab?",
-        "a": "Florin zeigt Referenzkurse des Marktes. Banken, Kartenanbieter und Wechselstuben schlagen eigene Margen und Gebühren auf, daher weicht dein tatsächlicher Kurs meist ab."
+        "a": "Florin zeigt Referenzkurse vom Markt. Banken, Karten und Wechselstuben schlagen eine Marge und manchmal noch eine Gebühr drauf. Was du am Ende zahlst, ist deshalb ein bisschen anders."
       },
       {
-        "q": "Ist Florin kostenlos?",
-        "a": "Ja. Florin ist kostenlos, ohne Werbung und ohne Konto."
+        "q": "Ist das wirklich kostenlos?",
+        "a": "Ja. Keine Werbung, kein Konto, keine Testphase, die irgendwann abläuft."
       },
       {
         "q": "Sammelt ihr Daten?",
-        "a": "Nein. Florin enthält keine Analyse, keine Werbung und kein Tracking. Alles bleibt auf deinem Gerät. Details findest du in der Datenschutzerklärung."
+        "a": "Nein. In Florin gibt es weder Analyse noch Tracking, und außer den Anfragen nach Kursen verlässt nichts dein Gerät. Die Details stehen in der Datenschutzerklärung."
       },
       {
-        "q": "Kann ich Florin auf dem iPad nutzen?",
-        "a": "Ja. Auf dem iPad bleibt das Tastenfeld neben deinen Währungen, und du kannst auf einer Hardwaretastatur tippen."
+        "q": "Läuft Florin auch auf dem iPad?",
+        "a": "Ja. Auf dem iPad sitzt der Ziffernblock neben deiner Liste, und du kannst auch auf einer Hardware-Tastatur tippen."
       },
       {
-        "q": "Wie ändere ich die Sprache?",
-        "a": "Florin folgt der Sprache deines Geräts. Um nur für Florin eine Sprache zu wählen, öffne Einstellungen → Apps → Florin → Sprache."
+        "q": "Wie stelle ich die Sprache um?",
+        "a": "Florin nimmt die Sprache deines iPhone. Willst du nur für Florin eine andere, geh zu Einstellungen → Apps → Florin → Sprache."
       },
       {
-        "q": "Mir fehlt eine Währung. Was kann ich tun?",
-        "a": "Schreib uns, welche Währung oder welchen Coin du brauchst – wir fügen neue auf Anfrage hinzu."
+        "q": "Meine Währung fehlt.",
+        "a": "Sag uns, welche. Welche Währungen und Coins dazukommen, hängt davon ab, wonach gefragt wird."
       }
     ]
   },
   "privacy": {
     "title": "Datenschutzerklärung",
     "updated": "Zuletzt aktualisiert: {date}",
-    "intro": "Florin Currency („die App“) wird von Huntly Digital entwickelt. Wir erheben, speichern und teilen keine personenbezogenen Daten.",
+    "intro": "Florin Currency („die App“) wird von Huntly Digital entwickelt. Kurz gesagt: Wir erheben, speichern und teilen keine personenbezogenen Daten. Was das konkret bedeutet, steht im Rest dieser Seite.",
     "sections": [
       {
-        "title": "Daten auf deinem Gerät",
+        "title": "Was auf deinem Gerät bleibt",
         "body": [
-          "Deine Währungen, Einstellungen und zwischengespeicherten Wechselkurse werden ausschließlich auf deinem Gerät gespeichert. Wir haben keine Server und keinen Zugriff auf diese Daten. Wenn du die App löschst, werden sie entfernt."
+          "Deine Währungen, Einstellungen und gespeicherten Wechselkurse liegen ausschließlich auf deinem Gerät. Wir betreiben keine Server für die App und können diese Daten nicht sehen. Wenn du die App löschst, sind sie weg."
         ]
       },
       {
         "title": "Wechselkurse",
         "body": [
-          "Um die Kurse zu aktualisieren, ruft die App sie direkt bei den öffentlichen Kursquellen ab, die du unter Einstellungen → Kursquellen auswählst (standardmäßig ExchangeRate-API, Coinbase und Fawaz Currency API). Diese Anfragen enthalten nur Währungscodes.",
-          "Wie jede Internetanfrage übermitteln sie dabei deine IP-Adresse an die jeweilige Quelle; es gelten deren eigene Datenschutzbestimmungen."
+          "Um die Kurse zu aktualisieren, kontaktiert die App direkt die öffentlichen Kursquellen, die du unter Einstellungen → Kursquellen ausgewählt hast (standardmäßig ExchangeRate-API, Coinbase und Fawaz Currency API). Diese Anfragen enthalten Währungscodes und sonst nichts.",
+          "Wie jede Anfrage im Internet geben sie der angefragten Quelle deine IP-Adresse preis. Dafür gilt die Datenschutzerklärung dieser Quelle."
         ]
       },
       {
         "title": "Kein Tracking",
         "body": [
-          "Die App enthält keinen Code für Analyse, Werbung oder Tracking und keine SDKs von Drittanbietern. Sie verwendet weder deinen Standort noch deine Kontakte, Fotos oder andere persönliche Informationen."
+          "Die App enthält keinen Code für Analyse, Werbung oder Tracking und keine SDKs von Drittanbietern. Sie nutzt weder deinen Standort noch deine Kontakte, Fotos oder andere persönliche Informationen."
         ]
       },
       {
-        "title": "Kontakt mit uns",
+        "title": "Wenn du uns schreibst",
         "body": [
-          "Wenn du uns eine E-Mail schreibst, verwenden wir deine Nachricht und deine Adresse nur, um dir zu antworten. Wir geben sie an niemanden weiter."
+          "Deine Nachricht und deine E-Mail-Adresse verwenden wir nur, um dir zu antworten, und wir geben sie an niemanden weiter."
         ]
       },
       {
         "title": "Kinder",
         "body": [
-          "Die App ist für alle Altersgruppen geeignet und erhebt von niemandem Daten."
+          "Die App ist für jedes Alter geeignet und erhebt von niemandem Daten, auch nicht von Kindern."
         ]
       },
       {
         "title": "Änderungen",
         "body": [
-          "Wenn sich diese Datenschutzerklärung ändert, wird die neue Fassung mit neuem Datum auf dieser Seite veröffentlicht."
+          "Wenn wir diese Erklärung ändern, veröffentlichen wir die neue Fassung hier mit neuem Datum."
         ]
       },
       {
@@ -251,19 +257,19 @@
   "terms": {
     "title": "Nutzungsbedingungen",
     "updated": "Zuletzt aktualisiert: {date}",
-    "intro": "Diese Bedingungen gelten für Florin Currency („die App“) von Huntly Digital. Die App wird dir unter Apples Standard-Endbenutzer-Lizenzvertrag für lizenzierte Apps (Standard-EULA) lizenziert; diese Bedingungen ergänzen einige Punkte speziell für Florin.",
+    "intro": "Diese Bedingungen gelten für Florin Currency („die App“) von Huntly Digital. Die App wird dir unter Apples Standard-Lizenzvertrag für Endnutzer lizenzierter Apps (EULA) lizenziert. Die folgenden Punkte gelten speziell für Florin.",
     "sections": [
       {
-        "title": "Nur zur Information",
+        "title": "Kurse dienen nur zur Information",
         "body": [
-          "Die Wechselkurse in der App stammen von Drittquellen und dienen nur zur Information. Sie können verzögert, unvollständig oder ungenau sein und stellen kein Angebot zum Kauf oder Verkauf einer Währung oder eines Vermögenswerts dar.",
-          "Die App bietet keine Finanz-, Anlage- oder Steuerberatung. Prüfe die Kurse bei deiner Bank oder deinem Wechseldienst, bevor du finanzielle Entscheidungen triffst."
+          "Die Wechselkurse in der App stammen aus Quellen von Drittanbietern und dienen nur zur Information. Sie können verzögert, unvollständig oder falsch sein und sind kein Angebot zum Kauf oder Verkauf einer Währung oder eines Vermögenswerts.",
+          "Florin bietet keine Finanz-, Anlage- oder Steuerberatung. Prüf den Kurs bei deiner Bank oder deinem Wechselanbieter, bevor du eine finanzielle Entscheidung triffst."
         ]
       },
       {
-        "title": "Drittquellen",
+        "title": "Quellen von Drittanbietern",
         "body": [
-          "Die Kursquellen werden von Dritten zu deren eigenen Bedingungen betrieben. Wir haben keinen Einfluss auf ihre Verfügbarkeit oder Genauigkeit, und eine Quelle kann jederzeit ausfallen oder sich ändern."
+          "Die Kursquellen werden von anderen Unternehmen nach deren eigenen Bedingungen betrieben. Ob sie verfügbar und korrekt sind, liegt nicht in unserer Hand, und jede von ihnen kann sich jederzeit ändern oder nicht mehr funktionieren."
         ]
       },
       {
@@ -275,13 +281,13 @@
       {
         "title": "Haftungsbeschränkung",
         "body": [
-          "Soweit gesetzlich zulässig, haftet Huntly Digital nicht für Schäden oder Verluste, die aus der Nutzung der App oder der darin angezeigten Kurse entstehen."
+          "Soweit gesetzlich zulässig, haftet Huntly Digital nicht für Verluste, die aus der Nutzung der App oder der darin angezeigten Kurse entstehen."
         ]
       },
       {
         "title": "Änderungen",
         "body": [
-          "Wir können diese Bedingungen aktualisieren. Die neue Fassung wird mit neuem Datum auf dieser Seite veröffentlicht."
+          "Wir können diese Bedingungen aktualisieren. Die neue Fassung erscheint auf dieser Seite mit neuem Datum."
         ]
       },
       {
@@ -293,17 +299,17 @@
     ]
   },
   "footer": {
-    "tagline": "Ein ruhiger, präziser Währungsrechner.",
+    "tagline": "Ein Währungsrechner, der eine Sache macht, und die richtig gut.",
     "product": "Produkt",
     "legal": "Rechtliches",
     "contact": "Kontakt",
-    "eula": "Apple Standard-EULA",
-    "madeBy": "Mit Sorgfalt gemacht von Huntly Digital",
-    "rights": "© 2026 Huntly Digital. Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc."
+    "eula": "Apples Standard-EULA",
+    "madeBy": "Gemacht von Huntly Digital",
+    "rights": "© 2026 Huntly Digital. Apple, das Apple-Logo, iPhone und iPad sind Marken von Apple Inc."
   },
   "notFound": {
-    "title": "Seite nicht gefunden",
-    "text": "Die gesuchte Seite existiert nicht.",
+    "title": "Hier ist nichts",
+    "text": "Diese Seite gibt es nicht, oder sie ist umgezogen.",
     "back": "Zur Startseite"
   }
 }
