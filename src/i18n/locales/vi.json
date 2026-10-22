@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Florin — Chuyển đổi tiền tệ cho iPhone và iPad",
+    "description": "Ứng dụng chuyển đổi tiền tệ nhẹ nhàng và chính xác. Một số tiền ở mọi loại tiền tệ của bạn, máy tính thực thụ, tiền mã hóa và kim loại quý — và dùng được khi ngoại tuyến."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "guide": "Hướng dẫn",
+    "support": "Hỗ trợ",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "download": "Tải về",
+    "menu": "Menu",
+    "language": "Ngôn ngữ"
+  },
+  "appStore": {
+    "badgeTop": "Tải về trên",
+    "badgeBottom": "App Store"
+  },
+  "hero": {
+    "eyebrow": "Ứng dụng chuyển đổi tiền tệ cho iPhone và iPad",
+    "title": "Một số tiền.\nMọi loại tiền tệ.",
+    "lede": "Florin hiển thị một số tiền ở mọi loại tiền tệ của bạn cùng lúc. Nhập bằng máy tính thực thụ, thêm tiền mã hóa và kim loại quý, và vẫn quy đổi được khi ngoại tuyến.",
+    "note": "Miễn phí · Không cần tài khoản · Không quảng cáo · Dùng được ngoại tuyến"
+  },
+  "features": {
+    "title": "Nhẹ nhàng, chính xác và riêng tư",
+    "lede": "Mọi điều một ứng dụng chuyển đổi tiền tệ nên làm — và không gì thừa thãi.",
+    "items": [
+      {
+        "title": "Mọi loại tiền trên một màn hình",
+        "text": "Chạm vào bất kỳ hàng nào và nhập số — các loại tiền khác cập nhật ngay lập tức. Thêm, xóa và sắp xếp lại các hàng cho chuyến đi, tiền lương hay khoản tiết kiệm của bạn."
+      },
+      {
+        "title": "Máy tính đúng nghĩa",
+        "text": "Cộng, trừ, nhân, chia ngay trong ô số tiền, đúng thứ tự phép tính. Chia hóa đơn, thêm tiền tip rồi quy đổi kết quả."
+      },
+      {
+        "title": "Dùng được ngoại tuyến",
+        "text": "Tỷ giá được lưu trên thiết bị, nên Florin vẫn mở và quy đổi khi không có mạng — trên máy bay, ở nước ngoài, bất cứ đâu. Một chỉ báo nhỏ luôn cho biết tỷ giá được cập nhật cách đây bao lâu."
+      },
+      {
+        "title": "Tiền mã hóa và kim loại quý",
+        "text": "Hơn 40 loại tiền tệ, Bitcoin, Ethereum và các đồng coin hàng đầu khác, cùng vàng, bạc, bạch kim và palađi — theo ounce troy, gam hoặc kilôgam."
+      },
+      {
+        "title": "Bạn chọn nguồn",
+        "text": "Chọn nơi lấy tỷ giá, riêng cho tiền tệ, tiền mã hóa và kim loại — từ tỷ giá chính thức của Ngân hàng Trung ương châu Âu đến giá tiền mã hóa trực tiếp."
+      },
+      {
+        "title": "Theo cách của bạn",
+        "text": "Bốn chủ đề, năm màu nhấn và bốn phông chữ số. Định dạng số và định dạng sao chép theo ý bạn, cùng tiếng tách bàn phím và rung nếu bạn thích."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Xem kỹ hơn",
+    "captions": [
+      "Một số tiền, mọi loại tiền tệ",
+      "Máy tính thực thụ tích hợp sẵn",
+      "Có cả tiền mã hóa lẫn kim loại quý"
+    ]
+  },
+  "sources": {
+    "title": "Bạn chọn nguồn tỷ giá",
+    "lede": "Florin lấy dữ liệu trực tiếp từ từng nguồn — không có máy chủ Florin nào ở giữa. Chọn nguồn cho từng loại tài sản trong Cài đặt → Nguồn tỷ giá.",
+    "kinds": {
+      "fiat": "Tiền tệ",
+      "crypto": "Tiền mã hóa",
+      "metal": "Kim loại"
+    },
+    "frequency": {
+      "daily": "Cập nhật hằng ngày",
+      "twiceDaily": "Cập nhật hai lần mỗi ngày",
+      "live": "Trực tiếp"
+    },
+    "default": "Mặc định",
+    "note": "Tất cả các nguồn đều miễn phí và không cần tài khoản. Tỷ giá chỉ mang tính tham khảo và có thể khác với tỷ giá mà ngân hàng hoặc điểm đổi tiền của bạn đưa ra."
+  },
+  "privacyTeaser": {
+    "title": "Riêng tư ngay từ thiết kế",
+    "text": "Không tài khoản, không quảng cáo, không phân tích, không theo dõi. Các loại tiền tệ và cài đặt của bạn không bao giờ rời khỏi thiết bị.",
+    "link": "Đọc chính sách quyền riêng tư"
+  },
+  "cta": {
+    "title": "Quy đổi mọi thứ, ở mọi nơi",
+    "text": "Miễn phí trên App Store cho iPhone và iPad."
+  },
+  "guide": {
+    "title": "Hướng dẫn",
+    "lede": "Mọi điều Florin có thể làm, chỉ trong vài phút.",
+    "sections": [
+      {
+        "title": "Bắt đầu",
+        "body": [
+          "Ở lần mở đầu tiên, Florin gợi ý đồng tiền chính của bạn dựa trên khu vực và hỏi bạn cần những loại tiền tệ nào khác. Bạn có thể thay đổi mọi thứ sau này.",
+          "Tỷ giá của toàn bộ danh mục đã có sẵn trên thiết bị, nên Florin hoạt động ngay từ lần mở đầu tiên — kể cả khi ngoại tuyến."
+        ]
+      },
+      {
+        "title": "Quy đổi",
+        "body": [
+          "Chạm vào một hàng để chọn hàng đó và nhập số tiền trên bàn phím số. Mọi hàng khác hiển thị cùng số tiền đó theo loại tiền của hàng.",
+          "Chạm vào hàng khác để đổi loại tiền đang chọn — số tiền được giữ nguyên."
+        ]
+      },
+      {
+        "title": "Máy tính",
+        "body": [
+          "Dùng + − × ÷ ngay trong số tiền. Florin tuân theo thứ tự phép tính thông thường, giống như ứng dụng Máy tính của iOS: 100 + 20 × 3 bằng 160.",
+          "Hàng đang chọn hiển thị biểu thức và kết quả; các hàng khác quy đổi kết quả đó."
+        ]
+      },
+      {
+        "title": "Thêm, xóa và sắp xếp lại",
+        "body": [
+          "Chạm + để thêm loại tiền: tìm theo mã hoặc tên bằng bất kỳ ngôn ngữ nào — “dollar” hay “đô la” đều tìm ra USD.",
+          "Vuốt một hàng sang trái để xóa. Chạm và giữ một hàng rồi kéo để sắp xếp lại. Không thể xóa loại tiền cuối cùng."
+        ]
+      },
+      {
+        "title": "Tỷ giá và chỉ báo cập nhật",
+        "body": [
+          "Chỉ báo ở trên cùng cho biết lần cuối tỷ giá được cập nhật. Florin tự động làm mới tỷ giá khi đang mở và cả khi chạy nền; chạm vào chỉ báo để làm mới ngay.",
+          "Nếu một nguồn không hỗ trợ một loại tiền nào đó, hàng của loại tiền đó sẽ hiển thị “—”. Hãy chọn nguồn khác cho loại tài sản đó trong Cài đặt → Nguồn tỷ giá."
+        ]
+      },
+      {
+        "title": "Sao chép",
+        "body": [
+          "Nút sao chép đưa tất cả các hàng vào bộ nhớ tạm. Trong Cài đặt → Định dạng sao chép, hãy chọn bố cục — văn bản căn thẳng, cột, văn bản thuần hoặc CSV — và các trường cần đưa vào: cờ, mã, tên, số tiền."
+        ]
+      },
+      {
+        "title": "Theo cách của bạn",
+        "body": [
+          "Cài đặt → Chủ đề & phông chữ: bốn chủ đề, năm màu nhấn và bốn phông chữ số.",
+          "Cài đặt → Định dạng số: 1,234.56, 1 234,56, 1.234,56 và nhiều hơn nữa. Cài đặt → Đơn vị: ounce troy, gam hoặc kilôgam cho kim loại. Cài đặt → Âm thanh & rung: tiếng tách bàn phím và rung."
+        ]
+      },
+      {
+        "title": "Ngôn ngữ",
+        "body": [
+          "Florin dùng ngôn ngữ của thiết bị. Để dùng ngôn ngữ khác chỉ riêng cho Florin, hãy mở ứng dụng Cài đặt trên iPhone → Ứng dụng → Florin → Ngôn ngữ."
+        ]
+      },
+      {
+        "title": "Phím tắt trên iPad và Mac",
+        "body": [
+          "Nhập chữ số và + − * / trên bàn phím vật lý, Delete để xóa, ⌘C để sao chép tất cả các hàng, Esc để đóng trang cài đặt."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Hỗ trợ",
+    "lede": "Bạn phát hiện lỗi, thiếu một loại tiền tệ hay có ý tưởng? Hãy viết cho chúng tôi — chúng tôi đọc mọi tin nhắn.",
+    "emailCta": "Gửi email hỗ trợ",
+    "response": "Chúng tôi thường phản hồi trong vòng hai ngày làm việc.",
+    "include": "Bạn nên ghi kèm thiết bị, phiên bản iOS và phiên bản Florin (Cài đặt → cuối trang).",
+    "faqTitle": "Câu hỏi thường gặp",
+    "faq": [
+      {
+        "q": "Florin có dùng được khi không có internet không?",
+        "a": "Có. Tỷ giá được lưu trên thiết bị, nên Florin vẫn mở và quy đổi khi ngoại tuyến. Khi có mạng trở lại, ứng dụng sẽ tự động làm mới tỷ giá."
+      },
+      {
+        "q": "Tỷ giá mới đến mức nào?",
+        "a": "Tùy vào nguồn bạn chọn: các nguồn tiền tệ như Ngân hàng Trung ương châu Âu cập nhật mỗi ngày một lần, còn nguồn tiền mã hóa là trực tiếp. Chỉ báo ở trên cùng luôn cho biết tỷ giá của bạn đã được cập nhật cách đây bao lâu."
+      },
+      {
+        "q": "Vì sao một loại tiền hiển thị “—”?",
+        "a": "Nguồn đã chọn không hỗ trợ loại tiền đó. Hãy chọn nguồn khác trong Cài đặt → Nguồn tỷ giá."
+      },
+      {
+        "q": "Vì sao tỷ giá khác với ngân hàng của tôi?",
+        "a": "Florin hiển thị tỷ giá tham chiếu thị trường. Ngân hàng, thẻ và điểm đổi tiền cộng thêm biên lợi nhuận và phí riêng, nên tỷ giá bạn nhận được thường sẽ khác."
+      },
+      {
+        "q": "Florin có miễn phí không?",
+        "a": "Có. Florin miễn phí, không quảng cáo và không cần tài khoản."
+      },
+      {
+        "q": "Các bạn có thu thập dữ liệu nào không?",
+        "a": "Không. Florin không có phân tích, quảng cáo hay theo dõi. Mọi thứ đều nằm trên thiết bị của bạn. Xem chính sách quyền riêng tư để biết chi tiết."
+      },
+      {
+        "q": "Tôi có thể dùng Florin trên iPad không?",
+        "a": "Có. Trên iPad, bàn phím số luôn nằm cạnh các loại tiền tệ của bạn, và bạn có thể nhập bằng bàn phím vật lý."
+      },
+      {
+        "q": "Làm sao để đổi ngôn ngữ?",
+        "a": "Florin dùng ngôn ngữ của thiết bị. Để chọn ngôn ngữ riêng cho Florin, hãy mở Cài đặt → Ứng dụng → Florin → Ngôn ngữ."
+      },
+      {
+        "q": "Thiếu loại tiền tôi cần. Tôi có thể làm gì?",
+        "a": "Hãy viết cho chúng tôi và cho biết bạn cần loại tiền tệ hay đồng coin nào — chúng tôi bổ sung dựa trên yêu cầu."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Chính sách quyền riêng tư",
+    "updated": "Cập nhật lần cuối: {date}",
+    "intro": "Florin Currency (“ứng dụng”) do Huntly Digital phát triển. Chúng tôi không thu thập, lưu trữ hay chia sẻ bất kỳ dữ liệu cá nhân nào.",
+    "sections": [
+      {
+        "title": "Dữ liệu trên thiết bị của bạn",
+        "body": [
+          "Các loại tiền tệ, cài đặt và tỷ giá được lưu đệm của bạn chỉ được lưu trên thiết bị của bạn. Chúng tôi không có máy chủ và không có quyền truy cập vào dữ liệu này. Xóa ứng dụng sẽ xóa dữ liệu này."
+        ]
+      },
+      {
+        "title": "Tỷ giá",
+        "body": [
+          "Để cập nhật tỷ giá, ứng dụng yêu cầu trực tiếp từ các nguồn tỷ giá công khai mà bạn chọn trong Cài đặt → Nguồn tỷ giá (mặc định là ExchangeRate-API, Coinbase và Fawaz Currency API). Các yêu cầu này chỉ chứa mã tiền tệ.",
+          "Như mọi yêu cầu qua internet, các yêu cầu này để lộ địa chỉ IP của bạn cho nguồn đó; chính sách quyền riêng tư của chính nguồn đó sẽ được áp dụng."
+        ]
+      },
+      {
+        "title": "Không theo dõi",
+        "body": [
+          "Ứng dụng không chứa mã phân tích, quảng cáo hay theo dõi và không có SDK của bên thứ ba. Ứng dụng không sử dụng vị trí, danh bạ, ảnh hay bất kỳ thông tin cá nhân nào khác của bạn."
+        ]
+      },
+      {
+        "title": "Liên hệ với chúng tôi",
+        "body": [
+          "Nếu bạn gửi email cho chúng tôi, chúng tôi chỉ dùng tin nhắn và địa chỉ của bạn để trả lời bạn. Chúng tôi không chia sẻ chúng với bất kỳ ai."
+        ]
+      },
+      {
+        "title": "Trẻ em",
+        "body": [
+          "Ứng dụng phù hợp với mọi lứa tuổi và không thu thập dữ liệu của bất kỳ ai."
+        ]
+      },
+      {
+        "title": "Thay đổi",
+        "body": [
+          "Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng trên trang này kèm ngày mới."
+        ]
+      },
+      {
+        "title": "Liên hệ",
+        "body": [
+          "Câu hỏi về quyền riêng tư: {email}."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Điều khoản sử dụng",
+    "updated": "Cập nhật lần cuối: {date}",
+    "intro": "Các điều khoản này áp dụng cho Florin Currency (“ứng dụng”) của Huntly Digital. Ứng dụng được cấp phép cho bạn theo Thỏa thuận cấp phép người dùng cuối tiêu chuẩn cho ứng dụng được cấp phép của Apple; các điều khoản này bổ sung một số điểm riêng cho Florin.",
+    "sections": [
+      {
+        "title": "Chỉ mang tính tham khảo",
+        "body": [
+          "Tỷ giá trong ứng dụng đến từ các nguồn bên thứ ba và chỉ được cung cấp để tham khảo. Tỷ giá có thể bị chậm, không đầy đủ hoặc không chính xác, và không phải là lời chào mua hay chào bán bất kỳ loại tiền tệ hoặc tài sản nào.",
+          "Ứng dụng không cung cấp tư vấn tài chính, đầu tư hay thuế. Hãy kiểm tra tỷ giá với ngân hàng hoặc nhà cung cấp dịch vụ đổi tiền của bạn trước khi đưa ra quyết định tài chính."
+        ]
+      },
+      {
+        "title": "Nguồn bên thứ ba",
+        "body": [
+          "Các nguồn tỷ giá do bên thứ ba vận hành theo điều khoản riêng của họ. Chúng tôi không kiểm soát tính sẵn có hay độ chính xác của các nguồn này, và một nguồn có thể ngừng hoạt động hoặc thay đổi bất cứ lúc nào."
+        ]
+      },
+      {
+        "title": "Không bảo đảm",
+        "body": [
+          "Ứng dụng được cung cấp “nguyên trạng”, không có bất kỳ bảo đảm nào, trong phạm vi pháp luật cho phép."
+        ]
+      },
+      {
+        "title": "Giới hạn trách nhiệm",
+        "body": [
+          "Trong phạm vi pháp luật cho phép, Huntly Digital không chịu trách nhiệm về bất kỳ tổn thất nào phát sinh từ việc sử dụng ứng dụng hoặc các tỷ giá mà ứng dụng hiển thị."
+        ]
+      },
+      {
+        "title": "Thay đổi",
+        "body": [
+          "Chúng tôi có thể cập nhật các điều khoản này. Phiên bản mới sẽ được đăng trên trang này kèm ngày mới."
+        ]
+      },
+      {
+        "title": "Liên hệ",
+        "body": [
+          "Câu hỏi về các điều khoản này: {email}."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Ứng dụng chuyển đổi tiền tệ nhẹ nhàng và chính xác.",
+    "product": "Sản phẩm",
+    "legal": "Pháp lý",
+    "contact": "Liên hệ",
+    "eula": "EULA tiêu chuẩn của Apple",
+    "madeBy": "Được tạo bởi Huntly Digital",
+    "rights": "© 2026 Huntly Digital. Apple, logo Apple, iPhone và iPad là nhãn hiệu của Apple Inc."
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "text": "Trang bạn đang tìm không tồn tại.",
+    "back": "Về trang chủ"
+  }
+}

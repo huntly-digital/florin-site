@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Florin — Currency Converter for iPhone and iPad",
+    "description": "A calm, precise currency converter. One amount in all your currencies, a real calculator, crypto and precious metals — and it works offline."
+  },
+  "nav": {
+    "home": "Home",
+    "guide": "Guide",
+    "support": "Support",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "download": "Download",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "appStore": {
+    "badgeTop": "Download on the",
+    "badgeBottom": "App Store"
+  },
+  "hero": {
+    "eyebrow": "Currency converter for iPhone and iPad",
+    "title": "One amount.\nEvery currency.",
+    "lede": "Florin shows one amount in all your currencies at once. Type with a real calculator, add crypto and precious metals, and keep converting when you're offline.",
+    "note": "Free · No account · No ads · Works offline"
+  },
+  "features": {
+    "title": "Calm, precise and private",
+    "lede": "Everything a currency converter should do — and nothing it shouldn't.",
+    "items": [
+      {
+        "title": "All your currencies on one screen",
+        "text": "Tap any row and type — every other currency updates instantly. Add, remove and reorder rows for your trips, your salary or your savings."
+      },
+      {
+        "title": "A calculator that works like one",
+        "text": "Add, subtract, multiply and divide right in the amount, with proper order of operations. Split a bill, add a tip, convert the result."
+      },
+      {
+        "title": "Works offline",
+        "text": "Rates are stored on your device, so Florin opens and converts without a connection — on a plane, abroad, anywhere. A small indicator always shows how fresh they are."
+      },
+      {
+        "title": "Crypto and precious metals",
+        "text": "40+ currencies, Bitcoin, Ethereum and other top coins, plus gold, silver, platinum and palladium — per troy ounce, gram or kilogram."
+      },
+      {
+        "title": "You choose the source",
+        "text": "Pick where rates come from, separately for currencies, crypto and metals — from official European Central Bank rates to live crypto prices."
+      },
+      {
+        "title": "Made to fit you",
+        "text": "Four themes, five accent colors and four number fonts. Your number format, your copy format, keyboard clicks and haptics if you like them."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "A closer look",
+    "captions": [
+      "One amount, every currency",
+      "A real calculator built in",
+      "Crypto and precious metals too"
+    ]
+  },
+  "sources": {
+    "title": "You choose where rates come from",
+    "lede": "Florin asks each source directly — there is no Florin server in between. Choose a source for each kind of asset in Settings → Rate Sources.",
+    "kinds": {
+      "fiat": "Currencies",
+      "crypto": "Crypto",
+      "metal": "Metals"
+    },
+    "frequency": {
+      "daily": "Updated daily",
+      "twiceDaily": "Updated twice a day",
+      "live": "Live"
+    },
+    "default": "Default",
+    "note": "All sources are free and need no account. Rates are for information only and may differ from the rates your bank or exchange office offers."
+  },
+  "privacyTeaser": {
+    "title": "Private by design",
+    "text": "No account, no ads, no analytics, no tracking. Your currencies and settings never leave your device.",
+    "link": "Read the privacy policy"
+  },
+  "cta": {
+    "title": "Convert anything, anywhere",
+    "text": "Free on the App Store for iPhone and iPad."
+  },
+  "guide": {
+    "title": "Guide",
+    "lede": "Everything Florin can do, in a few minutes.",
+    "sections": [
+      {
+        "title": "Getting started",
+        "body": [
+          "On first launch Florin suggests your home currency from your region and asks which other currencies you need. You can change everything later.",
+          "Rates for the whole catalog are already on your device, so Florin works from the very first launch — even offline."
+        ]
+      },
+      {
+        "title": "Converting",
+        "body": [
+          "Tap a row to make it active and type the amount on the keypad. Every other row shows the same amount in its currency.",
+          "Tap another row to switch the active currency — the amount carries over."
+        ]
+      },
+      {
+        "title": "The calculator",
+        "body": [
+          "Use + − × ÷ right in the amount. Florin follows the usual order of operations, like the iOS Calculator: 100 + 20 × 3 is 160.",
+          "The active row shows the expression and its result; the other rows convert the result."
+        ]
+      },
+      {
+        "title": "Adding, removing and reordering",
+        "body": [
+          "Tap + to add a currency: search by code or name in any language — “dollar” finds USD everywhere.",
+          "Swipe a row to the left to remove it. Touch and hold a row, then drag to reorder. The last currency can't be removed."
+        ]
+      },
+      {
+        "title": "Rates and the freshness indicator",
+        "body": [
+          "The indicator at the top shows when rates were last updated. Florin refreshes them automatically while it's open and in the background; tap the indicator to refresh now.",
+          "If a source doesn't cover a currency, its row shows “—”. Choose another source for that kind of asset in Settings → Rate Sources."
+        ]
+      },
+      {
+        "title": "Copying",
+        "body": [
+          "The copy button puts all rows on the clipboard. In Settings → Copy Format choose the layout — aligned text, columns, plain text or CSV — and which fields to include: flag, code, name, amount."
+        ]
+      },
+      {
+        "title": "Making it yours",
+        "body": [
+          "Settings → Theme & Font: four themes, five accent colors and four number fonts.",
+          "Settings → Number Format: 1,234.56, 1 234,56, 1.234,56 and more. Settings → Units: troy ounces, grams or kilograms for metals. Settings → Sound & Haptics: keyboard clicks and vibration."
+        ]
+      },
+      {
+        "title": "Language",
+        "body": [
+          "Florin follows your device language. To use a different language just for Florin, open the iPhone Settings app → Apps → Florin → Language."
+        ]
+      },
+      {
+        "title": "Keyboard shortcuts on iPad and Mac",
+        "body": [
+          "Type digits and + − * / on a hardware keyboard, Delete to erase, ⌘C to copy all rows, Esc to close a settings page."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Support",
+    "lede": "Found a bug, missing a currency or have an idea? Write to us — we read every message.",
+    "emailCta": "Email support",
+    "response": "We usually reply within two business days.",
+    "include": "It helps to include your device, iOS version and Florin version (Settings → bottom of the page).",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does Florin work without internet?",
+        "a": "Yes. Rates are stored on your device, so Florin opens and converts offline. When you're back online it refreshes them automatically."
+      },
+      {
+        "q": "How fresh are the rates?",
+        "a": "It depends on the source you choose: currency sources such as the European Central Bank update once a day, crypto sources are live. The indicator at the top always shows the age of your rates."
+      },
+      {
+        "q": "Why does a currency show “—”?",
+        "a": "The selected source doesn't cover that currency. Choose another source in Settings → Rate Sources."
+      },
+      {
+        "q": "Why is the rate different from my bank's?",
+        "a": "Florin shows market reference rates. Banks, cards and exchange offices add their own margin and fees, so the rate you get will usually differ."
+      },
+      {
+        "q": "Is Florin free?",
+        "a": "Yes. Florin is free, with no ads and no account."
+      },
+      {
+        "q": "Do you collect any data?",
+        "a": "No. Florin has no analytics, no ads and no tracking. Everything stays on your device. See the privacy policy for details."
+      },
+      {
+        "q": "Can I use Florin on iPad?",
+        "a": "Yes. On iPad the keypad stays next to your currencies, and you can type on a hardware keyboard."
+      },
+      {
+        "q": "How do I change the language?",
+        "a": "Florin follows your device language. To pick a language just for Florin, open Settings → Apps → Florin → Language."
+      },
+      {
+        "q": "A currency I need is missing. What can I do?",
+        "a": "Write to us and tell us which currency or coin you need — we add new ones based on requests."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: {date}",
+    "intro": "Florin Currency (“the app”) is made by Huntly Digital. We do not collect, store or share any personal data.",
+    "sections": [
+      {
+        "title": "Data on your device",
+        "body": [
+          "Your currencies, settings and cached exchange rates are stored only on your device. We have no servers and no access to this data. Deleting the app removes it."
+        ]
+      },
+      {
+        "title": "Exchange rates",
+        "body": [
+          "To update rates, the app requests them directly from the public rate sources you select in Settings → Rate Sources (by default ExchangeRate-API, Coinbase and Fawaz Currency API). These requests contain only currency codes.",
+          "Like any internet request, they reveal your IP address to that source; their own privacy policies apply."
+        ]
+      },
+      {
+        "title": "No tracking",
+        "body": [
+          "The app contains no analytics, advertising or tracking code and no third-party SDKs. It does not use your location, contacts, photos or any other personal information."
+        ]
+      },
+      {
+        "title": "Contacting us",
+        "body": [
+          "If you email us, we use your message and address only to reply to you. We don't share them with anyone."
+        ]
+      },
+      {
+        "title": "Children",
+        "body": [
+          "The app is suitable for all ages and collects no data from anyone."
+        ]
+      },
+      {
+        "title": "Changes",
+        "body": [
+          "If this policy changes, the new version will be published on this page with a new date."
+        ]
+      },
+      {
+        "title": "Contact",
+        "body": [
+          "Questions about privacy: {email}."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "updated": "Last updated: {date}",
+    "intro": "These terms apply to Florin Currency (“the app”) by Huntly Digital. The app is licensed to you under Apple's Standard Licensed Application End User License Agreement; these terms add a few points specific to Florin.",
+    "sections": [
+      {
+        "title": "Information only",
+        "body": [
+          "Exchange rates in the app come from third-party sources and are provided for information only. They may be delayed, incomplete or inaccurate, and they are not an offer to buy or sell any currency or asset.",
+          "The app does not provide financial, investment or tax advice. Check rates with your bank or exchange provider before making financial decisions."
+        ]
+      },
+      {
+        "title": "Third-party sources",
+        "body": [
+          "Rate sources are operated by third parties under their own terms. We don't control their availability or accuracy, and a source may stop working or change at any time."
+        ]
+      },
+      {
+        "title": "No warranty",
+        "body": [
+          "The app is provided “as is”, without warranties of any kind, to the extent permitted by law."
+        ]
+      },
+      {
+        "title": "Limitation of liability",
+        "body": [
+          "To the extent permitted by law, Huntly Digital is not liable for any loss arising from the use of the app or of the rates it shows."
+        ]
+      },
+      {
+        "title": "Changes",
+        "body": [
+          "We may update these terms. The new version will be published on this page with a new date."
+        ]
+      },
+      {
+        "title": "Contact",
+        "body": [
+          "Questions about these terms: {email}."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "A calm, precise currency converter.",
+    "product": "Product",
+    "legal": "Legal",
+    "contact": "Contact",
+    "eula": "Apple Standard EULA",
+    "madeBy": "Crafted by Huntly Digital",
+    "rights": "© 2026 Huntly Digital. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you're looking for doesn't exist.",
+    "back": "Back to home"
+  }
+}

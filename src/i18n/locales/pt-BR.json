@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Florin — Conversor de Moedas para iPhone e iPad",
+    "description": "Um conversor de moedas tranquilo e preciso. Um valor em todas as suas moedas, uma calculadora de verdade, cripto e metais preciosos — e funciona offline."
+  },
+  "nav": {
+    "home": "Início",
+    "guide": "Guia",
+    "support": "Suporte",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "download": "Baixar",
+    "menu": "Menu",
+    "language": "Idioma"
+  },
+  "appStore": {
+    "badgeTop": "Baixar na",
+    "badgeBottom": "App Store"
+  },
+  "hero": {
+    "eyebrow": "Conversor de moedas para iPhone e iPad",
+    "title": "Um valor.\nTodas as moedas.",
+    "lede": "O Florin mostra um valor em todas as suas moedas de uma vez. Digite com uma calculadora de verdade, adicione cripto e metais preciosos e continue convertendo mesmo offline.",
+    "note": "Grátis · Sem conta · Sem anúncios · Funciona offline"
+  },
+  "features": {
+    "title": "Tranquilo, preciso e privado",
+    "lede": "Tudo o que um conversor de moedas deve fazer — e nada do que não deveria.",
+    "items": [
+      {
+        "title": "Todas as suas moedas em uma tela",
+        "text": "Toque em qualquer linha e digite: todas as outras moedas se atualizam na hora. Adicione, remova e reordene linhas para suas viagens, seu salário ou suas economias."
+      },
+      {
+        "title": "Uma calculadora de verdade",
+        "text": "Some, subtraia, multiplique e divida direto no valor, respeitando a ordem das operações. Divida a conta, acrescente a gorjeta e converta o resultado."
+      },
+      {
+        "title": "Funciona offline",
+        "text": "As cotações ficam salvas no seu dispositivo, então o Florin abre e converte sem conexão — no avião, no exterior, em qualquer lugar. Um pequeno indicador sempre mostra o quão recentes elas estão."
+      },
+      {
+        "title": "Cripto e metais preciosos",
+        "text": "Mais de 40 moedas, Bitcoin, Ethereum e outras das principais criptomoedas, além de ouro, prata, platina e paládio — por onça troy, grama ou quilograma."
+      },
+      {
+        "title": "Você escolhe a fonte",
+        "text": "Escolha de onde vêm as cotações, separadamente para moedas, cripto e metais — das taxas oficiais do Banco Central Europeu aos preços de cripto em tempo real."
+      },
+      {
+        "title": "Do seu jeito",
+        "text": "Quatro temas, cinco cores de destaque e quatro fontes numéricas. Seu formato numérico, seu formato de cópia e, se você curtir, clique do teclado e vibração."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Veja de perto",
+    "captions": [
+      "Um valor, todas as moedas",
+      "Calculadora de verdade embutida",
+      "Cripto e metais preciosos também"
+    ]
+  },
+  "sources": {
+    "title": "Você escolhe de onde vêm as cotações",
+    "lede": "O Florin consulta cada fonte diretamente — não há nenhum servidor do Florin no meio. Escolha uma fonte para cada tipo de ativo em Ajustes → Fontes de cotação.",
+    "kinds": {
+      "fiat": "Moedas",
+      "crypto": "Criptomoedas",
+      "metal": "Metais"
+    },
+    "frequency": {
+      "daily": "Atualizada diariamente",
+      "twiceDaily": "Atualizada duas vezes ao dia",
+      "live": "Em tempo real"
+    },
+    "default": "Padrão",
+    "note": "Todas as fontes são gratuitas e não exigem conta. As cotações são apenas informativas e podem ser diferentes das oferecidas pelo seu banco ou casa de câmbio."
+  },
+  "privacyTeaser": {
+    "title": "Privado por natureza",
+    "text": "Sem conta, sem anúncios, sem análises, sem rastreamento. Suas moedas e ajustes nunca saem do seu dispositivo.",
+    "link": "Leia a política de privacidade"
+  },
+  "cta": {
+    "title": "Converta qualquer coisa, em qualquer lugar",
+    "text": "Grátis na App Store para iPhone e iPad."
+  },
+  "guide": {
+    "title": "Guia",
+    "lede": "Tudo o que o Florin faz, em poucos minutos.",
+    "sections": [
+      {
+        "title": "Primeiros passos",
+        "body": [
+          "Na primeira vez que você abre o app, o Florin sugere sua moeda local com base na sua região e pergunta de quais outras moedas você precisa. Dá para mudar tudo depois.",
+          "As cotações de todo o catálogo já estão no seu dispositivo, então o Florin funciona desde a primeira abertura — mesmo offline."
+        ]
+      },
+      {
+        "title": "Convertendo",
+        "body": [
+          "Toque em uma linha para ativá-la e digite o valor no teclado. Todas as outras linhas mostram o mesmo valor na respectiva moeda.",
+          "Toque em outra linha para trocar a moeda ativa — o valor vai junto."
+        ]
+      },
+      {
+        "title": "A calculadora",
+        "body": [
+          "Use + − × ÷ direto no valor. O Florin segue a ordem habitual das operações, como a Calculadora do iOS: 100 + 20 × 3 dá 160.",
+          "A linha ativa mostra a expressão e o resultado; as outras linhas convertem o resultado."
+        ]
+      },
+      {
+        "title": "Adicionar, remover e reordenar",
+        "body": [
+          "Toque em + para adicionar uma moeda: busque por código ou nome em qualquer idioma — tanto “dollar” quanto “dólar” encontram USD.",
+          "Deslize uma linha para a esquerda para removê-la. Toque e segure uma linha e arraste para reordenar. A última moeda não pode ser removida."
+        ]
+      },
+      {
+        "title": "As cotações e o indicador de atualização",
+        "body": [
+          "O indicador no topo mostra quando as cotações foram atualizadas pela última vez. O Florin as atualiza automaticamente enquanto está aberto e em segundo plano; toque no indicador para atualizar agora.",
+          "Se uma fonte não cobre uma moeda, a linha dela mostra “—”. Escolha outra fonte para esse tipo de ativo em Ajustes → Fontes de cotação."
+        ]
+      },
+      {
+        "title": "Copiando",
+        "body": [
+          "O botão de copiar coloca todas as linhas na área de transferência. Em Ajustes → Formato da cópia, escolha o layout — texto alinhado, colunas, texto simples ou CSV — e quais campos incluir: bandeira, código, nome e valor."
+        ]
+      },
+      {
+        "title": "Do seu jeito",
+        "body": [
+          "Ajustes → Tema e fonte: quatro temas, cinco cores de destaque e quatro fontes numéricas.",
+          "Ajustes → Formato numérico: 1,234.56, 1 234,56, 1.234,56 e outros. Ajustes → Unidades: onças troy, gramas ou quilogramas para metais. Ajustes → Som e vibração: clique do teclado e vibração."
+        ]
+      },
+      {
+        "title": "Idioma",
+        "body": [
+          "O Florin segue o idioma do seu dispositivo. Para usar outro idioma só no Florin, abra o app Ajustes do iPhone → Apps → Florin → Idioma."
+        ]
+      },
+      {
+        "title": "Atalhos de teclado no iPad e no Mac",
+        "body": [
+          "Digite números e + − * / em um teclado físico, Delete para apagar, ⌘C para copiar todas as linhas e Esc para fechar uma página de ajustes."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Suporte",
+    "lede": "Encontrou um bug, sentiu falta de uma moeda ou tem uma ideia? Escreva para nós — lemos todas as mensagens.",
+    "emailCta": "Enviar e-mail ao suporte",
+    "response": "Costumamos responder em até dois dias úteis.",
+    "include": "Ajuda incluir seu dispositivo, a versão do iOS e a versão do Florin (Ajustes → final da página).",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "O Florin funciona sem internet?",
+        "a": "Sim. As cotações ficam salvas no seu dispositivo, então o Florin abre e converte offline. Quando você volta a ficar online, ele as atualiza automaticamente."
+      },
+      {
+        "q": "Quão recentes são as cotações?",
+        "a": "Depende da fonte escolhida: fontes de moedas como o Banco Central Europeu atualizam uma vez por dia; as de cripto são em tempo real. O indicador no topo sempre mostra a idade das suas cotações."
+      },
+      {
+        "q": "Por que uma moeda mostra “—”?",
+        "a": "A fonte selecionada não cobre essa moeda. Escolha outra fonte em Ajustes → Fontes de cotação."
+      },
+      {
+        "q": "Por que a cotação é diferente da do meu banco?",
+        "a": "O Florin mostra cotações de referência do mercado. Bancos, cartões e casas de câmbio acrescentam a própria margem e tarifas, então a cotação que você recebe costuma ser diferente."
+      },
+      {
+        "q": "O Florin é grátis?",
+        "a": "Sim. O Florin é grátis, sem anúncios e sem conta."
+      },
+      {
+        "q": "Vocês coletam algum dado?",
+        "a": "Não. O Florin não tem análises, anúncios nem rastreamento. Tudo fica no seu dispositivo. Veja a política de privacidade para mais detalhes."
+      },
+      {
+        "q": "Posso usar o Florin no iPad?",
+        "a": "Sim. No iPad, o teclado numérico fica ao lado das suas moedas, e você pode digitar em um teclado físico."
+      },
+      {
+        "q": "Como mudo o idioma?",
+        "a": "O Florin segue o idioma do seu dispositivo. Para escolher um idioma só para o Florin, abra Ajustes → Apps → Florin → Idioma."
+      },
+      {
+        "q": "Falta uma moeda de que preciso. O que posso fazer?",
+        "a": "Escreva para nós dizendo de qual moeda ou criptomoeda você precisa — adicionamos novas com base nos pedidos."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "updated": "Última atualização: {date}",
+    "intro": "O Florin Currency (“o app”) é desenvolvido pela Huntly Digital. Não coletamos, armazenamos nem compartilhamos nenhum dado pessoal.",
+    "sections": [
+      {
+        "title": "Dados no seu dispositivo",
+        "body": [
+          "Suas moedas, ajustes e cotações em cache ficam armazenados apenas no seu dispositivo. Não temos servidores nem acesso a esses dados. Ao apagar o app, eles são removidos."
+        ]
+      },
+      {
+        "title": "Cotações",
+        "body": [
+          "Para atualizar as cotações, o app as solicita diretamente às fontes públicas de cotação que você seleciona em Ajustes → Fontes de cotação (por padrão, ExchangeRate-API, Coinbase e Fawaz Currency API). Essas solicitações contêm apenas códigos de moeda.",
+          "Como qualquer solicitação pela internet, elas revelam seu endereço IP para a fonte em questão; aplicam-se as políticas de privacidade dela."
+        ]
+      },
+      {
+        "title": "Sem rastreamento",
+        "body": [
+          "O app não contém código de análise, publicidade ou rastreamento, nem SDKs de terceiros. Ele não usa sua localização, contatos, fotos ou qualquer outra informação pessoal."
+        ]
+      },
+      {
+        "title": "Contato conosco",
+        "body": [
+          "Se você nos enviar um e-mail, usaremos sua mensagem e seu endereço apenas para responder a você. Não os compartilhamos com ninguém."
+        ]
+      },
+      {
+        "title": "Crianças",
+        "body": [
+          "O app é adequado para todas as idades e não coleta dados de ninguém."
+        ]
+      },
+      {
+        "title": "Alterações",
+        "body": [
+          "Se esta política mudar, a nova versão será publicada nesta página com uma nova data."
+        ]
+      },
+      {
+        "title": "Contato",
+        "body": [
+          "Dúvidas sobre privacidade: {email}."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Termos de Uso",
+    "updated": "Última atualização: {date}",
+    "intro": "Estes termos se aplicam ao Florin Currency (“o app”), da Huntly Digital. O app é licenciado a você nos termos do Contrato de Licença de Usuário Final Padrão para Aplicativos Licenciados da Apple; estes termos acrescentam alguns pontos específicos do Florin.",
+    "sections": [
+      {
+        "title": "Apenas para fins informativos",
+        "body": [
+          "As cotações no app vêm de fontes de terceiros e são fornecidas apenas para fins informativos. Elas podem estar atrasadas, incompletas ou imprecisas e não constituem uma oferta de compra ou venda de nenhuma moeda ou ativo.",
+          "O app não oferece aconselhamento financeiro, de investimento ou tributário. Confirme as cotações com seu banco ou casa de câmbio antes de tomar decisões financeiras."
+        ]
+      },
+      {
+        "title": "Fontes de terceiros",
+        "body": [
+          "As fontes de cotação são operadas por terceiros de acordo com os próprios termos. Não controlamos a disponibilidade nem a precisão delas, e uma fonte pode parar de funcionar ou mudar a qualquer momento."
+        ]
+      },
+      {
+        "title": "Sem garantia",
+        "body": [
+          "O app é fornecido “no estado em que se encontra”, sem garantias de nenhum tipo, na medida permitida por lei."
+        ]
+      },
+      {
+        "title": "Limitação de responsabilidade",
+        "body": [
+          "Na medida permitida por lei, a Huntly Digital não se responsabiliza por nenhuma perda decorrente do uso do app ou das cotações que ele exibe."
+        ]
+      },
+      {
+        "title": "Alterações",
+        "body": [
+          "Podemos atualizar estes termos. A nova versão será publicada nesta página com uma nova data."
+        ]
+      },
+      {
+        "title": "Contato",
+        "body": [
+          "Dúvidas sobre estes termos: {email}."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Um conversor de moedas tranquilo e preciso.",
+    "product": "Produto",
+    "legal": "Jurídico",
+    "contact": "Contato",
+    "eula": "EULA padrão da Apple",
+    "madeBy": "Feito pela Huntly Digital",
+    "rights": "© 2026 Huntly Digital. Apple, o logotipo da Apple, iPhone e iPad são marcas comerciais da Apple Inc."
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "text": "A página que você procura não existe.",
+    "back": "Voltar ao início"
+  }
+}

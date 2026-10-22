@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Florin — iPhone ve iPad için Döviz Çevirici",
+    "description": "Sakin ve hassas bir döviz çevirici. Tek bir tutar tüm para birimlerinizde, gerçek bir hesap makinesi, kripto paralar ve değerli metaller — üstelik internet olmadan da çalışır."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "guide": "Kılavuz",
+    "support": "Destek",
+    "privacy": "Gizlilik",
+    "terms": "Koşullar",
+    "download": "İndir",
+    "menu": "Menü",
+    "language": "Dil"
+  },
+  "appStore": {
+    "badgeTop": "App Store'dan",
+    "badgeBottom": "İndirin"
+  },
+  "hero": {
+    "eyebrow": "iPhone ve iPad için döviz çevirici",
+    "title": "Tek tutar.\nTüm para birimleri.",
+    "lede": "Florin tek bir tutarı tüm para birimlerinizde aynı anda gösterir. Gerçek bir hesap makinesiyle yazın, kripto paraları ve değerli metalleri ekleyin, çevrimdışıyken de çevirmeye devam edin.",
+    "note": "Ücretsiz · Hesap gerekmez · Reklam yok · Çevrimdışı çalışır"
+  },
+  "features": {
+    "title": "Sakin, hassas ve gizli",
+    "lede": "Bir döviz çeviricinin yapması gereken her şey — fazlası değil.",
+    "items": [
+      {
+        "title": "Tüm para birimleriniz tek ekranda",
+        "text": "Herhangi bir satıra dokunup yazın — diğer tüm para birimleri anında güncellenir. Satırları seyahatinize, maaşınıza veya birikimlerinize göre ekleyin, kaldırın ve sıralayın."
+      },
+      {
+        "title": "Gerçek bir hesap makinesi",
+        "text": "Toplama, çıkarma, çarpma ve bölmeyi doğrudan tutar alanında, doğru işlem önceliğiyle yapın. Hesabı bölüşün, bahşiş ekleyin, sonucu çevirin."
+      },
+      {
+        "title": "Çevrimdışı çalışır",
+        "text": "Kurlar aygıtınızda saklanır; bu sayede Florin bağlantı olmadan da açılır ve çevirir — uçakta, yurt dışında, her yerde. Küçük bir gösterge kurların ne kadar güncel olduğunu her zaman gösterir."
+      },
+      {
+        "title": "Kripto paralar ve değerli metaller",
+        "text": "40+ para birimi, Bitcoin, Ethereum ve diğer popüler kripto paralar; ayrıca altın, gümüş, platin ve paladyum — troy ons, gram veya kilogram başına."
+      },
+      {
+        "title": "Kaynağı siz seçin",
+        "text": "Kurların nereden geleceğini para birimleri, kripto paralar ve metaller için ayrı ayrı seçin — Avrupa Merkez Bankası'nın resmi kurlarından canlı kripto fiyatlarına kadar."
+      },
+      {
+        "title": "Size göre",
+        "text": "Dört tema, beş vurgu rengi ve dört sayı fontu. Kendi sayı biçiminiz, kendi kopyalama biçiminiz; isterseniz tuş sesi ve dokunuş geri bildirimi."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Daha yakından",
+    "captions": [
+      "Tek tutar, tüm para birimleri",
+      "Yerleşik gerçek bir hesap makinesi",
+      "Kripto paralar ve değerli metaller de"
+    ]
+  },
+  "sources": {
+    "title": "Kurların kaynağını siz seçin",
+    "lede": "Florin her kaynağa doğrudan bağlanır — arada bir Florin sunucusu yoktur. Her varlık türü için kaynağı Ayarlar → Kur Kaynakları bölümünden seçin.",
+    "kinds": {
+      "fiat": "Para birimleri",
+      "crypto": "Kripto paralar",
+      "metal": "Metaller"
+    },
+    "frequency": {
+      "daily": "Günlük güncellenir",
+      "twiceDaily": "Günde iki kez güncellenir",
+      "live": "Canlı"
+    },
+    "default": "Varsayılan",
+    "note": "Tüm kaynaklar ücretsizdir ve hesap gerektirmez. Kurlar yalnızca bilgi amaçlıdır ve bankanızın veya döviz bürosunun sunduğu kurlardan farklı olabilir."
+  },
+  "privacyTeaser": {
+    "title": "Önce gizlilik",
+    "text": "Hesap yok, reklam yok, analiz yok, takip yok. Para birimleriniz ve ayarlarınız aygıtınızdan asla çıkmaz.",
+    "link": "Gizlilik politikasını okuyun"
+  },
+  "cta": {
+    "title": "Her şeyi, her yerde çevirin",
+    "text": "iPhone ve iPad için App Store'da ücretsiz."
+  },
+  "guide": {
+    "title": "Kılavuz",
+    "lede": "Florin'in yapabildiği her şey, birkaç dakikada.",
+    "sections": [
+      {
+        "title": "Başlarken",
+        "body": [
+          "İlk açılışta Florin, bölgenize göre ana para biriminizi önerir ve başka hangi para birimlerine ihtiyacınız olduğunu sorar. Her şeyi daha sonra değiştirebilirsiniz.",
+          "Tüm kataloğun kurları aygıtınızda zaten hazırdır; bu sayede Florin daha ilk açılıştan itibaren çalışır — çevrimdışıyken bile."
+        ]
+      },
+      {
+        "title": "Çevirme",
+        "body": [
+          "Bir satırı etkin yapmak için ona dokunun ve tutarı tuş takımında yazın. Diğer tüm satırlar aynı tutarı kendi para biriminde gösterir.",
+          "Etkin para birimini değiştirmek için başka bir satıra dokunun — tutar aktarılır."
+        ]
+      },
+      {
+        "title": "Hesap makinesi",
+        "body": [
+          "+ − × ÷ işaretlerini doğrudan tutarın içinde kullanın. Florin, iOS Hesap Makinesi gibi alışılmış işlem önceliğine uyar: 100 + 20 × 3, 160 eder.",
+          "Etkin satır ifadeyi ve sonucunu gösterir; diğer satırlar sonucu çevirir."
+        ]
+      },
+      {
+        "title": "Ekleme, kaldırma ve sıralama",
+        "body": [
+          "Para birimi eklemek için + simgesine dokunun: herhangi bir dilde koda veya ada göre arayın — “dolar” her yerde USD'yi bulur.",
+          "Bir satırı kaldırmak için sola kaydırın. Sıralamak için bir satıra dokunup basılı tutun, ardından sürükleyin. Son para birimi kaldırılamaz."
+        ]
+      },
+      {
+        "title": "Kurlar ve güncellik göstergesi",
+        "body": [
+          "Üstteki gösterge, kurların en son ne zaman güncellendiğini gösterir. Florin açıkken ve arka planda kurları otomatik olarak yeniler; hemen yenilemek için göstergeye dokunun.",
+          "Bir kaynak bir para birimini desteklemiyorsa o satırda “—” görünür. O varlık türü için Ayarlar → Kur Kaynakları bölümünden başka bir kaynak seçin."
+        ]
+      },
+      {
+        "title": "Kopyalama",
+        "body": [
+          "Kopyala düğmesi tüm satırları panoya kopyalar. Ayarlar → Kopyalama Biçimi bölümünde düzeni — hizalı metin, sütunlar, düz metin veya CSV — ve hangi alanların ekleneceğini seçin: bayrak, kod, ad, tutar."
+        ]
+      },
+      {
+        "title": "Kendinize göre ayarlayın",
+        "body": [
+          "Ayarlar → Tema ve Font: dört tema, beş vurgu rengi ve dört sayı fontu.",
+          "Ayarlar → Sayı Biçimi: 1,234.56, 1 234,56, 1.234,56 ve daha fazlası. Ayarlar → Birimler: metaller için troy ons, gram veya kilogram. Ayarlar → Ses ve Dokunuş: tuş sesi ve titreşim."
+        ]
+      },
+      {
+        "title": "Dil",
+        "body": [
+          "Florin aygıtınızın dilini kullanır. Yalnızca Florin için farklı bir dil kullanmak isterseniz iPhone'daki Ayarlar uygulamasını açın → Uygulamalar → Florin → Dil."
+        ]
+      },
+      {
+        "title": "iPad ve Mac'te klavye kısayolları",
+        "body": [
+          "Donanım klavyesinde rakamları ve + − * / işaretlerini yazın; silmek için Delete, tüm satırları kopyalamak için ⌘C, bir ayarlar sayfasını kapatmak için Esc tuşunu kullanın."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Destek",
+    "lede": "Bir hata mı buldunuz, bir para birimi mi eksik ya da bir fikriniz mi var? Bize yazın — her mesajı okuyoruz.",
+    "emailCta": "Destek ekibine e-posta gönderin",
+    "response": "Genellikle iki iş günü içinde yanıt veririz.",
+    "include": "Aygıtınızı, iOS sürümünü ve Florin sürümünü (Ayarlar → sayfanın en altı) belirtmeniz işimizi kolaylaştırır.",
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Florin internet olmadan çalışır mı?",
+        "a": "Evet. Kurlar aygıtınızda saklanır; bu sayede Florin çevrimdışıyken de açılır ve çevirir. Yeniden çevrimiçi olduğunuzda kurları otomatik olarak yeniler."
+      },
+      {
+        "q": "Kurlar ne kadar güncel?",
+        "a": "Bu, seçtiğiniz kaynağa bağlıdır: Avrupa Merkez Bankası gibi para birimi kaynakları günde bir kez güncellenir, kripto kaynakları canlıdır. Üstteki gösterge kurlarınızın ne kadar eski olduğunu her zaman gösterir."
+      },
+      {
+        "q": "Bir para biriminde neden “—” görünüyor?",
+        "a": "Seçilen kaynak o para birimini desteklemiyor. Ayarlar → Kur Kaynakları bölümünden başka bir kaynak seçin."
+      },
+      {
+        "q": "Kur neden bankamınkinden farklı?",
+        "a": "Florin piyasa referans kurlarını gösterir. Bankalar, kartlar ve döviz büroları kendi marjlarını ve ücretlerini ekler; bu nedenle size uygulanan kur genellikle farklı olur."
+      },
+      {
+        "q": "Florin ücretsiz mi?",
+        "a": "Evet. Florin ücretsizdir; reklam yoktur, hesap gerekmez."
+      },
+      {
+        "q": "Herhangi bir veri topluyor musunuz?",
+        "a": "Hayır. Florin'de analiz, reklam ve takip yoktur. Her şey aygıtınızda kalır. Ayrıntılar için gizlilik politikasına bakın."
+      },
+      {
+        "q": "Florin'i iPad'de kullanabilir miyim?",
+        "a": "Evet. iPad'de tuş takımı para birimlerinizin yanında durur ve donanım klavyesiyle de yazabilirsiniz."
+      },
+      {
+        "q": "Dili nasıl değiştiririm?",
+        "a": "Florin aygıtınızın dilini kullanır. Yalnızca Florin için bir dil seçmek isterseniz Ayarlar → Uygulamalar → Florin → Dil yolunu izleyin."
+      },
+      {
+        "q": "İhtiyacım olan bir para birimi eksik. Ne yapabilirim?",
+        "a": "Bize yazın ve hangi para birimine ya da kripto paraya ihtiyacınız olduğunu söyleyin — yenilerini gelen isteklere göre ekliyoruz."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "updated": "Son güncelleme: {date}",
+    "intro": "Florin Currency (“uygulama”) Huntly Digital tarafından geliştirilmiştir. Hiçbir kişisel veriyi toplamıyor, saklamıyor veya paylaşmıyoruz.",
+    "sections": [
+      {
+        "title": "Aygıtınızdaki veriler",
+        "body": [
+          "Para birimleriniz, ayarlarınız ve önbelleğe alınmış döviz kurları yalnızca aygıtınızda saklanır. Sunucumuz yoktur ve bu verilere erişimimiz yoktur. Uygulamayı silmek bu verileri de kaldırır."
+        ]
+      },
+      {
+        "title": "Döviz kurları",
+        "body": [
+          "Uygulama, kurları güncellemek için bunları Ayarlar → Kur Kaynakları bölümünde seçtiğiniz herkese açık kur kaynaklarından doğrudan ister (varsayılan olarak ExchangeRate-API, Coinbase ve Fawaz Currency API). Bu istekler yalnızca para birimi kodlarını içerir.",
+          "Her internet isteği gibi bu istekler de IP adresinizi ilgili kaynağa gösterir; kaynakların kendi gizlilik politikaları geçerlidir."
+        ]
+      },
+      {
+        "title": "Takip yok",
+        "body": [
+          "Uygulama hiçbir analiz, reklam veya takip kodu ya da üçüncü taraf SDK içermez. Konumunuzu, kişilerinizi, fotoğraflarınızı veya başka hiçbir kişisel bilginizi kullanmaz."
+        ]
+      },
+      {
+        "title": "Bizimle iletişim",
+        "body": [
+          "Bize e-posta gönderirseniz mesajınızı ve adresinizi yalnızca size yanıt vermek için kullanırız. Bunları kimseyle paylaşmayız."
+        ]
+      },
+      {
+        "title": "Çocuklar",
+        "body": [
+          "Uygulama her yaşa uygundur ve hiç kimseden veri toplamaz."
+        ]
+      },
+      {
+        "title": "Değişiklikler",
+        "body": [
+          "Bu politika değişirse yeni sürüm, yeni bir tarihle bu sayfada yayımlanır."
+        ]
+      },
+      {
+        "title": "İletişim",
+        "body": [
+          "Gizlilikle ilgili sorular: {email}."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Kullanım Koşulları",
+    "updated": "Son güncelleme: {date}",
+    "intro": "Bu koşullar, Huntly Digital tarafından geliştirilen Florin Currency (“uygulama”) için geçerlidir. Uygulama size Apple'ın Standart Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi kapsamında lisanslanır; bu koşullar Florin'e özgü birkaç madde ekler.",
+    "sections": [
+      {
+        "title": "Yalnızca bilgi amaçlıdır",
+        "body": [
+          "Uygulamadaki döviz kurları üçüncü taraf kaynaklardan gelir ve yalnızca bilgi amacıyla sunulur. Gecikmeli, eksik veya hatalı olabilirler ve herhangi bir para birimini veya varlığı alma ya da satma teklifi niteliği taşımazlar.",
+          "Uygulama finansal, yatırım veya vergi danışmanlığı sağlamaz. Finansal kararlar vermeden önce kurları bankanızla veya döviz hizmeti sağlayıcınızla kontrol edin."
+        ]
+      },
+      {
+        "title": "Üçüncü taraf kaynaklar",
+        "body": [
+          "Kur kaynakları, kendi koşulları çerçevesinde üçüncü taraflarca işletilir. Bunların erişilebilirliğini veya doğruluğunu kontrol etmeyiz ve bir kaynak herhangi bir zamanda çalışmayı durdurabilir veya değişebilir."
+        ]
+      },
+      {
+        "title": "Garanti verilmez",
+        "body": [
+          "Uygulama, yasaların izin verdiği ölçüde, hiçbir türde garanti olmaksızın “olduğu gibi” sunulur."
+        ]
+      },
+      {
+        "title": "Sorumluluğun sınırlandırılması",
+        "body": [
+          "Yasaların izin verdiği ölçüde Huntly Digital, uygulamanın veya uygulamanın gösterdiği kurların kullanımından doğan hiçbir kayıptan sorumlu değildir."
+        ]
+      },
+      {
+        "title": "Değişiklikler",
+        "body": [
+          "Bu koşulları güncelleyebiliriz. Yeni sürüm, yeni bir tarihle bu sayfada yayımlanır."
+        ]
+      },
+      {
+        "title": "İletişim",
+        "body": [
+          "Bu koşullarla ilgili sorular: {email}."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Sakin ve hassas bir döviz çevirici.",
+    "product": "Ürün",
+    "legal": "Yasal",
+    "contact": "İletişim",
+    "eula": "Apple Standart Son Kullanıcı Lisans Sözleşmesi",
+    "madeBy": "Huntly Digital tarafından tasarlandı",
+    "rights": "© 2026 Huntly Digital. Apple, Apple logosu, iPhone ve iPad, Apple Inc.'in ticari markalarıdır."
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "text": "Aradığınız sayfa mevcut değil.",
+    "back": "Ana sayfaya dön"
+  }
+}

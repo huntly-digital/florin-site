@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "Florin — Konverter Mata Uang untuk iPhone dan iPad",
+    "description": "Konverter mata uang yang tenang dan presisi. Satu jumlah dalam semua mata uang Anda, kalkulator sungguhan, kripto dan logam mulia — dan tetap bisa dipakai offline."
+  },
+  "nav": {
+    "home": "Beranda",
+    "guide": "Panduan",
+    "support": "Dukungan",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "download": "Unduh",
+    "menu": "Menu",
+    "language": "Bahasa"
+  },
+  "appStore": {
+    "badgeTop": "Download di",
+    "badgeBottom": "App Store"
+  },
+  "hero": {
+    "eyebrow": "Konverter mata uang untuk iPhone dan iPad",
+    "title": "Satu jumlah.\nSemua mata uang.",
+    "lede": "Florin menampilkan satu jumlah dalam semua mata uang Anda sekaligus. Ketik dengan kalkulator sungguhan, tambahkan kripto dan logam mulia, dan tetap mengonversi saat offline.",
+    "note": "Gratis · Tanpa akun · Tanpa iklan · Bisa offline"
+  },
+  "features": {
+    "title": "Tenang, presisi, dan privat",
+    "lede": "Semua yang seharusnya dilakukan konverter mata uang — tanpa hal yang tidak perlu.",
+    "items": [
+      {
+        "title": "Semua mata uang dalam satu layar",
+        "text": "Ketuk baris mana saja lalu ketik — semua mata uang lain langsung diperbarui. Tambah, hapus, dan atur ulang baris untuk perjalanan, gaji, atau tabungan Anda."
+      },
+      {
+        "title": "Kalkulator yang sesungguhnya",
+        "text": "Tambah, kurang, kali, dan bagi langsung di jumlah, dengan urutan operasi yang benar. Bagi tagihan, tambahkan tip, lalu konversi hasilnya."
+      },
+      {
+        "title": "Bisa offline",
+        "text": "Kurs disimpan di perangkat Anda, jadi Florin tetap bisa dibuka dan mengonversi tanpa koneksi — di pesawat, di luar negeri, di mana saja. Indikator kecil selalu menunjukkan seberapa baru kursnya."
+      },
+      {
+        "title": "Kripto dan logam mulia",
+        "text": "40+ mata uang, Bitcoin, Ethereum, dan koin teratas lainnya, plus emas, perak, platinum, dan paladium — per ons troy, gram, atau kilogram."
+      },
+      {
+        "title": "Anda pilih sumbernya",
+        "text": "Pilih asal kurs secara terpisah untuk mata uang, kripto, dan logam — mulai dari kurs resmi Bank Sentral Eropa hingga harga kripto real-time."
+      },
+      {
+        "title": "Sesuai selera Anda",
+        "text": "Empat tema, lima warna aksen, dan empat font angka. Format angka dan format salin pilihan Anda, serta klik keyboard dan haptik jika Anda suka."
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Lihat lebih dekat",
+    "captions": [
+      "Satu jumlah, semua mata uang",
+      "Kalkulator asli sudah terpasang",
+      "Ada kripto dan logam mulia juga"
+    ]
+  },
+  "sources": {
+    "title": "Anda pilih sumber kursnya",
+    "lede": "Florin meminta kurs langsung ke setiap sumber — tidak ada server Florin di antaranya. Pilih sumber untuk setiap jenis aset di Pengaturan → Sumber Kurs.",
+    "kinds": {
+      "fiat": "Mata Uang",
+      "crypto": "Kripto",
+      "metal": "Logam"
+    },
+    "frequency": {
+      "daily": "Diperbarui setiap hari",
+      "twiceDaily": "Diperbarui dua kali sehari",
+      "live": "Real-time"
+    },
+    "default": "Bawaan",
+    "note": "Semua sumber gratis dan tidak perlu akun. Kurs hanya untuk informasi dan bisa berbeda dari kurs yang ditawarkan bank atau money changer Anda."
+  },
+  "privacyTeaser": {
+    "title": "Privat sejak awal",
+    "text": "Tanpa akun, tanpa iklan, tanpa analitik, tanpa pelacakan. Mata uang dan pengaturan Anda tidak pernah keluar dari perangkat Anda.",
+    "link": "Baca kebijakan privasi"
+  },
+  "cta": {
+    "title": "Konversi apa saja, di mana saja",
+    "text": "Gratis di App Store untuk iPhone dan iPad."
+  },
+  "guide": {
+    "title": "Panduan",
+    "lede": "Semua yang bisa dilakukan Florin, dalam beberapa menit.",
+    "sections": [
+      {
+        "title": "Memulai",
+        "body": [
+          "Saat pertama kali dibuka, Florin menyarankan mata uang utama Anda berdasarkan wilayah dan menanyakan mata uang lain yang Anda perlukan. Semuanya bisa diubah nanti.",
+          "Kurs untuk seluruh katalog sudah ada di perangkat Anda, jadi Florin langsung berfungsi sejak pertama kali dibuka — bahkan saat offline."
+        ]
+      },
+      {
+        "title": "Mengonversi",
+        "body": [
+          "Ketuk sebuah baris untuk mengaktifkannya, lalu ketik jumlah di keypad. Semua baris lain menampilkan jumlah yang sama dalam mata uangnya masing-masing.",
+          "Ketuk baris lain untuk mengganti mata uang aktif — jumlahnya ikut terbawa."
+        ]
+      },
+      {
+        "title": "Kalkulator",
+        "body": [
+          "Gunakan + − × ÷ langsung di jumlah. Florin mengikuti urutan operasi yang lazim, seperti Kalkulator iOS: 100 + 20 × 3 hasilnya 160.",
+          "Baris aktif menampilkan ekspresi beserta hasilnya; baris lain mengonversi hasil tersebut."
+        ]
+      },
+      {
+        "title": "Menambah, menghapus, dan mengatur ulang",
+        "body": [
+          "Ketuk + untuk menambah mata uang: cari berdasarkan kode atau nama dalam bahasa apa pun — “dollar” maupun “dolar” sama-sama menemukan USD.",
+          "Geser baris ke kiri untuk menghapusnya. Sentuh dan tahan sebuah baris, lalu seret untuk mengatur ulang. Mata uang terakhir tidak bisa dihapus."
+        ]
+      },
+      {
+        "title": "Kurs dan indikator kebaruan",
+        "body": [
+          "Indikator di bagian atas menunjukkan kapan kurs terakhir diperbarui. Florin memperbaruinya secara otomatis saat aplikasi terbuka maupun di latar belakang; ketuk indikator untuk memperbarui sekarang.",
+          "Jika sebuah sumber tidak mencakup suatu mata uang, barisnya menampilkan “—”. Pilih sumber lain untuk jenis aset tersebut di Pengaturan → Sumber Kurs."
+        ]
+      },
+      {
+        "title": "Menyalin",
+        "body": [
+          "Tombol salin menyalin semua baris ke papan klip. Di Pengaturan → Format Salin, pilih tata letaknya — teks rata, kolom, teks biasa, atau CSV — dan bidang mana yang disertakan: bendera, kode, nama, jumlah."
+        ]
+      },
+      {
+        "title": "Sesuaikan dengan selera Anda",
+        "body": [
+          "Pengaturan → Tema & Font: empat tema, lima warna aksen, dan empat font angka.",
+          "Pengaturan → Format Angka: 1,234.56, 1 234,56, 1.234,56, dan lainnya. Pengaturan → Satuan: ons troy, gram, atau kilogram untuk logam. Pengaturan → Suara & Haptik: klik keyboard dan getaran."
+        ]
+      },
+      {
+        "title": "Bahasa",
+        "body": [
+          "Florin mengikuti bahasa perangkat Anda. Untuk memakai bahasa lain khusus di Florin, buka app Pengaturan di iPhone → App → Florin → Bahasa."
+        ]
+      },
+      {
+        "title": "Pintasan keyboard di iPad dan Mac",
+        "body": [
+          "Ketik angka dan + − * / di keyboard fisik, Delete untuk menghapus, ⌘C untuk menyalin semua baris, dan Esc untuk menutup halaman pengaturan."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Dukungan",
+    "lede": "Menemukan bug, butuh mata uang yang belum ada, atau punya ide? Kirimi kami pesan — kami membaca setiap pesan.",
+    "emailCta": "Email dukungan",
+    "response": "Kami biasanya membalas dalam dua hari kerja.",
+    "include": "Akan sangat membantu jika Anda menyertakan perangkat, versi iOS, dan versi Florin (Pengaturan → bagian bawah halaman).",
+    "faqTitle": "Pertanyaan umum",
+    "faq": [
+      {
+        "q": "Apakah Florin bisa dipakai tanpa internet?",
+        "a": "Ya. Kurs disimpan di perangkat Anda, jadi Florin bisa dibuka dan mengonversi secara offline. Saat Anda kembali online, kurs diperbarui secara otomatis."
+      },
+      {
+        "q": "Seberapa baru kursnya?",
+        "a": "Tergantung sumber yang Anda pilih: sumber mata uang seperti Bank Sentral Eropa diperbarui sekali sehari, sedangkan sumber kripto bersifat real-time. Indikator di bagian atas selalu menunjukkan usia kurs Anda."
+      },
+      {
+        "q": "Mengapa sebuah mata uang menampilkan “—”?",
+        "a": "Sumber yang dipilih tidak mencakup mata uang tersebut. Pilih sumber lain di Pengaturan → Sumber Kurs."
+      },
+      {
+        "q": "Mengapa kursnya berbeda dari kurs bank saya?",
+        "a": "Florin menampilkan kurs acuan pasar. Bank, kartu, dan money changer menambahkan margin dan biaya mereka sendiri, jadi kurs yang Anda dapatkan biasanya berbeda."
+      },
+      {
+        "q": "Apakah Florin gratis?",
+        "a": "Ya. Florin gratis, tanpa iklan dan tanpa akun."
+      },
+      {
+        "q": "Apakah Anda mengumpulkan data?",
+        "a": "Tidak. Florin tidak memiliki analitik, iklan, atau pelacakan. Semuanya tetap di perangkat Anda. Lihat kebijakan privasi untuk detailnya."
+      },
+      {
+        "q": "Bisakah saya memakai Florin di iPad?",
+        "a": "Ya. Di iPad, keypad tetap berada di samping mata uang Anda, dan Anda bisa mengetik dengan keyboard fisik."
+      },
+      {
+        "q": "Bagaimana cara mengganti bahasa?",
+        "a": "Florin mengikuti bahasa perangkat Anda. Untuk memilih bahasa khusus untuk Florin, buka Pengaturan → App → Florin → Bahasa."
+      },
+      {
+        "q": "Mata uang yang saya perlukan tidak ada. Apa yang bisa saya lakukan?",
+        "a": "Kirimi kami pesan dan beri tahu mata uang atau koin yang Anda perlukan — kami menambahkan yang baru berdasarkan permintaan."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "updated": "Terakhir diperbarui: {date}",
+    "intro": "Florin Currency (“aplikasi”) dibuat oleh Huntly Digital. Kami tidak mengumpulkan, menyimpan, atau membagikan data pribadi apa pun.",
+    "sections": [
+      {
+        "title": "Data di perangkat Anda",
+        "body": [
+          "Mata uang, pengaturan, dan kurs yang di-cache hanya disimpan di perangkat Anda. Kami tidak memiliki server dan tidak memiliki akses ke data ini. Menghapus aplikasi akan menghapus data tersebut."
+        ]
+      },
+      {
+        "title": "Kurs",
+        "body": [
+          "Untuk memperbarui kurs, aplikasi memintanya langsung dari sumber kurs publik yang Anda pilih di Pengaturan → Sumber Kurs (secara bawaan ExchangeRate-API, Coinbase, dan Fawaz Currency API). Permintaan ini hanya berisi kode mata uang.",
+          "Seperti permintaan internet lainnya, permintaan ini mengungkapkan alamat IP Anda kepada sumber tersebut; kebijakan privasi sumber itu sendiri yang berlaku."
+        ]
+      },
+      {
+        "title": "Tanpa pelacakan",
+        "body": [
+          "Aplikasi ini tidak berisi kode analitik, iklan, atau pelacakan, dan tidak menggunakan SDK pihak ketiga. Aplikasi ini tidak menggunakan lokasi, kontak, foto, atau informasi pribadi Anda lainnya."
+        ]
+      },
+      {
+        "title": "Menghubungi kami",
+        "body": [
+          "Jika Anda mengirimi kami email, kami menggunakan pesan dan alamat Anda hanya untuk membalas Anda. Kami tidak membagikannya kepada siapa pun."
+        ]
+      },
+      {
+        "title": "Anak-anak",
+        "body": [
+          "Aplikasi ini cocok untuk segala usia dan tidak mengumpulkan data dari siapa pun."
+        ]
+      },
+      {
+        "title": "Perubahan",
+        "body": [
+          "Jika kebijakan ini berubah, versi baru akan dipublikasikan di halaman ini dengan tanggal baru."
+        ]
+      },
+      {
+        "title": "Kontak",
+        "body": [
+          "Pertanyaan tentang privasi: {email}."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Ketentuan Penggunaan",
+    "updated": "Terakhir diperbarui: {date}",
+    "intro": "Ketentuan ini berlaku untuk Florin Currency (“aplikasi”) dari Huntly Digital. Aplikasi ini dilisensikan kepada Anda berdasarkan Perjanjian Lisensi Pengguna Akhir Aplikasi Berlisensi Standar dari Apple; ketentuan ini menambahkan beberapa poin khusus untuk Florin.",
+    "sections": [
+      {
+        "title": "Hanya untuk informasi",
+        "body": [
+          "Kurs di aplikasi berasal dari sumber pihak ketiga dan disediakan hanya untuk informasi. Kurs dapat tertunda, tidak lengkap, atau tidak akurat, dan bukan merupakan penawaran untuk membeli atau menjual mata uang atau aset apa pun.",
+          "Aplikasi ini tidak memberikan nasihat keuangan, investasi, atau pajak. Periksa kurs dengan bank atau penyedia penukaran uang Anda sebelum mengambil keputusan keuangan."
+        ]
+      },
+      {
+        "title": "Sumber pihak ketiga",
+        "body": [
+          "Sumber kurs dioperasikan oleh pihak ketiga berdasarkan ketentuan mereka sendiri. Kami tidak mengendalikan ketersediaan atau akurasinya, dan sebuah sumber dapat berhenti berfungsi atau berubah kapan saja."
+        ]
+      },
+      {
+        "title": "Tanpa jaminan",
+        "body": [
+          "Aplikasi ini disediakan “sebagaimana adanya”, tanpa jaminan apa pun, sejauh diizinkan oleh hukum."
+        ]
+      },
+      {
+        "title": "Batasan tanggung jawab",
+        "body": [
+          "Sejauh diizinkan oleh hukum, Huntly Digital tidak bertanggung jawab atas kerugian apa pun yang timbul dari penggunaan aplikasi atau kurs yang ditampilkannya."
+        ]
+      },
+      {
+        "title": "Perubahan",
+        "body": [
+          "Kami dapat memperbarui ketentuan ini. Versi baru akan dipublikasikan di halaman ini dengan tanggal baru."
+        ]
+      },
+      {
+        "title": "Kontak",
+        "body": [
+          "Pertanyaan tentang ketentuan ini: {email}."
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Konverter mata uang yang tenang dan presisi.",
+    "product": "Produk",
+    "legal": "Hukum",
+    "contact": "Kontak",
+    "eula": "EULA Standar Apple",
+    "madeBy": "Dibuat oleh Huntly Digital",
+    "rights": "© 2026 Huntly Digital. Apple, logo Apple, iPhone, dan iPad adalah merek dagang Apple Inc."
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "text": "Halaman yang Anda cari tidak ada.",
+    "back": "Kembali ke beranda"
+  }
+}
