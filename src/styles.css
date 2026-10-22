@@ -721,8 +721,10 @@ p {
   margin-bottom: 4px;
 }
 
-.footer-grid a {
+/* The App Store badge keeps its own white-on-black colors. */
+.footer-grid a:not(.store-button) {
   color: var(--text);
+  overflow-wrap: anywhere;
 }
 
 .footer-brand p {
