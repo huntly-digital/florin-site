@@ -4,16 +4,19 @@
 конфиденциальности, условия использования. React + Vite + TypeScript, 17 языков, деплой на Vercel.
 Само приложение — в `huntly-digital/florin-currency`.
 
+Менеджер пакетов — [bun](https://bun.sh) (`bun.lock`).
+
 ```bash
-npm install
-npm run dev      # http://localhost:5173
-npm run build    # проверка типов и сборка в dist/
+bun install
+bun run dev      # http://localhost:5173
+bun run build    # проверка типов и сборка в dist/
 ```
 
 ## Деплой
 
-Vercel: импортировать репозиторий, фреймворк Vite определяется сам; `vercel.json` отправляет все
-пути на `index.html` (маршруты react-router). Домен — в настройках проекта Vercel.
+Vercel: импортировать репозиторий, настройки сборки — в `vercel.json`: установка
+`bun install --frozen-lockfile`, сборка `bun run build` в `dist/`, все пути → `index.html` (маршруты
+react-router). Домен — в настройках проекта Vercel.
 
 Адреса для App Store Connect: `https://<домен>/support` (Support URL) и `https://<домен>/privacy`
 (Privacy Policy URL). `?lang=de` открывает сайт сразу на нужном языке.
