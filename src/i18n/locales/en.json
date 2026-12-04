@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — currency converter for iPhone and iPad",
-    "description": "Type an amount once and see it in every currency you care about. Florin does real math, covers crypto and gold, and keeps working on a plane."
+    "title": "Florin — offline currency converter & price scanner for iPhone",
+    "description": "Convert 150+ currencies, crypto and gold at once, even offline. Point the camera at a price tag to see it in your money. Free, no account, no ads."
   },
   "nav": {
     "home": "Home",
@@ -30,6 +30,16 @@
     "lede": "Type a price once and see it in all your currencies at the same time. Florin works offline, does proper math and knows its bitcoin from its gold.",
     "note": "Free. No account. No ads."
   },
+  "scanner": {
+    "eyebrow": "New: price scanner",
+    "title": "Point at a price.\nSee it in your money.",
+    "lede": "Aim the camera at a menu, a price tag or a market sign. Florin reads the price, works out the currency and shows it in your home currency right away.",
+    "points": [
+      "Reads €, ₺, ฿, ₫ and other symbols, and shorthand like “45K”",
+      "Recognition runs on your iPhone: nothing is uploaded, and it works offline",
+      "Tap “Use this price” to carry it into the converter and the calculator"
+    ]
+  },
   "features": {
     "title": "For the moment you need a number",
     "lede": "At a market stall, on a booking site, halfway through splitting a bill. Florin opens fast and gets out of your way.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Crypto and metals too",
-        "text": "More than 40 currencies, plus Bitcoin, Ethereum and other popular coins. Gold, silver, platinum and palladium by the troy ounce, gram or kilogram."
+        "text": "More than 150 currencies, plus Bitcoin, Ethereum and other popular coins. Gold, silver, platinum and palladium by the troy ounce, gram or kilogram."
       },
       {
         "title": "Pick who you trust",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Take a look",
     "captions": [
-      "One amount, every currency",
-      "Math right in the amount",
-      "Crypto and metals too"
+      "One amount. Every currency.",
+      "Point at a price. See it at home",
+      "A real calculator built in",
+      "Crypto and precious metals too",
+      "You choose where rates come from",
+      "Make it yours"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Use + − × ÷ right in the amount. Florin follows the usual order of operations, so 100 + 20 × 3 gives you 160, not 360.",
           "The active row shows what you typed and the result. The other rows convert the result."
+        ]
+      },
+      {
+        "title": "The price scanner",
+        "body": [
+          "Tap Scan in the bottom-left corner of the converter and point the frame at a price. Once Florin is sure of the number, the card at the bottom shows it together with the amount in your home currency.",
+          "The chip at the top shows the currency Florin guessed; tap it to pick another. For tags like “45K” or “45.000 ₫” a ×1000 chip appears, so you can switch the guess off. Tap “Use this price” to put the amount into the converter. The scanner needs a camera, so it isn't on Mac."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Does Florin work without internet?",
         "a": "Yes. Rates are saved on your device, so you can convert in airplane mode. As soon as you're back online, Florin updates them."
+      },
+      {
+        "q": "Does the price scanner send photos anywhere?",
+        "a": "No. iOS recognizes the text right on your device, nothing is saved or uploaded, and the scanner works without internet."
       },
       {
         "q": "How often do rates update?",

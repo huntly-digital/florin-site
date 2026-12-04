@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — konverter mata uang untuk iPhone dan iPad",
-    "description": "Ketik nominal sekali, lalu lihat hasilnya di semua mata uang yang Anda perlukan. Florin bisa berhitung sungguhan, mendukung kripto dan emas, dan tetap jalan di dalam pesawat."
+    "title": "Florin — konverter mata uang offline dan pemindai harga untuk iPhone",
+    "description": "Lebih dari 150 mata uang, kripto, dan emas sekaligus, bahkan offline. Arahkan kamera ke label harga dan lihat harganya dalam mata uang Anda. Gratis, tanpa akun dan iklan."
   },
   "nav": {
     "home": "Beranda",
@@ -30,6 +30,16 @@
     "lede": "Ketik harga sekali, dan langsung lihat nilainya di semua mata uang Anda. Florin bisa dipakai offline, pintar berhitung, dan paham betul bedanya bitcoin dengan emas.",
     "note": "Gratis. Tanpa akun. Tanpa iklan."
   },
+  "scanner": {
+    "eyebrow": "Baru: pemindai harga",
+    "title": "Arahkan ke harga.\nLihat dalam uang Anda.",
+    "lede": "Arahkan kamera ke menu, label harga, atau papan di pasar. Florin membaca harganya, mengenali mata uangnya, dan langsung menampilkannya dalam mata uang Anda.",
+    "points": [
+      "Mengenali €, ₺, ฿, ₫ dan simbol lain, juga singkatan seperti “45K”",
+      "Pengenalan berjalan di iPhone Anda: tidak ada yang diunggah, dan bisa offline",
+      "Ketuk “Pakai harga ini” untuk membawanya ke konverter dan kalkulator"
+    ]
+  },
   "features": {
     "title": "Saat Anda cuma perlu tahu angkanya",
     "lede": "Di lapak pasar, di situs pemesanan hotel, atau pas lagi patungan bayar makan. Florin terbuka cepat dan tidak bikin ribet.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Kripto dan logam mulia juga ada",
-        "text": "Lebih dari 40 mata uang, plus Bitcoin, Ethereum, dan koin populer lainnya. Emas, perak, platinum, dan paladium per ons troy, gram, atau kilogram."
+        "text": "Lebih dari 150 mata uang, plus Bitcoin, Ethereum, dan koin populer lainnya. Emas, perak, platinum, dan paladium per ons troy, gram, atau kilogram."
       },
       {
         "title": "Anda yang pilih sumbernya",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Intip tampilannya",
     "captions": [
-      "Satu nominal, semua mata uang",
-      "Hitung langsung di nominal",
-      "Kripto dan logam mulia juga ada"
+      "Satu jumlah. Semua mata uang.",
+      "Arahkan ke label harga",
+      "Kalkulator asli sudah terpasang",
+      "Ada kripto dan logam mulia juga",
+      "Anda pilih sumber kursnya",
+      "Sesuai gaya Anda"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Pakai + − × ÷ langsung di nominal. Florin mengikuti urutan operasi yang biasa, jadi 100 + 20 × 3 hasilnya 160, bukan 360.",
           "Baris aktif menampilkan apa yang Anda ketik beserta hasilnya. Baris lain mengonversi hasil tersebut."
+        ]
+      },
+      {
+        "title": "Pemindai harga",
+        "body": [
+          "Ketuk Pindai di pojok kiri bawah konverter lalu arahkan bingkai ke sebuah harga. Begitu Florin yakin dengan angkanya, kartu di bawah menampilkannya bersama jumlah dalam mata uang Anda.",
+          "Di atas terlihat mata uang tebakan Florin; ketuk untuk memilih yang lain. Untuk label seperti “45K” atau “45.000 ₫” muncul tombol ×1000 untuk mematikan tebakan. “Pakai harga ini” memasukkan jumlahnya ke konverter. Pemindai butuh kamera, jadi tidak tersedia di Mac."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Apakah Florin bisa dipakai tanpa internet?",
         "a": "Bisa. Kurs tersimpan di perangkat, jadi Anda tetap bisa mengonversi dalam mode pesawat. Begitu online lagi, Florin langsung memperbaruinya."
+      },
+      {
+        "q": "Apakah pemindai harga mengirim foto ke mana pun?",
+        "a": "Tidak. iOS mengenali teks langsung di perangkat Anda, tidak ada yang disimpan atau diunggah, dan pemindai berjalan tanpa internet."
       },
       {
         "q": "Seberapa sering kurs diperbarui?",

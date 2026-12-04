@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — quy đổi tiền tệ trên iPhone và iPad",
-    "description": "Nhập số tiền một lần, xem ngay ở mọi loại tiền bạn quan tâm. Florin tính toán thật sự, có cả tiền mã hóa lẫn vàng, và vẫn chạy ngon lành khi bạn đang ở trên máy bay."
+    "title": "Florin — quy đổi tiền tệ ngoại tuyến và quét giá trên iPhone",
+    "description": "Hơn 150 loại tiền, tiền mã hóa và vàng cùng lúc, kể cả khi không có mạng. Hướng camera vào bảng giá để xem giá bằng tiền của bạn. Miễn phí, không cần tài khoản, không quảng cáo."
   },
   "nav": {
     "home": "Trang chủ",
@@ -30,6 +30,16 @@
     "lede": "Nhập giá một lần là thấy ngay ở tất cả các loại tiền của bạn. Florin dùng được cả khi không có mạng, tính toán đâu ra đấy và phân biệt rõ bitcoin với vàng.",
     "note": "Miễn phí. Không cần tài khoản. Không quảng cáo."
   },
+  "scanner": {
+    "eyebrow": "Mới: quét giá",
+    "title": "Hướng vào giá.\nXem bằng tiền của bạn.",
+    "lede": "Hướng camera vào thực đơn, nhãn giá hay biển ở chợ. Florin đọc giá, nhận ra loại tiền và hiển thị ngay bằng tiền tệ của bạn.",
+    "points": [
+      "Hiểu €, ₺, ฿, ₫ và các ký hiệu khác, cả cách viết tắt như “45K”",
+      "Nhận dạng chạy ngay trên iPhone: không tải gì lên và dùng được ngoại tuyến",
+      "Chạm “Dùng giá này” để đưa vào bộ quy đổi và máy tính"
+    ]
+  },
   "features": {
     "title": "Cho lúc bạn cần biết ngay con số",
     "lede": "Ở sạp hàng ngoài chợ, trên trang đặt phòng, hay lúc đang chia tiền ăn với bạn bè. Florin mở lên nhanh và không bắt bạn chờ.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Có cả tiền mã hóa và kim loại quý",
-        "text": "Hơn 40 loại tiền tệ, cùng Bitcoin, Ethereum và các đồng coin phổ biến khác. Vàng, bạc, bạch kim và palađi tính theo ounce troy, gam hoặc kilôgam."
+        "text": "Hơn 150 loại tiền tệ, cùng Bitcoin, Ethereum và các đồng coin phổ biến khác. Vàng, bạc, bạch kim và palađi tính theo ounce troy, gam hoặc kilôgam."
       },
       {
         "title": "Bạn chọn nguồn mình tin",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Xem qua một chút",
     "captions": [
-      "Một số tiền, mọi loại tiền tệ",
-      "Tính toán ngay trong ô số tiền",
-      "Có cả tiền mã hóa và kim loại quý"
+      "Một số tiền. Mọi loại tiền tệ.",
+      "Hướng camera vào bảng giá",
+      "Máy tính thực thụ tích hợp sẵn",
+      "Có cả tiền mã hóa lẫn kim loại quý",
+      "Bạn chọn nguồn tỷ giá",
+      "Theo cách của bạn"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Dùng + − × ÷ ngay trong ô số tiền. Florin tính theo thứ tự thông thường, nên 100 + 20 × 3 ra 160, không phải 360.",
           "Hàng đang chọn hiển thị phép tính bạn nhập và kết quả. Các hàng khác quy đổi kết quả đó."
+        ]
+      },
+      {
+        "title": "Quét giá",
+        "body": [
+          "Chạm Quét ở góc dưới bên trái của bộ quy đổi và hướng khung vào một mức giá. Khi Florin chắc chắn về con số, thẻ bên dưới hiển thị nó cùng số tiền quy ra tiền tệ của bạn.",
+          "Phía trên là loại tiền Florin đoán; chạm để chọn loại khác. Với nhãn như “45K” hay “45.000 ₫”, nút ×1000 xuất hiện để tắt phỏng đoán. “Dùng giá này” đưa số tiền vào bộ quy đổi. Máy quét cần camera nên không có trên Mac."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Florin có dùng được khi không có internet không?",
         "a": "Có. Tỷ giá được lưu trên thiết bị nên bạn vẫn quy đổi được ở chế độ máy bay. Có mạng lại là Florin cập nhật ngay."
+      },
+      {
+        "q": "Máy quét giá có gửi ảnh đi đâu không?",
+        "a": "Không. iOS nhận dạng chữ ngay trên thiết bị của bạn, không lưu và không tải gì lên, và máy quét hoạt động không cần mạng."
       },
       {
         "q": "Bao lâu thì tỷ giá được cập nhật?",

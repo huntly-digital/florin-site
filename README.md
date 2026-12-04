@@ -30,10 +30,19 @@ react-router). Домен — в настройках проекта Vercel.
 - `src/config.ts` — почта поддержки, ссылка на App Store, дата обновления политики и условий
   (`POLICY_DATE` — менять вместе с их текстом).
 - `src/data/sources.ts` — источники курсов, как в приложении (`RateProviderID.swift`).
-- `public/screenshots/<App Store locale>/1–3.jpg` — скриншоты iPhone. Снимаются в репозитории
+- `public/screenshots/<App Store locale>/1–6.jpg` — скриншоты iPhone (после пересъёмки поднять
+  `SHOTS_VERSION` в `src/pages/Home.tsx`: папка кешируется как immutable). Снимаются в репозитории
   приложения (`scripts/screenshots.sh`, кадры `build/screenshots/raw/iphone/<locale>/`) и
   экспортируются сюда JPEG шириной 600 px:
 
   ```bash
-  sips -s format jpeg -s formatOptions 78 --resampleWidth 600 <raw>/1-converter.png --out public/screenshots/<locale>/1.jpg
+  sips -s format jpeg -s formatOptions 78 --resampleWidth 600 <raw>/<n>-<scene>.png --out public/screenshots/<locale>/<n>.jpg
   ```
+
+## SEO
+
+- `index.html` — заголовок, описание, Open Graph (`public/og.png` — обложка App Store из
+  `frame_screenshots.swift`, 1200 px) и JSON-LD `MobileApplication` (без рейтинга, пока нет оценок).
+- `src/components/Seo.tsx` — заголовок страницы, `canonical` и `hreflang` для текущего языка (`?lang=`).
+- `public/robots.txt` и `public/sitemap.xml` — все страницы × 17 языков с альтернативами. Новая
+  страница или язык — обновить `sitemap.xml` (и `lastmod`).

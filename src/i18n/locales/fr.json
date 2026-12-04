@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — convertisseur de devises pour iPhone et iPad",
-    "description": "Saisissez un montant une fois et voyez-le dans toutes les devises qui vous intéressent. Florin fait de vrais calculs, gère la crypto et l’or, et marche même en avion."
+    "title": "Florin — convertisseur de devises hors ligne et scanner de prix pour iPhone",
+    "description": "Plus de 150 devises, la crypto et l'or d'un coup d'œil, même hors ligne. Visez une étiquette avec l'appareil photo et voyez le prix dans votre monnaie. Gratuit, sans compte ni pub."
   },
   "nav": {
     "home": "Accueil",
@@ -30,6 +30,16 @@
     "lede": "Tapez un prix une seule fois et voyez-le dans toutes vos devises en même temps. Florin marche hors ligne, calcule juste et sait faire la différence entre un bitcoin et un lingot d’or.",
     "note": "Gratuit. Sans compte. Sans pub."
   },
+  "scanner": {
+    "eyebrow": "Nouveau : scanner de prix",
+    "title": "Visez un prix.\nVoyez-le dans votre monnaie.",
+    "lede": "Pointez l'appareil photo vers un menu, une étiquette ou une ardoise de marché. Florin lit le prix, devine la devise et l'affiche aussitôt dans votre monnaie.",
+    "points": [
+      "Reconnaît €, ₺, ฿, ₫ et d'autres symboles, ainsi que les abréviations comme « 45K »",
+      "La reconnaissance se fait sur votre iPhone : rien n'est envoyé, et ça marche hors ligne",
+      "Touchez « Utiliser ce prix » pour l'envoyer au convertisseur et à la calculatrice"
+    ]
+  },
   "features": {
     "title": "Quand il vous faut un chiffre, tout de suite",
     "lede": "Devant un étal au marché, sur un site de réservation, au moment de partager l’addition. Florin s’ouvre vite et vous laisse tranquille.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "La crypto et les métaux aussi",
-        "text": "Plus de 40 devises, mais aussi Bitcoin, Ethereum et d’autres cryptos populaires. L’or, l’argent, le platine et le palladium à l’once troy, au gramme ou au kilo."
+        "text": "Plus de 150 devises, mais aussi Bitcoin, Ethereum et d’autres cryptos populaires. L’or, l’argent, le platine et le palladium à l’once troy, au gramme ou au kilo."
       },
       {
         "title": "À vous de choisir vos sources",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Petit aperçu",
     "captions": [
-      "Un montant, toutes les devises",
-      "Le calcul dans le montant",
-      "La crypto et les métaux aussi"
+      "Un montant. Toutes les devises.",
+      "Visez l'étiquette",
+      "Une calculatrice intégrée",
+      "Cryptos et métaux précieux aussi",
+      "Vous choisissez la source des taux",
+      "À votre image"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Utilisez + − × ÷ directement dans le montant. Florin respecte les priorités de calcul habituelles : 100 + 20 × 3 donne 160, pas 360.",
           "La ligne active affiche ce que vous avez tapé et le résultat. Les autres lignes convertissent le résultat."
+        ]
+      },
+      {
+        "title": "Le scanner de prix",
+        "body": [
+          "Touchez Scanner en bas à gauche du convertisseur et visez un prix avec le cadre. Dès que Florin est sûr du nombre, la carte du bas l'affiche avec le montant dans votre monnaie.",
+          "En haut, la devise devinée par Florin ; touchez-la pour en choisir une autre. Pour des étiquettes comme « 45K » ou « 45.000 ₫ », un bouton ×1000 apparaît pour annuler la supposition. « Utiliser ce prix » place le montant dans le convertisseur. Le scanner a besoin d'un appareil photo, il n'existe donc pas sur Mac."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Florin fonctionne-t-il sans Internet ?",
         "a": "Oui. Les taux sont enregistrés sur votre appareil, vous pouvez donc convertir en mode avion. Dès que vous êtes de nouveau en ligne, Florin les met à jour."
+      },
+      {
+        "q": "Le scanner de prix envoie-t-il des photos quelque part ?",
+        "a": "Non. iOS reconnaît le texte directement sur votre appareil, rien n'est enregistré ni envoyé, et le scanner fonctionne sans internet."
       },
       {
         "q": "À quelle fréquence les taux sont-ils mis à jour ?",

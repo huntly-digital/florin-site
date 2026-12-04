@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — convertitore di valute per iPhone e iPad",
-    "description": "Scrivi un importo una volta sola e lo vedi in tutte le valute che ti interessano. Florin fa i conti sul serio, conosce cripto e oro e funziona anche in aereo."
+    "title": "Florin — convertitore di valute offline e scanner di prezzi per iPhone",
+    "description": "Oltre 150 valute, cripto e oro insieme, anche offline. Inquadra un cartellino con la fotocamera e vedi il prezzo nella tua valuta. Gratis, senza account né pubblicità."
   },
   "nav": {
     "home": "Home",
@@ -30,6 +30,16 @@
     "lede": "Scrivi un prezzo una volta e lo vedi subito in tutte le tue valute. Florin funziona offline, fa i conti come si deve e sa distinguere un bitcoin da un lingotto d’oro.",
     "note": "Gratis. Senza account. Senza pubblicità."
   },
+  "scanner": {
+    "eyebrow": "Novità: scanner di prezzi",
+    "title": "Inquadra un prezzo.\nVedilo nella tua valuta.",
+    "lede": "Inquadra un menu, un cartellino o un cartello al mercato. Florin legge il prezzo, capisce la valuta e lo mostra subito nella tua valuta.",
+    "points": [
+      "Riconosce €, ₺, ฿, ₫ e altri simboli, anche abbreviazioni come «45K»",
+      "Il riconoscimento avviene sul tuo iPhone: non si invia nulla e funziona offline",
+      "Tocca «Usa questo prezzo» per portarlo nel convertitore e nella calcolatrice"
+    ]
+  },
   "features": {
     "title": "Per quando ti serve un conto al volo",
     "lede": "Al banco del mercato, su un sito di prenotazioni, mentre si fa alla romana. Florin si apre in un attimo e non ti fa perdere tempo.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Anche cripto e metalli",
-        "text": "Più di 40 valute, e poi Bitcoin, Ethereum e altre cripto molto diffuse. Oro, argento, platino e palladio per oncia troy, grammo o chilogrammo."
+        "text": "Più di 150 valute, e poi Bitcoin, Ethereum e altre cripto molto diffuse. Oro, argento, platino e palladio per oncia troy, grammo o chilogrammo."
       },
       {
         "title": "Scegli tu di chi fidarti",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Dai un’occhiata",
     "captions": [
-      "Un importo, tutte le valute",
-      "I calcoli dentro l’importo",
-      "Anche cripto e metalli"
+      "Un importo. Tutte le valute.",
+      "Inquadra il prezzo",
+      "Una vera calcolatrice",
+      "Anche cripto e metalli preziosi",
+      "Scegli tu la fonte dei tassi",
+      "Su misura per te"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Usa + − × ÷ direttamente nell’importo. Florin rispetta il solito ordine delle operazioni, quindi 100 + 20 × 3 fa 160, non 360.",
           "La riga attiva mostra quello che hai scritto e il risultato. Le altre righe convertono il risultato."
+        ]
+      },
+      {
+        "title": "Lo scanner di prezzi",
+        "body": [
+          "Tocca Scansiona in basso a sinistra nel convertitore e inquadra un prezzo. Quando Florin è sicuro del numero, la scheda in basso lo mostra insieme all'importo nella tua valuta.",
+          "In alto c'è la valuta dedotta da Florin; toccala per sceglierne un'altra. Per cartellini come «45K» o «45.000 ₫» compare un pulsante ×1000 per annullare la supposizione. «Usa questo prezzo» porta l'importo nel convertitore. Lo scanner richiede una fotocamera, quindi non c'è su Mac."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Florin funziona senza internet?",
         "a": "Sì. I tassi sono salvati sul dispositivo, quindi puoi convertire anche in modalità aereo. Appena torni online, Florin li aggiorna."
+      },
+      {
+        "q": "Lo scanner di prezzi invia foto da qualche parte?",
+        "a": "No. iOS riconosce il testo direttamente sul dispositivo, non si salva né si carica nulla e lo scanner funziona senza internet."
       },
       {
         "q": "Ogni quanto si aggiornano i tassi?",

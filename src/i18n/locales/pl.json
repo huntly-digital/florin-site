@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — przelicznik walut na iPhone’a i iPada",
-    "description": "Wpisz kwotę raz i zobacz ją we wszystkich walutach, które Cię interesują. Florin naprawdę liczy, zna kryptowaluty i złoto, a w samolocie też działa."
+    "title": "Florin — przelicznik walut offline i skaner cen na iPhone’a",
+    "description": "Ponad 150 walut, krypto i złoto naraz, także offline. Skieruj aparat na metkę i zobacz cenę we własnej walucie. Za darmo, bez konta i reklam."
   },
   "nav": {
     "home": "Strona główna",
@@ -30,6 +30,16 @@
     "lede": "Wpisz cenę raz i od razu zobacz ją we wszystkich swoich walutach. Florin działa offline, porządnie liczy i nie pomyli bitcoina ze złotem.",
     "note": "Za darmo. Bez konta. Bez reklam."
   },
+  "scanner": {
+    "eyebrow": "Nowość: skaner cen",
+    "title": "Skieruj aparat na cenę.\nZobacz ją w swojej walucie.",
+    "lede": "Skieruj aparat na menu, metkę albo tablicę na targu. Florin odczyta cenę, rozpozna walutę i od razu pokaże kwotę w Twojej walucie.",
+    "points": [
+      "Rozumie €, ₺, ฿, ₫ i inne symbole, a także skróty w stylu „45K”",
+      "Rozpoznawanie działa na iPhonie: nic nie jest wysyłane, działa offline",
+      "„Użyj tej ceny” przenosi kwotę do przelicznika i kalkulatora"
+    ]
+  },
   "features": {
     "title": "Kiedy trzeba szybko policzyć",
     "lede": "Przy straganie na targu, na stronie z noclegami, w połowie dzielenia rachunku. Florin otwiera się szybko i nie wchodzi Ci w drogę.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Krypto i metale też",
-        "text": "Ponad 40 walut, a do tego Bitcoin, Ethereum i inne popularne kryptowaluty. Złoto, srebro, platyna i pallad za uncję trojańską, gram albo kilogram."
+        "text": "Ponad 150 walut, a do tego Bitcoin, Ethereum i inne popularne kryptowaluty. Złoto, srebro, platyna i pallad za uncję trojańską, gram albo kilogram."
       },
       {
         "title": "Ty wybierasz, komu ufać",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Rzuć okiem",
     "captions": [
-      "Jedna kwota, wszystkie waluty",
-      "Rachunki prosto w kwocie",
-      "Krypto i metale też"
+      "Jedna kwota. Każda waluta.",
+      "Skieruj aparat na cenę",
+      "Prawdziwy kalkulator w środku",
+      "Kryptowaluty i metale szlachetne",
+      "Ty wybierasz, skąd są kursy",
+      "Dopasuj do siebie"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Używaj + − × ÷ prosto w kwocie. Florin trzyma się zwykłej kolejności działań, więc 100 + 20 × 3 daje 160, a nie 360.",
           "W aktywnym wierszu widzisz to, co wpisujesz, i wynik. Pozostałe wiersze przeliczają wynik."
+        ]
+      },
+      {
+        "title": "Skaner cen",
+        "body": [
+          "Stuknij Skanuj w lewym dolnym rogu przelicznika i nakieruj ramkę na cenę. Gdy Florin jest pewien liczby, karta na dole pokaże ją razem z kwotą w Twojej walucie.",
+          "U góry widać walutę odgadniętą przez Florin; stuknij, by wybrać inną. Przy metkach typu „45K” lub „45.000 ₫” pojawia się przycisk ×1000, którym można wyłączyć domysł. „Użyj tej ceny” wstawia kwotę do przelicznika. Skaner potrzebuje aparatu, więc nie ma go na Macu."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Czy Florin działa bez internetu?",
         "a": "Tak. Kursy są zapisane na urządzeniu, więc przeliczysz nawet w trybie samolotowym. Gdy tylko wrócisz do sieci, Florin je zaktualizuje."
+      },
+      {
+        "q": "Czy skaner cen wysyła gdzieś zdjęcia?",
+        "a": "Nie. Tekst rozpoznaje sam iOS na urządzeniu, nic nie jest zapisywane ani wysyłane, a skaner działa bez internetu."
       },
       {
         "q": "Jak często aktualizują się kursy?",

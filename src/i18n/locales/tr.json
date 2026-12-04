@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — iPhone ve iPad için döviz çevirici",
-    "description": "Tutarı bir kez yazın, ilgilendiğiniz tüm para birimlerinde görün. Florin gerçekten hesap yapar, kriptoyu ve altını da bilir, uçakta bile çalışır."
+    "title": "Florin — iPhone için çevrimdışı döviz çevirici ve fiyat tarayıcı",
+    "description": "150’den fazla para birimi, kripto ve altın bir arada, çevrimdışı bile. Kamerayı etikete tutun, fiyatı kendi paranızda görün. Ücretsiz, hesap ve reklam yok."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -30,6 +30,16 @@
     "lede": "Fiyatı bir kez yazın, tüm para birimlerinizde aynı anda görün. Florin internetsiz çalışır, hesabı doğru yapar ve bitcoin'i altınla karıştırmaz.",
     "note": "Ücretsiz. Hesap yok. Reklam yok."
   },
+  "scanner": {
+    "eyebrow": "Yeni: fiyat tarayıcı",
+    "title": "Kamerayı fiyata tutun.\nKendi paranızda görün.",
+    "lede": "Kamerayı bir menüye, etikete ya da pazar tabelasına tutun. Florin fiyatı okur, para birimini anlar ve hemen kendi paranızda gösterir.",
+    "points": [
+      "€, ₺, ฿, ₫ ve diğer sembolleri, “45K” gibi kısaltmaları anlar",
+      "Tanıma iPhone’unuzda yapılır: hiçbir şey yüklenmez, çevrimdışı çalışır",
+      "“Bu fiyatı kullan”a dokunun, tutar çeviriciye ve hesap makinesine geçsin"
+    ]
+  },
   "features": {
     "title": "Bir rakama hemen ihtiyacınız olduğunda",
     "lede": "Pazarda bir tezgâhın önünde, otel sitesinde ya da hesabı bölüşürken. Florin hemen açılır ve sizi oyalamaz.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Kripto ve metaller de var",
-        "text": "40'tan fazla para birimi, ayrıca Bitcoin, Ethereum ve diğer popüler kripto paralar. Altın, gümüş, platin ve paladyum; troy ons, gram ya da kilogram cinsinden."
+        "text": "150'tan fazla para birimi, ayrıca Bitcoin, Ethereum ve diğer popüler kripto paralar. Altın, gümüş, platin ve paladyum; troy ons, gram ya da kilogram cinsinden."
       },
       {
         "title": "Kime güveneceğinizi siz seçin",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Bir göz atın",
     "captions": [
-      "Tek tutar, tüm para birimleri",
-      "Hesap doğrudan tutarda",
-      "Kripto ve metaller de var"
+      "Tek tutar. Tüm para birimleri.",
+      "Etikete tutun",
+      "Gerçek bir hesap makinesi",
+      "Kripto ve değerli metaller de",
+      "Kurların kaynağını siz seçin",
+      "Size göre kişiselleştirin"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "+ − × ÷ işaretlerini doğrudan tutarın içinde kullanın. Florin bilinen işlem sırasına uyar, yani 100 + 20 × 3 size 360 değil, 160 verir.",
           "Etkin satırda hem yazdığınız işlem hem de sonucu görünür. Diğer satırlar sonucu çevirir."
+        ]
+      },
+      {
+        "title": "Fiyat tarayıcı",
+        "body": [
+          "Çeviricinin sol alt köşesindeki Tara düğmesine dokunun ve çerçeveyi bir fiyata tutun. Florin sayıdan emin olunca alttaki kart onu ana para biriminizdeki karşılığıyla birlikte gösterir.",
+          "Üstte Florin’in tahmin ettiği para birimi görünür; başka birini seçmek için dokunun. “45K” ya da “45.000 ₫” gibi etiketlerde tahmini kapatmak için ×1000 düğmesi çıkar. “Bu fiyatı kullan” tutarı çeviriciye aktarır. Tarayıcı kamera gerektirdiği için Mac’te yoktur."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Florin internet olmadan çalışır mı?",
         "a": "Evet. Kurlar aygıtınızda saklanır, yani uçak modunda da çevirebilirsiniz. İnternete yeniden bağlandığınız anda Florin onları günceller."
+      },
+      {
+        "q": "Fiyat tarayıcı fotoğrafları bir yere gönderiyor mu?",
+        "a": "Hayır. Metni iOS doğrudan cihazınızda tanır, hiçbir şey kaydedilmez ya da yüklenmez ve tarayıcı internetsiz çalışır."
       },
       {
         "q": "Kurlar ne sıklıkla güncellenir?",

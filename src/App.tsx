@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import { Layout } from "./components/Layout";
+import { Seo } from "./components/Seo";
 import { Guide } from "./pages/Guide";
 import { Home } from "./pages/Home";
 import { Legal } from "./pages/Legal";
@@ -24,6 +25,7 @@ export function App() {
   return (
     <Layout>
       <ScrollToTop />
+      <Seo />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/guide" element={<Guide />} />

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — Währungsrechner für iPhone und iPad",
-    "description": "Gib einen Betrag einmal ein und sieh ihn in allen Währungen, die dich interessieren. Florin rechnet richtig, kann Krypto und Gold und läuft auch im Flugzeug weiter."
+    "title": "Florin — Offline-Währungsrechner & Preisscanner fürs iPhone",
+    "description": "Über 150 Währungen, Krypto und Gold auf einen Blick, auch offline. Kamera aufs Preisschild halten und den Preis in deiner Währung sehen. Kostenlos, ohne Konto, ohne Werbung."
   },
   "nav": {
     "home": "Start",
@@ -30,6 +30,16 @@
     "lede": "Gib einen Preis einmal ein und sieh ihn sofort in all deinen Währungen. Florin funktioniert offline, rechnet sauber und kann Bitcoin und Gold locker auseinanderhalten.",
     "note": "Kostenlos. Ohne Konto. Ohne Werbung."
   },
+  "scanner": {
+    "eyebrow": "Neu: Preisscanner",
+    "title": "Kamera aufs Preisschild.\nPreis in deiner Währung.",
+    "lede": "Halte die Kamera auf eine Speisekarte, ein Preisschild oder ein Marktschild. Florin liest den Preis, erkennt die Währung und zeigt ihn sofort in deiner Heimatwährung.",
+    "points": [
+      "Versteht €, ₺, ฿, ₫ und andere Symbole, auch Kurzformen wie „45K“",
+      "Die Erkennung läuft auf deinem iPhone: Nichts wird hochgeladen, es geht auch offline",
+      "„Diesen Preis verwenden“ – und der Betrag steht im Rechner"
+    ]
+  },
   "features": {
     "title": "Wenn du schnell wissen willst, was es kostet",
     "lede": "Am Marktstand, auf der Buchungsseite, mitten beim Aufteilen der Rechnung. Florin ist sofort da und steht dir nicht im Weg.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Auch Krypto und Edelmetalle",
-        "text": "Mehr als 40 Währungen, dazu Bitcoin, Ethereum und andere beliebte Coins. Gold, Silber, Platin und Palladium pro Feinunze, Gramm oder Kilogramm."
+        "text": "Mehr als 150 Währungen, dazu Bitcoin, Ethereum und andere beliebte Coins. Gold, Silber, Platin und Palladium pro Feinunze, Gramm oder Kilogramm."
       },
       {
         "title": "Du entscheidest, wem du vertraust",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Ein Blick in die App",
     "captions": [
-      "Ein Betrag, alle Währungen",
-      "Rechnen direkt im Betrag",
-      "Auch Krypto und Edelmetalle"
+      "Ein Betrag. Alle Währungen.",
+      "Kamera aufs Preisschild",
+      "Mit echtem Taschenrechner",
+      "Auch Krypto und Edelmetalle",
+      "Du wählst, woher die Kurse kommen",
+      "Ganz nach deinem Stil"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Du kannst + − × ÷ direkt im Betrag verwenden. Florin rechnet Punkt vor Strich, 100 + 20 × 3 ergibt also 160 und nicht 360.",
           "In der aktiven Zeile siehst du deine Eingabe und das Ergebnis. Die anderen Zeilen rechnen das Ergebnis um."
+        ]
+      },
+      {
+        "title": "Der Preisscanner",
+        "body": [
+          "Tippe unten links im Rechner auf „Scannen“ und richte den Rahmen auf einen Preis. Sobald Florin sich bei der Zahl sicher ist, zeigt die Karte unten sie zusammen mit dem Betrag in deiner Heimatwährung.",
+          "Oben steht die Währung, die Florin erkannt hat; tippe darauf, um eine andere zu wählen. Bei Schildern wie „45K“ oder „45.000 ₫“ erscheint ein ×1000-Chip, mit dem du die Annahme abschalten kannst. „Diesen Preis verwenden“ setzt den Betrag in den Rechner. Der Scanner braucht eine Kamera, deshalb gibt es ihn nicht auf dem Mac."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Funktioniert Florin ohne Internet?",
         "a": "Ja. Die Kurse sind auf deinem Gerät gespeichert, du kannst also auch im Flugmodus umrechnen. Sobald du wieder online bist, aktualisiert Florin sie."
+      },
+      {
+        "q": "Schickt der Preisscanner Fotos irgendwohin?",
+        "a": "Nein. iOS erkennt den Text direkt auf deinem Gerät, nichts wird gespeichert oder hochgeladen, und der Scanner funktioniert ohne Internet."
       },
       {
         "q": "Wie oft werden die Kurse aktualisiert?",

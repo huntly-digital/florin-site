@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Florin — valutaomrekenaar voor iPhone en iPad",
-    "description": "Typ een bedrag één keer en zie het in alle valuta die jij belangrijk vindt. Florin rekent echt, kent crypto en goud, en werkt gewoon door in het vliegtuig."
+    "title": "Florin — offline valutaomrekenaar en prijsscanner voor iPhone",
+    "description": "Meer dan 150 valuta's, crypto en goud tegelijk, ook offline. Richt de camera op een prijskaartje en zie de prijs in je eigen valuta. Gratis, zonder account of advertenties."
   },
   "nav": {
     "home": "Home",
@@ -30,6 +30,16 @@
     "lede": "Typ een prijs één keer in en zie hem meteen in al je valuta tegelijk. Florin werkt offline, rekent zoals het hoort en haalt bitcoin en goud niet door elkaar.",
     "note": "Gratis. Geen account. Geen reclame."
   },
+  "scanner": {
+    "eyebrow": "Nieuw: prijsscanner",
+    "title": "Richt op een prijs.\nZie hem in je eigen geld.",
+    "lede": "Richt de camera op een menukaart, prijskaartje of marktbord. Florin leest de prijs, herkent de valuta en toont hem meteen in je thuisvaluta.",
+    "points": [
+      "Herkent €, ₺, ฿, ₫ en andere symbolen, en afkortingen als „45K”",
+      "De herkenning gebeurt op je iPhone: er wordt niets geüpload en het werkt offline",
+      "Tik op „Deze prijs gebruiken” om hem naar de omrekenaar en rekenmachine te sturen"
+    ]
+  },
   "features": {
     "title": "Voor als je even snel wilt weten wat iets kost",
     "lede": "Bij een marktkraam, op een boekingssite, halverwege het verdelen van de rekening. Florin staat zo voor je klaar en loopt je niet voor de voeten.",
@@ -48,7 +58,7 @@
       },
       {
         "title": "Ook crypto en metalen",
-        "text": "Meer dan 40 valuta, plus Bitcoin, Ethereum en andere populaire munten. Goud, zilver, platina en palladium per troy ounce, gram of kilogram."
+        "text": "Meer dan 150 valuta, plus Bitcoin, Ethereum en andere populaire munten. Goud, zilver, platina en palladium per troy ounce, gram of kilogram."
       },
       {
         "title": "Kies zelf wie je vertrouwt",
@@ -63,9 +73,12 @@
   "gallery": {
     "title": "Even kijken",
     "captions": [
-      "Eén bedrag, alle valuta",
-      "Rekenen in het bedrag zelf",
-      "Ook crypto en metalen"
+      "Eén bedrag. Alle valuta.",
+      "Richt op het prijskaartje",
+      "Een echte rekenmachine",
+      "Ook crypto en edelmetalen",
+      "Jij kiest de bron van je koersen",
+      "Helemaal van jou"
     ]
   },
   "sources": {
@@ -116,6 +129,13 @@
         "body": [
           "Gebruik + − × ÷ direct in het bedrag. Florin houdt zich aan de gewone volgorde van bewerkingen, dus 100 + 20 × 3 geeft 160, niet 360.",
           "De actieve regel laat zien wat je hebt getypt en wat de uitkomst is. De andere regels rekenen de uitkomst om."
+        ]
+      },
+      {
+        "title": "De prijsscanner",
+        "body": [
+          "Tik linksonder in de omrekenaar op Scannen en richt het kader op een prijs. Zodra Florin zeker is van het getal, toont de kaart onderin het samen met het bedrag in je thuisvaluta.",
+          "Bovenaan staat de valuta die Florin herkende; tik erop om een andere te kiezen. Bij kaartjes als „45K” of „45.000 ₫” verschijnt een ×1000-knop om de aanname uit te zetten. „Deze prijs gebruiken” zet het bedrag in de omrekenaar. De scanner heeft een camera nodig en zit dus niet op de Mac."
         ]
       },
       {
@@ -170,6 +190,10 @@
       {
         "q": "Werkt Florin zonder internet?",
         "a": "Ja. De koersen staan op je apparaat, dus je kunt gewoon omrekenen in vliegtuigmodus. Zodra je weer online bent, werkt Florin ze bij."
+      },
+      {
+        "q": "Stuurt de prijsscanner foto's ergens naartoe?",
+        "a": "Nee. iOS herkent de tekst op je eigen apparaat, er wordt niets bewaard of geüpload en de scanner werkt zonder internet."
       },
       {
         "q": "Hoe vaak worden de koersen bijgewerkt?",

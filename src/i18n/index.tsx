@@ -95,7 +95,6 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       if (!current) return;
       setT(dict);
       document.documentElement.lang = lang;
-      document.title = dict.meta.title;
       document.querySelector('meta[name="description"]')?.setAttribute("content", dict.meta.description);
     });
     return () => {

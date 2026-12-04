@@ -12,37 +12,56 @@ const screenshotLocale: Partial<Record<Lang, string>> = {
   es: "es-ES",
 };
 
+/** Bumped with every reshoot: /screenshots/ is cached as immutable (vercel.json). */
+const SHOTS_VERSION = "1.1";
+
 function shot(lang: Lang, index: number) {
-  return `/screenshots/${screenshotLocale[lang] ?? lang}/${index}.jpg`;
+  return `/screenshots/${screenshotLocale[lang] ?? lang}/${index}.jpg?v=${SHOTS_VERSION}`;
+}
+
+/** "First line\nsecond line" as one heading with a line break. */
+function lines(text: string) {
+  return text.split("\n").map((line, index) => (
+    <span key={line}>
+      {index > 0 && <br />}
+      {line}
+    </span>
+  ));
 }
 
 export function Home() {
   const { t, lang } = useI18n();
-  const [firstLine, ...rest] = t.hero.title.split("\n");
-
   return (
     <>
       <section className="hero">
         <div className="container hero-grid">
           <div className="hero-text">
             <p className="eyebrow">{t.hero.eyebrow}</p>
-            <h1>
-              {firstLine}
-              {rest.map((line) => (
-                <span key={line}>
-                  <br />
-                  {line}
-                </span>
-              ))}
-            </h1>
+            <h1>{lines(t.hero.title)}</h1>
             <p className="lede">{t.hero.lede}</p>
             <AppStoreButton large />
             <p className="note">{t.hero.note}</p>
           </div>
           <div className="hero-phones" aria-hidden="true">
-            <img className="phone phone-back" src={shot(lang, 2)} alt="" />
+            <img className="phone phone-back" src={shot(lang, 4)} alt="" />
             <img className="phone phone-front" src={shot(lang, 1)} alt="" />
           </div>
+        </div>
+      </section>
+
+      <section className="section" id="scanner">
+        <div className="container scanner-grid">
+          <div>
+            <p className="eyebrow">{t.scanner.eyebrow}</p>
+            <h2>{lines(t.scanner.title)}</h2>
+            <p className="lede">{t.scanner.lede}</p>
+            <ul className="checks">
+              {t.scanner.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          </div>
+          <img className="phone scanner-phone" src={shot(lang, 2)} alt={t.gallery.captions[1]} loading="lazy" />
         </div>
       </section>
 
