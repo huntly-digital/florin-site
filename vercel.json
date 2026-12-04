@@ -8,6 +8,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "florin.huntly.digital"
+        }
+      ],
+      "destination": "https://goflorin.app/:path*",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {

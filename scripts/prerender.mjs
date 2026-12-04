@@ -4,8 +4,7 @@
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
-const SITE_URL = "https://florin.huntly.digital";
-const { languages, localePath, pages, renderPage } = await import("../dist-ssr/entry-server.js");
+const { SITE_URL, languages, localePath, pages, renderPage } = await import("../dist-ssr/entry-server.js");
 const template = await readFile("dist/index.html", "utf8");
 const write = async (file, text) => {
   await mkdir(dirname(`dist/${file}`), { recursive: true });

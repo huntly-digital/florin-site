@@ -2,10 +2,11 @@ import { StrictMode } from "react";
 import { renderToString } from "react-dom/server";
 import { StaticRouter } from "react-router-dom/server";
 import { App, routerFuture } from "./App";
+import { SITE_URL } from "./config";
 import { I18nProvider, languages, load, localePath, pages, type Lang } from "./i18n";
 import { head } from "./seo";
 
-export { languages, localePath, pages };
+export { SITE_URL, languages, localePath, pages };
 
 const escape = (text: string) =>
   text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

@@ -18,7 +18,12 @@ bun run preview  # http://localhost:4173 — собранный сайт, как
 Vercel: импортировать репозиторий, настройки сборки — в `vercel.json`: установка
 `bun install --frozen-lockfile`, сборка `bun run build` в `dist/`, `cleanUrls` (`/de/guide` отдаётся
 из `dist/de/guide.html`), `trailingSlash: false`, неизвестный адрес — `404.html` с кодом 404.
-Домен — в настройках проекта Vercel.
+Домен — `goflorin.app` (куплен в Cloudflare, DNS там же, подключён в настройках проекта Vercel).
+Сайт рассчитан на всю линейку Florin: сейчас это конвертер, позже здесь же появятся Florin Expenses
+(`/expenses`) и общая главная. Прежний адрес `florin.huntly.digital` постоянно (308) перенаправляет
+на тот же путь на `goflorin.app` — правило с `has: host` в `vercel.json`; поддомен должен оставаться
+подключённым к проекту Vercel, иначе редирект перестанет работать. Адрес сайта в коде — `SITE_URL`
+в `src/config.ts` (и в `index.html`, `public/robots.txt`).
 
 Адреса для App Store Connect: `https://<домен>/support` (Support URL) и `https://<домен>/privacy`
 (Privacy Policy URL); на другом языке — `https://<домен>/de/support`.
