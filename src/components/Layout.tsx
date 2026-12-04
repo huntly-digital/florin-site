@@ -16,22 +16,22 @@ export function Layout({ children }: { children: ReactNode }) {
 }
 
 function Header() {
-  const { t } = useI18n();
+  const { t, path } = useI18n();
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
   useEffect(() => setOpen(false), [pathname]);
 
   const links = [
-    { to: "/guide", label: t.nav.guide },
-    { to: "/support", label: t.nav.support },
-    { to: "/privacy", label: t.nav.privacy },
-    { to: "/terms", label: t.nav.terms },
+    { to: path("/guide"), label: t.nav.guide },
+    { to: path("/support"), label: t.nav.support },
+    { to: path("/privacy"), label: t.nav.privacy },
+    { to: path("/terms"), label: t.nav.terms },
   ];
 
   return (
     <header className={`site-header${open ? " is-open" : ""}`}>
       <div className="container header-row">
-        <Link to="/" className="brand" aria-label="Florin">
+        <Link to={path("/")} className="brand" aria-label="Florin">
           <img src="/icon.png" alt="" width="32" height="32" />
           <span>Florin</span>
         </Link>
@@ -60,7 +60,7 @@ function Header() {
         </div>
       </div>
       <nav className="mobile-nav container" aria-label={t.nav.menu}>
-        <NavLink to="/" end>
+        <NavLink to={path("/")} end>
           {t.nav.home}
         </NavLink>
         {links.map((link) => (
@@ -141,12 +141,12 @@ function LanguageMenu({ placement }: { placement?: "down" | "up" }) {
 }
 
 function Footer() {
-  const { t } = useI18n();
+  const { t, path } = useI18n();
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Link to="/" className="brand">
+          <Link to={path("/")} className="brand">
             <img src="/icon.png" alt="" width="32" height="32" />
             <span>Florin</span>
           </Link>
@@ -155,14 +155,14 @@ function Footer() {
         </div>
         <div>
           <h2>{t.footer.product}</h2>
-          <Link to="/">{t.nav.home}</Link>
-          <Link to="/guide">{t.nav.guide}</Link>
-          <Link to="/support">{t.nav.support}</Link>
+          <Link to={path("/")}>{t.nav.home}</Link>
+          <Link to={path("/guide")}>{t.nav.guide}</Link>
+          <Link to={path("/support")}>{t.nav.support}</Link>
         </div>
         <div>
           <h2>{t.footer.legal}</h2>
-          <Link to="/privacy">{t.nav.privacy}</Link>
-          <Link to="/terms">{t.nav.terms}</Link>
+          <Link to={path("/privacy")}>{t.nav.privacy}</Link>
+          <Link to={path("/terms")}>{t.nav.terms}</Link>
           <a href={APPLE_EULA_URL}>{t.footer.eula}</a>
         </div>
         <div>

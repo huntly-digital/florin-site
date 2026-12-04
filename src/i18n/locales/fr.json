@@ -25,20 +25,29 @@
     "badgeBottom": "l’App Store"
   },
   "hero": {
-    "eyebrow": "Convertisseur de devises pour iPhone et iPad",
-    "title": "Un montant.\nToutes les devises.",
-    "lede": "Tapez un prix une seule fois et voyez-le dans toutes vos devises en même temps. Florin marche hors ligne, calcule juste et sait faire la différence entre un bitcoin et un lingot d’or.",
+    "eyebrow": "Convertisseur de devises pour le voyage et la vie à l'étranger",
+    "title": "Visez un prix.\nVoyez-le dans votre monnaie.",
+    "lede": "Un menu, une étiquette, une ardoise de marché : visez un prix avec votre iPhone et Florin vous dit combien ça fait dans votre monnaie. Plus de 150 devises, et tout marche hors ligne : le roaming peut rester coupé.",
     "note": "Gratuit. Sans compte. Sans pub."
   },
   "scanner": {
-    "eyebrow": "Nouveau : scanner de prix",
-    "title": "Visez un prix.\nVoyez-le dans votre monnaie.",
-    "lede": "Pointez l'appareil photo vers un menu, une étiquette ou une ardoise de marché. Florin lit le prix, devine la devise et l'affiche aussitôt dans votre monnaie.",
-    "points": [
-      "Reconnaît €, ₺, ฿, ₫ et d'autres symboles, ainsi que les abréviations comme « 45K »",
-      "La reconnaissance se fait sur votre iPhone : rien n'est envoyé, et ça marche hors ligne",
-      "Touchez « Utiliser ce prix » pour l'envoyer au convertisseur et à la calculatrice"
-    ]
+    "eyebrow": "Comment marche le scanner",
+    "title": "De l'étiquette à votre monnaie en deux touches",
+    "steps": [
+      {
+        "title": "Touchez « Scanner »",
+        "text": "Le bouton est directement dans le convertisseur. L'appareil photo s'ouvre tout de suite, sans réglage."
+      },
+      {
+        "title": "Visez le prix",
+        "text": "Florin lit le nombre et le symbole de la devise pendant que vous visez : €, ₺, ฿, ₫ et les abréviations comme « 45K ». Le montant dans votre monnaie s'affiche à l'écran."
+      },
+      {
+        "title": "Touchez « Utiliser ce prix »",
+        "text": "Le prix passe dans le convertisseur : vous le voyez dans toutes vos devises et pouvez continuer à la calculatrice."
+      }
+    ],
+    "note": "La reconnaissance se fait sur votre iPhone : rien n'est envoyé, et ça marche hors ligne."
   },
   "features": {
     "title": "Quand il vous faut un chiffre, tout de suite",

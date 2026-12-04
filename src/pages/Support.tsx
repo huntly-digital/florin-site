@@ -3,7 +3,7 @@ import { SUPPORT_EMAIL } from "../config";
 import { useI18n } from "../i18n";
 
 export function Support() {
-  const { t } = useI18n();
+  const { t, path } = useI18n();
   return (
     <div className="container article">
       <header className="page-header">
@@ -33,7 +33,7 @@ export function Support() {
       </section>
 
       <p className="fine-print">
-        <Link to="/guide">{t.nav.guide} →</Link>
+        <Link to={path("/guide")}>{t.nav.guide} →</Link>
       </p>
     </div>
   );

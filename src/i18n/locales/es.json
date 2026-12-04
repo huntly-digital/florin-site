@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Conversor de monedas para iPhone y iPad",
-    "title": "Una cantidad.\nTodas las monedas.",
-    "lede": "Escribe un precio una vez y míralo en todas tus monedas a la vez. Florin funciona sin conexión, hace bien las cuentas y se maneja igual de bien con bitcoin que con oro.",
+    "eyebrow": "Conversor de monedas para viajar y vivir en el extranjero",
+    "title": "Apunta a un precio.\nMíralo en tu moneda.",
+    "lede": "Una carta, una etiqueta, un cartel del mercado: apunta el iPhone a un precio y Florin te dice cuánto es en tu moneda. Más de 150 monedas y todo funciona sin conexión, así que puedes dejar el roaming apagado.",
     "note": "Gratis. Sin cuenta. Sin anuncios."
   },
   "scanner": {
-    "eyebrow": "Nuevo: escáner de precios",
-    "title": "Apunta a un precio.\nMíralo en tu moneda.",
-    "lede": "Apunta la cámara a una carta, una etiqueta o un cartel del mercado. Florin lee el precio, deduce la moneda y lo muestra al momento en tu moneda.",
-    "points": [
-      "Entiende €, ₺, ฿, ₫ y otros símbolos, y abreviaturas como «45K»",
-      "El reconocimiento ocurre en tu iPhone: no se sube nada y funciona sin conexión",
-      "Toca «Usar este precio» para llevarlo al conversor y a la calculadora"
-    ]
+    "eyebrow": "Cómo funciona el escáner",
+    "title": "De la etiqueta a tu moneda en dos toques",
+    "steps": [
+      {
+        "title": "Toca «Escanear»",
+        "text": "El botón está en el propio conversor. La cámara se abre al instante, sin configurar nada."
+      },
+      {
+        "title": "Apunta al precio",
+        "text": "Florin lee el número y el símbolo de la moneda mientras apuntas: €, ₺, ฿, ₫ y abreviaturas como «45K». El importe en tu moneda aparece en pantalla."
+      },
+      {
+        "title": "Toca «Usar este precio»",
+        "text": "El precio pasa al conversor: lo ves en todas tus monedas y puedes seguir con la calculadora."
+      }
+    ],
+    "note": "El reconocimiento ocurre en tu iPhone: no se sube nada y funciona sin conexión."
   },
   "features": {
     "title": "Para cuando solo quieres saber cuánto es",

@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Przelicznik walut na iPhone’a i iPada",
-    "title": "Jedna kwota.\nWszystkie waluty.",
-    "lede": "Wpisz cenę raz i od razu zobacz ją we wszystkich swoich walutach. Florin działa offline, porządnie liczy i nie pomyli bitcoina ze złotem.",
+    "eyebrow": "Przelicznik walut na podróże i życie za granicą",
+    "title": "Skieruj aparat na cenę.\nZobacz ją w swojej walucie.",
+    "lede": "Menu, metka, tablica na targu: skieruj iPhone’a na cenę, a Florin pokaże, ile to w Twojej walucie. Ponad 150 walut i wszystko działa offline, więc roaming może zostać wyłączony.",
     "note": "Za darmo. Bez konta. Bez reklam."
   },
   "scanner": {
-    "eyebrow": "Nowość: skaner cen",
-    "title": "Skieruj aparat na cenę.\nZobacz ją w swojej walucie.",
-    "lede": "Skieruj aparat na menu, metkę albo tablicę na targu. Florin odczyta cenę, rozpozna walutę i od razu pokaże kwotę w Twojej walucie.",
-    "points": [
-      "Rozumie €, ₺, ฿, ₫ i inne symbole, a także skróty w stylu „45K”",
-      "Rozpoznawanie działa na iPhonie: nic nie jest wysyłane, działa offline",
-      "„Użyj tej ceny” przenosi kwotę do przelicznika i kalkulatora"
-    ]
+    "eyebrow": "Jak działa skaner",
+    "title": "Od metki do Twojej waluty w dwóch stuknięciach",
+    "steps": [
+      {
+        "title": "Stuknij „Skanuj”",
+        "text": "Przycisk jest od razu w przeliczniku. Aparat włącza się natychmiast, bez ustawiania."
+      },
+      {
+        "title": "Skieruj na cenę",
+        "text": "Florin czyta liczbę i symbol waluty już podczas celowania: €, ₺, ฿, ₫ i skróty w stylu „45K”. Kwota w Twojej walucie pojawia się na ekranie."
+      },
+      {
+        "title": "Stuknij „Użyj tej ceny”",
+        "text": "Cena trafia do przelicznika: widzisz ją we wszystkich swoich walutach i możesz liczyć dalej w kalkulatorze."
+      }
+    ],
+    "note": "Rozpoznawanie działa na iPhonie: nic nie jest wysyłane, działa offline."
   },
   "features": {
     "title": "Kiedy trzeba szybko policzyć",

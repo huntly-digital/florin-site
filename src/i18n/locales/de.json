@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Währungsrechner für iPhone und iPad",
-    "title": "Ein Betrag.\nAlle Währungen.",
-    "lede": "Gib einen Preis einmal ein und sieh ihn sofort in all deinen Währungen. Florin funktioniert offline, rechnet sauber und kann Bitcoin und Gold locker auseinanderhalten.",
+    "eyebrow": "Währungsrechner für Reisen und das Leben im Ausland",
+    "title": "Kamera aufs Preisschild.\nPreis in deiner Währung.",
+    "lede": "Speisekarte, Preisschild, Marktstand: Halte dein iPhone auf einen Preis, und Florin zeigt, was das in deiner Währung kostet. Über 150 Währungen, alles funktioniert offline – Roaming kann aus bleiben.",
     "note": "Kostenlos. Ohne Konto. Ohne Werbung."
   },
   "scanner": {
-    "eyebrow": "Neu: Preisscanner",
-    "title": "Kamera aufs Preisschild.\nPreis in deiner Währung.",
-    "lede": "Halte die Kamera auf eine Speisekarte, ein Preisschild oder ein Marktschild. Florin liest den Preis, erkennt die Währung und zeigt ihn sofort in deiner Heimatwährung.",
-    "points": [
-      "Versteht €, ₺, ฿, ₫ und andere Symbole, auch Kurzformen wie „45K“",
-      "Die Erkennung läuft auf deinem iPhone: Nichts wird hochgeladen, es geht auch offline",
-      "„Diesen Preis verwenden“ – und der Betrag steht im Rechner"
-    ]
+    "eyebrow": "So funktioniert der Scanner",
+    "title": "Vom Preisschild zu deiner Währung mit zwei Tipps",
+    "steps": [
+      {
+        "title": "Tippe auf „Scannen“",
+        "text": "Die Taste sitzt direkt im Umrechner. Die Kamera startet sofort, ohne Einrichtung."
+      },
+      {
+        "title": "Halte auf den Preis",
+        "text": "Florin liest Zahl und Währungszeichen schon beim Zielen: €, ₺, ฿, ₫ und Kurzformen wie „45K“. Der Betrag in deiner Währung erscheint direkt im Bild."
+      },
+      {
+        "title": "Tippe auf „Diesen Preis verwenden“",
+        "text": "Der Preis landet im Umrechner: Du siehst ihn in all deinen Währungen und kannst im Rechner weiterrechnen."
+      }
+    ],
+    "note": "Die Erkennung läuft auf deinem iPhone: Nichts wird hochgeladen, es geht auch offline."
   },
   "features": {
     "title": "Wenn du schnell wissen willst, was es kostet",

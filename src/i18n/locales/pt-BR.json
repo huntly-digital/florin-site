@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Conversor de moedas para iPhone e iPad",
-    "title": "Um valor.\nTodas as moedas.",
-    "lede": "Digite um preço uma vez e veja quanto dá em todas as suas moedas ao mesmo tempo. O Florin funciona offline, faz as contas direitinho e entende tanto de bitcoin quanto de ouro.",
+    "eyebrow": "Conversor de moedas para viagens e para quem mora fora",
+    "title": "Aponte para um preço.\nVeja na sua moeda.",
+    "lede": "Cardápio, etiqueta, placa de feira: aponte o iPhone para um preço e o Florin mostra quanto dá na sua moeda. Mais de 150 moedas e tudo funciona offline, então o roaming pode ficar desligado.",
     "note": "Grátis. Sem conta. Sem anúncios."
   },
   "scanner": {
-    "eyebrow": "Novo: scanner de preços",
-    "title": "Aponte para um preço.\nVeja na sua moeda.",
-    "lede": "Aponte a câmera para um cardápio, uma etiqueta ou uma placa de feira. O Florin lê o preço, descobre a moeda e mostra o valor na sua moeda na hora.",
-    "points": [
-      "Entende €, ₺, ฿, ₫ e outros símbolos, além de abreviações como “45K”",
-      "O reconhecimento acontece no seu iPhone: nada é enviado e funciona offline",
-      "Toque em “Usar este preço” para levar o valor ao conversor e à calculadora"
-    ]
+    "eyebrow": "Como o scanner funciona",
+    "title": "Da etiqueta para a sua moeda em dois toques",
+    "steps": [
+      {
+        "title": "Toque em “Escanear”",
+        "text": "O botão fica no próprio conversor. A câmera abre na hora, sem configurar nada."
+      },
+      {
+        "title": "Aponte para o preço",
+        "text": "O Florin lê o número e o símbolo da moeda enquanto você aponta: €, ₺, ฿, ₫ e abreviações como “45K”. O valor na sua moeda aparece na tela."
+      },
+      {
+        "title": "Toque em “Usar este preço”",
+        "text": "O preço vai para o conversor: você vê o valor em todas as suas moedas e pode continuar na calculadora."
+      }
+    ],
+    "note": "O reconhecimento acontece no seu iPhone: nada é enviado e funciona offline."
   },
   "features": {
     "title": "Para quando você só quer saber quanto dá",

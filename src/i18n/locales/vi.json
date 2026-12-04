@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Ứng dụng quy đổi tiền tệ cho iPhone và iPad",
-    "title": "Một số tiền.\nMọi loại tiền tệ.",
-    "lede": "Nhập giá một lần là thấy ngay ở tất cả các loại tiền của bạn. Florin dùng được cả khi không có mạng, tính toán đâu ra đấy và phân biệt rõ bitcoin với vàng.",
+    "eyebrow": "Quy đổi tiền tệ cho chuyến đi và cuộc sống ở nước ngoài",
+    "title": "Hướng vào giá.\nXem bằng tiền của bạn.",
+    "lede": "Thực đơn, nhãn giá, biển ở chợ: hướng iPhone vào một mức giá và Florin cho bạn biết nó đáng bao nhiêu bằng tiền của bạn. Hơn 150 loại tiền, tất cả đều chạy không cần mạng, nên bạn cứ việc tắt chuyển vùng.",
     "note": "Miễn phí. Không cần tài khoản. Không quảng cáo."
   },
   "scanner": {
-    "eyebrow": "Mới: quét giá",
-    "title": "Hướng vào giá.\nXem bằng tiền của bạn.",
-    "lede": "Hướng camera vào thực đơn, nhãn giá hay biển ở chợ. Florin đọc giá, nhận ra loại tiền và hiển thị ngay bằng tiền tệ của bạn.",
-    "points": [
-      "Hiểu €, ₺, ฿, ₫ và các ký hiệu khác, cả cách viết tắt như “45K”",
-      "Nhận dạng chạy ngay trên iPhone: không tải gì lên và dùng được ngoại tuyến",
-      "Chạm “Dùng giá này” để đưa vào bộ quy đổi và máy tính"
-    ]
+    "eyebrow": "Máy quét giá hoạt động thế nào",
+    "title": "Từ nhãn giá sang tiền của bạn chỉ với hai lần chạm",
+    "steps": [
+      {
+        "title": "Chạm “Quét”",
+        "text": "Nút nằm ngay trong màn hình quy đổi. Camera mở ngay, không cần cài đặt."
+      },
+      {
+        "title": "Hướng vào giá",
+        "text": "Florin đọc con số và ký hiệu tiền tệ ngay khi bạn hướng camera: €, ₺, ฿, ₫ và cách viết tắt như “45K”. Số tiền quy đổi hiện ngay trên màn hình."
+      },
+      {
+        "title": "Chạm “Dùng giá này”",
+        "text": "Giá được đưa vào bộ quy đổi: bạn thấy nó ở mọi loại tiền của mình và có thể tính tiếp bằng máy tính."
+      }
+    ],
+    "note": "Nhận dạng chạy ngay trên iPhone: không tải gì lên và dùng được ngoại tuyến."
   },
   "features": {
     "title": "Cho lúc bạn cần biết ngay con số",

@@ -1,46 +1,32 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
-import { SITE_URL } from "../config";
-import { languages, useI18n, type Lang } from "../i18n";
+import { parsePath, useI18n } from "../i18n";
+import { head } from "../seo";
 
-/** Page title, canonical and hreflang links for the current page and language. Search engines that
- * render JavaScript read them from the page; public/sitemap.xml lists the same alternates. */
+/** Keeps the head in step with client-side navigation; the prerendered HTML already has it for the first page. */
 export function Seo() {
   const { t, lang } = useI18n();
-  const { pathname } = useLocation();
+  const { page } = parsePath(useLocation().pathname);
 
   useEffect(() => {
-    const pages: Record<string, string> = {
-      "/guide": t.guide.title,
-      "/support": t.support.title,
-      "/privacy": t.privacy.title,
-      "/terms": t.terms.title,
-    };
-    document.title = pages[pathname] ? `${pages[pathname]} — Florin` : t.meta.title;
-
-    const url = (code: Lang) => `${SITE_URL}${pathname}${code === "en" ? "" : `?lang=${code}`}`;
-    setLink("canonical", url(lang));
-    document.querySelector('meta[property="og:url"]')?.setAttribute("content", url(lang));
+    const { title, description, canonical, alternates } = head(t, lang, page);
+    document.title = title;
+    document.querySelector('meta[name="description"]')?.setAttribute("content", description);
+    document.querySelector('meta[property="og:title"]')?.setAttribute("content", title);
+    document.querySelector('meta[property="og:description"]')?.setAttribute("content", description);
+    if (canonical) {
+      document.querySelector('link[rel="canonical"]')?.setAttribute("href", canonical);
+      document.querySelector('meta[property="og:url"]')?.setAttribute("content", canonical);
+    }
     document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => link.remove());
-    const alternates: [string, Lang][] = [...languages.map(({ code }): [string, Lang] => [code, code]), ["x-default", "en"]];
-    for (const [hreflang, code] of alternates) {
+    for (const { hreflang, href } of alternates) {
       const link = document.createElement("link");
       link.rel = "alternate";
       link.hreflang = hreflang;
-      link.href = url(code);
+      link.href = href;
       document.head.append(link);
     }
-  }, [t, lang, pathname]);
+  }, [t, lang, page]);
 
   return null;
-}
-
-function setLink(rel: string, href: string) {
-  let link = document.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`);
-  if (!link) {
-    link = document.createElement("link");
-    link.rel = rel;
-    document.head.append(link);
-  }
-  link.href = href;
 }

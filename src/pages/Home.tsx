@@ -30,7 +30,7 @@ function lines(text: string) {
 }
 
 export function Home() {
-  const { t, lang } = useI18n();
+  const { t, lang, path } = useI18n();
   return (
     <>
       <section className="hero">
@@ -42,26 +42,29 @@ export function Home() {
             <AppStoreButton large />
             <p className="note">{t.hero.note}</p>
           </div>
-          <div className="hero-phones" aria-hidden="true">
-            <img className="phone phone-back" src={shot(lang, 4)} alt="" />
-            <img className="phone phone-front" src={shot(lang, 1)} alt="" />
+          <div className="hero-phones">
+            <img className="phone phone-back" src={shot(lang, 1)} alt="" />
+            <img className="phone phone-front" src={shot(lang, 2)} alt={t.gallery.captions[1]} />
           </div>
         </div>
       </section>
 
       <section className="section" id="scanner">
-        <div className="container scanner-grid">
-          <div>
+        <div className="container">
+          <header className="section-header">
             <p className="eyebrow">{t.scanner.eyebrow}</p>
-            <h2>{lines(t.scanner.title)}</h2>
-            <p className="lede">{t.scanner.lede}</p>
-            <ul className="checks">
-              {t.scanner.points.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-          </div>
-          <img className="phone scanner-phone" src={shot(lang, 2)} alt={t.gallery.captions[1]} loading="lazy" />
+            <h2>{t.scanner.title}</h2>
+          </header>
+          <ol className="feature-grid steps">
+            {t.scanner.steps.map((step, index) => (
+              <li className="card feature" key={step.title}>
+                <span className="feature-icon">{index + 1}</span>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="fine-print steps-note">{t.scanner.note}</p>
         </div>
       </section>
 
@@ -138,7 +141,7 @@ export function Home() {
             <div>
               <h2>{t.privacyTeaser.title}</h2>
               <p>{t.privacyTeaser.text}</p>
-              <Link to="/privacy">{t.privacyTeaser.link} →</Link>
+              <Link to={path("/privacy")}>{t.privacyTeaser.link} →</Link>
             </div>
           </div>
         </div>

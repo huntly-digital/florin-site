@@ -4,11 +4,43 @@
   "installCommand": "bun install --frozen-lockfile",
   "buildCommand": "bun run build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "(?<lang>de|es|fr|id|it|nl|pl|pt-BR|tr|vi|uk|ru|ja|ko|zh-Hans|zh-Hant)"
+        }
+      ],
+      "destination": "/:lang",
+      "permanent": true
+    },
+    {
+      "source": "/:page(guide|support|privacy|terms)",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "(?<lang>de|es|fr|id|it|nl|pl|pt-BR|tr|vi|uk|ru|ja|ko|zh-Hans|zh-Hant)"
+        }
+      ],
+      "destination": "/:lang/:page",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/screenshots/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

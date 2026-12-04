@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import en from "./locales/en.json";
 
 export type Dict = typeof en;
@@ -26,6 +27,9 @@ export const languages = [
 
 export type Lang = (typeof languages)[number]["code"];
 
+/** Every page of the site; each exists in every language (scripts/prerender.mjs writes them all). */
+export const pages = ["/", "/guide", "/support", "/privacy", "/terms"] as const;
+
 const STORAGE_KEY = "florin.lang";
 const loaders = import.meta.glob<{ default: Dict }>("./locales/*.json");
 
@@ -40,19 +44,26 @@ export function match(tag: string): Lang | undefined {
   return languages.find((language) => language.code === primary)?.code;
 }
 
-/** `?lang=` (links from App Store pages, kept for later visits), then the visitor's last choice, then the browser. */
-function detect(): Lang {
-  const fromQuery = new URLSearchParams(window.location.search).get("lang");
-  const queried = fromQuery ? match(fromQuery) : undefined;
-  if (queried) {
-    store(queried);
-    return queried;
-  }
+/** English lives at the root (`/guide`), every other language under its code (`/de/guide`, `/de`). */
+export function localePath(lang: Lang, page: string): string {
+  if (lang === "en") return page;
+  return page === "/" ? `/${lang}` : `/${lang}${page}`;
+}
+
+/** `/de/guide` → de and `/guide`; an unknown first segment stays part of the page (a 404). */
+export function parsePath(pathname: string): { lang: Lang; page: string } {
+  const [, first, ...rest] = pathname.replace(/\/+$/, "").split("/");
+  const lang = languages.find((language) => language.code !== "en" && language.code === first)?.code;
+  if (!lang) return { lang: "en", page: pathname.replace(/(.)\/+$/, "$1") || "/" };
+  return { lang, page: rest.length ? `/${rest.join("/")}` : "/" };
+}
+
+/** The visitor's last choice from the menu (or an old `?lang=` link), then the browser's languages. */
+export function preferred(): Lang | undefined {
   for (const candidate of [readStored(), ...navigator.languages]) {
     const lang = candidate ? match(candidate) : undefined;
     if (lang) return lang;
   }
-  return "en";
 }
 
 function readStored(): string | null {
@@ -63,7 +74,7 @@ function readStored(): string | null {
   }
 }
 
-function store(lang: Lang) {
+export function store(lang: Lang) {
   try {
     localStorage.setItem(STORAGE_KEY, lang);
   } catch {
@@ -71,7 +82,7 @@ function store(lang: Lang) {
   }
 }
 
-async function load(lang: Lang): Promise<Dict> {
+export async function load(lang: Lang): Promise<Dict> {
   if (lang === "en") return en;
   const loader = loaders[`./locales/${lang}.json`];
   return loader ? (await loader()).default : en;
@@ -81,33 +92,43 @@ interface I18n {
   lang: Lang;
   t: Dict;
   setLang: (lang: Lang) => void;
+  /** A page's address in the current language: `path("/guide")` → `/de/guide`. */
+  path: (page: string) => string;
 }
 
-const I18nContext = createContext<I18n>({ lang: "en", t: en, setLang: () => {} });
+const I18nContext = createContext<I18n>({ lang: "en", t: en, setLang: () => {}, path: (page) => page });
 
-export function I18nProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(detect);
-  const [t, setT] = useState<Dict>(en);
+/** The language comes from the address; `initial` is its dictionary, loaded before the first render
+ * so the client hydrates the prerendered page with the same text. */
+export function I18nProvider({ initial, children }: { initial: { lang: Lang; t: Dict }; children: ReactNode }) {
+  const { pathname, hash } = useLocation();
+  const navigate = useNavigate();
+  const { lang: wanted, page } = parsePath(pathname);
+  const [{ lang, t }, setState] = useState(initial);
 
   useEffect(() => {
+    if (wanted === lang) return;
     let current = true;
-    load(lang).then((dict) => {
-      if (!current) return;
-      setT(dict);
-      document.documentElement.lang = lang;
-      document.querySelector('meta[name="description"]')?.setAttribute("content", dict.meta.description);
-    });
+    load(wanted).then((dict) => current && setState({ lang: wanted, t: dict }));
     return () => {
       current = false;
     };
+  }, [wanted, lang]);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
   }, [lang]);
 
   const setLang = (next: Lang) => {
     store(next);
-    setLangState(next);
+    navigate(localePath(next, page) + hash);
   };
 
-  return <I18nContext.Provider value={{ lang, t, setLang }}>{children}</I18nContext.Provider>;
+  return (
+    <I18nContext.Provider value={{ lang, t, setLang, path: (target) => localePath(lang, target) }}>
+      {children}
+    </I18nContext.Provider>
+  );
 }
 
 export const useI18n = () => useContext(I18nContext);

@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Valutaomrekenaar voor iPhone en iPad",
-    "title": "Eén bedrag.\nAlle valuta.",
-    "lede": "Typ een prijs één keer in en zie hem meteen in al je valuta tegelijk. Florin werkt offline, rekent zoals het hoort en haalt bitcoin en goud niet door elkaar.",
+    "eyebrow": "Valutaomrekenaar voor op reis en wonen in het buitenland",
+    "title": "Richt op een prijs.\nZie hem in je eigen geld.",
+    "lede": "Menukaart, prijskaartje, marktbord: richt je iPhone op een prijs en Florin laat zien wat het kost in je eigen valuta. Meer dan 150 valuta, en alles werkt offline, dus roaming kan uit blijven.",
     "note": "Gratis. Geen account. Geen reclame."
   },
   "scanner": {
-    "eyebrow": "Nieuw: prijsscanner",
-    "title": "Richt op een prijs.\nZie hem in je eigen geld.",
-    "lede": "Richt de camera op een menukaart, prijskaartje of marktbord. Florin leest de prijs, herkent de valuta en toont hem meteen in je thuisvaluta.",
-    "points": [
-      "Herkent €, ₺, ฿, ₫ en andere symbolen, en afkortingen als „45K”",
-      "De herkenning gebeurt op je iPhone: er wordt niets geüpload en het werkt offline",
-      "Tik op „Deze prijs gebruiken” om hem naar de omrekenaar en rekenmachine te sturen"
-    ]
+    "eyebrow": "Zo werkt de scanner",
+    "title": "Van prijskaartje naar je eigen geld in twee tikken",
+    "steps": [
+      {
+        "title": "Tik op „Scannen”",
+        "text": "De knop zit gewoon in de omrekenaar. De camera start meteen, zonder instellen."
+      },
+      {
+        "title": "Richt op de prijs",
+        "text": "Florin leest het getal en het valutateken terwijl je richt: €, ₺, ฿, ₫ en afkortingen als „45K”. Het bedrag in je eigen valuta staat direct in beeld."
+      },
+      {
+        "title": "Tik op „Deze prijs gebruiken”",
+        "text": "De prijs gaat naar de omrekenaar: je ziet hem in al je valuta en kunt verder in de rekenmachine."
+      }
+    ],
+    "note": "De herkenning gebeurt op je iPhone: er wordt niets geüpload en het werkt offline."
   },
   "features": {
     "title": "Voor als je even snel wilt weten wat iets kost",

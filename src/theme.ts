@@ -6,7 +6,7 @@ export type Theme = "system" | "light" | "dark";
 const STORAGE_KEY = "florin.theme";
 const backgrounds = { light: "#f3f0e8", dark: "#0b0c0f" };
 const listeners = new Set<() => void>();
-let current = read();
+let current: Theme = "system";
 
 function read(): Theme {
   try {
@@ -53,7 +53,13 @@ export function useTheme(): Theme {
       return () => listeners.delete(listener);
     },
     () => current,
+    // Prerendered HTML is built as "system"; the stored theme takes over right after hydration.
+    () => "system",
   );
 }
 
-apply(current);
+// The prerender (scripts/prerender.mjs) runs without a page: it builds everything as "system".
+if (typeof document !== "undefined") {
+  current = read();
+  apply(current);
+}

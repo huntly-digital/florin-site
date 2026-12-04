@@ -25,20 +25,29 @@
     "badgeBottom": "İndirin"
   },
   "hero": {
-    "eyebrow": "iPhone ve iPad için döviz çevirici",
-    "title": "Tek tutar.\nTüm para birimleri.",
-    "lede": "Fiyatı bir kez yazın, tüm para birimlerinizde aynı anda görün. Florin internetsiz çalışır, hesabı doğru yapar ve bitcoin'i altınla karıştırmaz.",
+    "eyebrow": "Seyahat ve yurt dışında yaşam için döviz çevirici",
+    "title": "Kamerayı fiyata tutun.\nKendi paranızda görün.",
+    "lede": "Menü, etiket, pazar tabelası: iPhone’unuzu bir fiyata tutun, Florin kendi paranızda ne kadar ettiğini göstersin. 150’den fazla para birimi var ve hepsi internetsiz çalışır; roaming kapalı kalabilir.",
     "note": "Ücretsiz. Hesap yok. Reklam yok."
   },
   "scanner": {
-    "eyebrow": "Yeni: fiyat tarayıcı",
-    "title": "Kamerayı fiyata tutun.\nKendi paranızda görün.",
-    "lede": "Kamerayı bir menüye, etikete ya da pazar tabelasına tutun. Florin fiyatı okur, para birimini anlar ve hemen kendi paranızda gösterir.",
-    "points": [
-      "€, ₺, ฿, ₫ ve diğer sembolleri, “45K” gibi kısaltmaları anlar",
-      "Tanıma iPhone’unuzda yapılır: hiçbir şey yüklenmez, çevrimdışı çalışır",
-      "“Bu fiyatı kullan”a dokunun, tutar çeviriciye ve hesap makinesine geçsin"
-    ]
+    "eyebrow": "Tarayıcı nasıl çalışır",
+    "title": "Etiketten kendi paranıza iki dokunuşta",
+    "steps": [
+      {
+        "title": "“Tara”ya dokunun",
+        "text": "Düğme doğrudan çeviricide. Kamera hemen açılır, ayar gerekmez."
+      },
+      {
+        "title": "Kamerayı fiyata tutun",
+        "text": "Florin siz kamerayı tutarken sayıyı ve para birimi simgesini okur: €, ₺, ฿, ₫ ve “45K” gibi kısaltmalar. Kendi paranızdaki tutar ekranda belirir."
+      },
+      {
+        "title": "“Bu fiyatı kullan”a dokunun",
+        "text": "Fiyat çeviriciye geçer: tüm para birimlerinizde görür, hesap makinesinde devam edebilirsiniz."
+      }
+    ],
+    "note": "Tanıma iPhone’unuzda yapılır: hiçbir şey yüklenmez, çevrimdışı çalışır."
   },
   "features": {
     "title": "Bir rakama hemen ihtiyacınız olduğunda",

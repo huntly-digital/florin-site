@@ -1,39 +1,46 @@
-import { useEffect } from "react";
-import { Route, Routes, useLocation } from "react-router-dom";
+import { useEffect, type ReactNode } from "react";
+import { useLocation } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { Seo } from "./components/Seo";
+import { parsePath } from "./i18n";
 import { Guide } from "./pages/Guide";
 import { Home } from "./pages/Home";
 import { Legal } from "./pages/Legal";
 import { NotFound } from "./pages/NotFound";
 import { Support } from "./pages/Support";
 
-/** New page starts at the top; in-page links (#sources) scroll to their section. */
-function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+/** React Router v7 behaviour now, which also silences its upgrade warnings. */
+export const routerFuture = { v7_startTransition: true, v7_relativeSplatPath: true };
+
+/** One entry per page of `pages` (src/i18n), the same in every language prefix. */
+const routes: Record<string, ReactNode> = {
+  "/": <Home />,
+  "/guide": <Guide />,
+  "/support": <Support />,
+  "/privacy": <Legal page="privacy" />,
+  "/terms": <Legal page="terms" />,
+};
+
+/** New page starts at the top (a language switch keeps the place); in-page links (#sources) scroll to their section. */
+function ScrollToTop({ page }: { page: string }) {
+  const { hash } = useLocation();
   useEffect(() => {
     if (hash) {
       document.getElementById(hash.slice(1))?.scrollIntoView();
     } else {
       window.scrollTo(0, 0);
     }
-  }, [pathname, hash]);
+  }, [page, hash]);
   return null;
 }
 
 export function App() {
+  const { page } = parsePath(useLocation().pathname);
   return (
     <Layout>
-      <ScrollToTop />
+      <ScrollToTop page={page} />
       <Seo />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/guide" element={<Guide />} />
-        <Route path="/support" element={<Support />} />
-        <Route path="/privacy" element={<Legal page="privacy" />} />
-        <Route path="/terms" element={<Legal page="terms" />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+      {routes[page] ?? <NotFound />}
     </Layout>
   );
 }

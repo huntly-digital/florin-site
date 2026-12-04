@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Konverter mata uang untuk iPhone dan iPad",
-    "title": "Satu nominal.\nSemua mata uang.",
-    "lede": "Ketik harga sekali, dan langsung lihat nilainya di semua mata uang Anda. Florin bisa dipakai offline, pintar berhitung, dan paham betul bedanya bitcoin dengan emas.",
+    "eyebrow": "Konverter mata uang untuk traveling dan tinggal di luar negeri",
+    "title": "Arahkan ke harga.\nLihat dalam uang Anda.",
+    "lede": "Menu, label harga, papan di pasar: arahkan iPhone ke sebuah harga, dan Florin menunjukkan berapa nilainya dalam mata uang Anda. Lebih dari 150 mata uang, semuanya bisa offline, jadi roaming boleh tetap mati.",
     "note": "Gratis. Tanpa akun. Tanpa iklan."
   },
   "scanner": {
-    "eyebrow": "Baru: pemindai harga",
-    "title": "Arahkan ke harga.\nLihat dalam uang Anda.",
-    "lede": "Arahkan kamera ke menu, label harga, atau papan di pasar. Florin membaca harganya, mengenali mata uangnya, dan langsung menampilkannya dalam mata uang Anda.",
-    "points": [
-      "Mengenali €, ₺, ฿, ₫ dan simbol lain, juga singkatan seperti “45K”",
-      "Pengenalan berjalan di iPhone Anda: tidak ada yang diunggah, dan bisa offline",
-      "Ketuk “Pakai harga ini” untuk membawanya ke konverter dan kalkulator"
-    ]
+    "eyebrow": "Cara kerja pemindai",
+    "title": "Dari label harga ke mata uang Anda dalam dua ketukan",
+    "steps": [
+      {
+        "title": "Ketuk “Pindai”",
+        "text": "Tombolnya ada langsung di konverter. Kamera langsung menyala, tanpa pengaturan."
+      },
+      {
+        "title": "Arahkan ke harga",
+        "text": "Florin membaca angka dan simbol mata uang saat Anda mengarahkan kamera: €, ₺, ฿, ₫ dan singkatan seperti “45K”. Nilainya dalam mata uang Anda langsung muncul di layar."
+      },
+      {
+        "title": "Ketuk “Pakai harga ini”",
+        "text": "Harga masuk ke konverter: Anda melihatnya di semua mata uang Anda dan bisa lanjut menghitung di kalkulator."
+      }
+    ],
+    "note": "Pengenalan berjalan di iPhone Anda: tidak ada yang diunggah, dan bisa offline."
   },
   "features": {
     "title": "Saat Anda cuma perlu tahu angkanya",

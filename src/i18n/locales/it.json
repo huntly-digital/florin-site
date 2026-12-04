@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Convertitore di valute per iPhone e iPad",
-    "title": "Un importo.\nTutte le valute.",
-    "lede": "Scrivi un prezzo una volta e lo vedi subito in tutte le tue valute. Florin funziona offline, fa i conti come si deve e sa distinguere un bitcoin da un lingotto d’oro.",
+    "eyebrow": "Convertitore di valute per viaggiare e vivere all'estero",
+    "title": "Inquadra un prezzo.\nVedilo nella tua valuta.",
+    "lede": "Un menu, un cartellino, un cartello al mercato: inquadra un prezzo con l'iPhone e Florin ti dice quanto costa nella tua valuta. Oltre 150 valute e funziona tutto offline, così il roaming può restare spento.",
     "note": "Gratis. Senza account. Senza pubblicità."
   },
   "scanner": {
-    "eyebrow": "Novità: scanner di prezzi",
-    "title": "Inquadra un prezzo.\nVedilo nella tua valuta.",
-    "lede": "Inquadra un menu, un cartellino o un cartello al mercato. Florin legge il prezzo, capisce la valuta e lo mostra subito nella tua valuta.",
-    "points": [
-      "Riconosce €, ₺, ฿, ₫ e altri simboli, anche abbreviazioni come «45K»",
-      "Il riconoscimento avviene sul tuo iPhone: non si invia nulla e funziona offline",
-      "Tocca «Usa questo prezzo» per portarlo nel convertitore e nella calcolatrice"
-    ]
+    "eyebrow": "Come funziona lo scanner",
+    "title": "Dal cartellino alla tua valuta in due tocchi",
+    "steps": [
+      {
+        "title": "Tocca «Scansiona»",
+        "text": "Il pulsante è direttamente nel convertitore. La fotocamera si apre subito, senza impostazioni."
+      },
+      {
+        "title": "Inquadra il prezzo",
+        "text": "Florin legge il numero e il simbolo della valuta mentre inquadri: €, ₺, ฿, ₫ e abbreviazioni come «45K». L'importo nella tua valuta compare sullo schermo."
+      },
+      {
+        "title": "Tocca «Usa questo prezzo»",
+        "text": "Il prezzo passa nel convertitore: lo vedi in tutte le tue valute e puoi continuare con la calcolatrice."
+      }
+    ],
+    "note": "Il riconoscimento avviene sul tuo iPhone: non si invia nulla e funziona offline."
   },
   "features": {
     "title": "Per quando ti serve un conto al volo",

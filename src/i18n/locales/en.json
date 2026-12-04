@@ -25,20 +25,29 @@
     "badgeBottom": "App Store"
   },
   "hero": {
-    "eyebrow": "Currency converter for iPhone and iPad",
-    "title": "One amount.\nEvery currency.",
-    "lede": "Type a price once and see it in all your currencies at the same time. Florin works offline, does proper math and knows its bitcoin from its gold.",
+    "eyebrow": "Currency converter for travel and life abroad",
+    "title": "Point at a price.\nSee it in your money.",
+    "lede": "Menus, price tags, market signs: aim your iPhone at a price and Florin shows what it costs in your home currency. 150+ currencies, and it all works offline, so roaming can stay off.",
     "note": "Free. No account. No ads."
   },
   "scanner": {
-    "eyebrow": "New: price scanner",
-    "title": "Point at a price.\nSee it in your money.",
-    "lede": "Aim the camera at a menu, a price tag or a market sign. Florin reads the price, works out the currency and shows it in your home currency right away.",
-    "points": [
-      "Reads €, ₺, ฿, ₫ and other symbols, and shorthand like “45K”",
-      "Recognition runs on your iPhone: nothing is uploaded, and it works offline",
-      "Tap “Use this price” to carry it into the converter and the calculator"
-    ]
+    "eyebrow": "How the scanner works",
+    "title": "From price tag to your money in two taps",
+    "steps": [
+      {
+        "title": "Tap Scan",
+        "text": "The button is right in the converter. The camera opens straight away, nothing to set up."
+      },
+      {
+        "title": "Point at the price",
+        "text": "Florin reads the number and the currency sign as you aim: €, ₺, ฿, ₫ and shorthand like “45K”. The amount in your money appears on screen."
+      },
+      {
+        "title": "Tap Use this price",
+        "text": "The price drops into the converter, so you see it in every currency you keep and can carry on in the calculator."
+      }
+    ],
+    "note": "Recognition runs on your iPhone: nothing is uploaded, and it works offline."
   },
   "features": {
     "title": "For the moment you need a number",
