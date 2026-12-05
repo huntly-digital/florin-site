@@ -135,8 +135,16 @@
   },
   "privacyTeaser": {
     "title": "Verilerinizi istemiyoruz",
-    "text": "Hesap yok, reklam yok, analiz yok. Para birimleriniz ve ayarlarınız aygıtınızda kalır, biz onları hiçbir zaman görmeyiz.",
+    "text": "Uygulamada hesap, reklam ve analiz yok. Para birimleriniz ve ayarlarınız aygıtınızda kalır, biz onları hiçbir zaman görmeyiz.",
     "link": "Gizlilik politikasını okuyun"
+  },
+  "consent": {
+    "label": "Çerezler",
+    "text": "Onay verirseniz bu site, ziyaretleri saymak için Google Analytics çerezlerini kullanır. Uygulamada analiz yoktur.",
+    "more": "Ayrıntılar",
+    "accept": "Kabul et",
+    "decline": "Reddet",
+    "settings": "Çerez ayarları"
   },
   "faqTeaser": {
     "title": "Gezginlerin sık sorduğu sorular",
@@ -292,6 +300,13 @@
         "title": "İzleme yok",
         "body": [
           "Uygulamada analiz, reklam ya da izleme kodu yoktur, üçüncü taraf SDK'lar da yoktur. Uygulama konumunuzu, kişilerinizi, fotoğraflarınızı ya da başka herhangi bir kişisel bilginizi kullanmaz."
+        ]
+      },
+      {
+        "title": "Bu web sitesi",
+        "body": [
+          "goflorin.app, ziyaretleri saymak için Google Analytics'i yalnızca bannerda çerezleri kabul ederseniz kullanır. Bu durumda Google çerez yerleştirir ve IP adresinizi, tarayıcınızı, aygıt türünüzü ve görüntülediğiniz sayfaları alır. Bu verilere Google'ın gizlilik politikası uygulanır.",
+          "Reddederseniz Google'dan hiçbir şey yüklenmez. Seçiminizi istediğiniz zaman her sayfanın altındaki “Çerez ayarları” bağlantısından değiştirebilirsiniz."
         ]
       },
       {

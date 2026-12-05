@@ -36,6 +36,7 @@ const path = (target: string) => localePath(lang, target);
       <a href={path("/privacy")}>{t.nav.privacy}</a>
       <a href={path("/terms")}>{t.nav.terms}</a>
       <a href={APPLE_EULA_URL}>{t.footer.eula}</a>
+      <button type="button" class="footer-link" data-consent-open>{t.consent.settings}</button>
     </div>
     <div>
       <h2>{t.footer.contact}</h2>

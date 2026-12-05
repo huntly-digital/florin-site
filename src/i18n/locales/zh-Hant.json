@@ -135,8 +135,16 @@
   },
   "privacyTeaser": {
     "title": "你的資料，我們不要",
-    "text": "沒有帳號、沒有廣告、沒有數據分析。你的貨幣和設定只留在你的裝置上，我們從來看不到。",
+    "text": "App 裡沒有帳號、沒有廣告、沒有數據分析。你的貨幣和設定只留在你的裝置上，我們從來看不到。",
     "link": "閱讀隱私權政策"
+  },
+  "consent": {
+    "label": "Cookie",
+    "text": "經你同意後，本網站會使用 Google Analytics 的 Cookie 統計造訪次數。App 本身沒有數據分析。",
+    "more": "詳情",
+    "accept": "同意",
+    "decline": "拒絕",
+    "settings": "Cookie 設定"
   },
   "faqTeaser": {
     "title": "旅人常問的問題",
@@ -292,6 +300,13 @@
         "title": "不做追蹤",
         "body": [
           "本 App 不含任何數據分析、廣告或追蹤程式碼，也沒有任何第三方 SDK。本 App 不會使用你的位置、聯絡資訊、照片或其他任何個人資訊。"
+        ]
+      },
+      {
+        "title": "本網站",
+        "body": [
+          "只有在你透過橫幅同意使用 Cookie 後，goflorin.app 才會使用 Google Analytics 統計造訪次數。此時 Google 會設定 Cookie，並接收你的 IP 位址、瀏覽器、裝置類型和你瀏覽的頁面。這些資料適用 Google 的隱私權政策。",
+          "如果你拒絕，不會載入任何來自 Google 的內容。你可以隨時透過每個頁面底部的「Cookie 設定」變更選擇。"
         ]
       },
       {

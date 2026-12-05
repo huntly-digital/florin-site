@@ -1,0 +1,25 @@
+---
+/** Cookie banner for Google Analytics; scripts/consent.ts shows it until the visitor chooses. */
+import { dict, localePath, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = dict(lang);
+// The privacy policy's "This website" section is its 4th (Article.astro numbers sections `#s<n>`).
+const policy = `${localePath(lang, "/privacy")}#s4`;
+---
+
+<div class="consent card" id="consent" role="region" aria-label={t.consent.label} hidden>
+  <p>{t.consent.text} <a href={policy}>{t.consent.more}</a></p>
+  <div class="consent-actions">
+    <button type="button" class="button button-small consent-decline" data-choice="denied">{t.consent.decline}</button>
+    <button type="button" class="button button-small" data-choice="granted">{t.consent.accept}</button>
+  </div>
+</div>
+
+<script>
+  import "../scripts/consent";
+</script>

@@ -1,5 +1,6 @@
 ---
 /** The HTML shell of every page: head (Head.astro plus the inline scripts), header, main, footer. */
+import Consent from "../components/Consent.astro";
 import Footer from "../components/Footer.astro";
 import Head from "../components/Head.astro";
 import Header from "../components/Header.astro";
@@ -36,5 +37,6 @@ const language = `(${redirect})(${json(lang)}, ${json(paths)}, ${json(codes)}, $
       <slot />
     </main>
     <Footer lang={lang} page={page} />
+    <Consent lang={lang} />
   </body>
 </html>
