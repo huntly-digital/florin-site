@@ -28,7 +28,8 @@
     "eyebrow": "Convertisseur de devises pour le voyage et la vie à l'étranger",
     "title": "Visez un prix.\nVoyez-le dans votre monnaie.",
     "lede": "Un menu, une étiquette, une ardoise de marché : visez un prix avec votre iPhone et Florin vous dit combien ça fait dans votre monnaie. Plus de 150 devises, et tout marche hors ligne : le roaming peut rester coupé.",
-    "note": "Gratuit. Sans compte. Sans pub."
+    "note": "Gratuit. Sans compte. Sans pub.",
+    "shotAlt": "Florin sur iPhone : un montant converti à la fois en plusieurs devises, en bitcoin et en or"
   },
   "scanner": {
     "eyebrow": "Comment marche le scanner",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "La reconnaissance se fait sur votre iPhone : rien n'est envoyé, et ça marche hors ligne."
+  },
+  "demo": {
+    "alt": "Le scanner de prix de Florin pointé sur une étiquette : il lit {price} et affiche environ {converted}.",
+    "scan": "Scanner",
+    "point": "Viser",
+    "use": "Utiliser ce prix",
+    "items": [
+      "Pizza",
+      "Massage",
+      "Ramen",
+      "Musée"
+    ]
+  },
+  "tryIt": {
+    "title": "Essayez la calculatrice",
+    "lede": "Tapez le calcul comme dans Florin. Trois nuits à 89 plus 12 de taxe de séjour, c'est simplement 89×3+12, et le résultat s'affiche déjà dans votre monnaie.",
+    "amount": "Montant",
+    "from": "De",
+    "to": "Vers",
+    "result": "Converti",
+    "swap": "Inverser les devises",
+    "invalid": "Saisissez un nombre ou un calcul comme 89×3+12.",
+    "note": "Taux d'exemple pour cette démo. L'app utilise les taux à jour de la source que vous choisissez."
   },
   "features": {
     "title": "Quand il vous faut un chiffre, tout de suite",

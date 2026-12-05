@@ -28,7 +28,8 @@
     "eyebrow": "Przelicznik walut na podróże i życie za granicą",
     "title": "Skieruj aparat na cenę.\nZobacz ją w swojej walucie.",
     "lede": "Menu, metka, tablica na targu: skieruj iPhone’a na cenę, a Florin pokaże, ile to w Twojej walucie. Ponad 150 walut i wszystko działa offline, więc roaming może zostać wyłączony.",
-    "note": "Za darmo. Bez konta. Bez reklam."
+    "note": "Za darmo. Bez konta. Bez reklam.",
+    "shotAlt": "Florin na iPhonie: jedna kwota przeliczona naraz na kilka walut, bitcoina i złoto"
   },
   "scanner": {
     "eyebrow": "Jak działa skaner",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "Rozpoznawanie działa na iPhonie: nic nie jest wysyłane, działa offline."
+  },
+  "demo": {
+    "alt": "Skaner cen Florin skierowany na metkę: odczytuje {price} i pokazuje około {converted}.",
+    "scan": "Skanuj",
+    "point": "Wyceluj",
+    "use": "Użyj tej ceny",
+    "items": [
+      "Pizza",
+      "Masaż",
+      "Ramen",
+      "Muzeum"
+    ]
+  },
+  "tryIt": {
+    "title": "Wypróbuj kalkulator",
+    "lede": "Wpisz działanie tak jak we Florin. Trzy noce po 89 plus 12 opłaty miejscowej to po prostu 89×3+12, a wynik od razu widać w twojej walucie.",
+    "amount": "Kwota",
+    "from": "Z",
+    "to": "Na",
+    "result": "Po przeliczeniu",
+    "swap": "Zamień waluty",
+    "invalid": "Wpisz liczbę albo działanie, np. 89×3+12.",
+    "note": "Przykładowe kursy na potrzeby tej demonstracji. Aplikacja korzysta z aktualnych kursów z wybranego przez ciebie źródła."
   },
   "features": {
     "title": "Kiedy trzeba szybko policzyć",

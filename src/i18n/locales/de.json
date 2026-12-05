@@ -28,7 +28,8 @@
     "eyebrow": "Währungsrechner für Reisen und das Leben im Ausland",
     "title": "Kamera aufs Preisschild.\nPreis in deiner Währung.",
     "lede": "Speisekarte, Preisschild, Marktstand: Halte dein iPhone auf einen Preis, und Florin zeigt, was das in deiner Währung kostet. Über 150 Währungen, alles funktioniert offline – Roaming kann aus bleiben.",
-    "note": "Kostenlos. Ohne Konto. Ohne Werbung."
+    "note": "Kostenlos. Ohne Konto. Ohne Werbung.",
+    "shotAlt": "Florin auf dem iPhone: ein Betrag gleichzeitig in mehreren Währungen, Bitcoin und Gold"
   },
   "scanner": {
     "eyebrow": "So funktioniert der Scanner",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "Die Erkennung läuft auf deinem iPhone: Nichts wird hochgeladen, es geht auch offline."
+  },
+  "demo": {
+    "alt": "Der Preisscanner von Florin, auf ein Preisschild gerichtet: Er liest {price} und zeigt etwa {converted}.",
+    "scan": "Scannen",
+    "point": "Zielen",
+    "use": "Diesen Preis verwenden",
+    "items": [
+      "Pizza",
+      "Massage",
+      "Ramen",
+      "Museum"
+    ]
+  },
+  "tryIt": {
+    "title": "Probier den Rechner aus",
+    "lede": "Tipp eine Rechnung so ein wie in Florin. Drei Nächte zu 89 plus 12 Kurtaxe sind einfach 89×3+12, und das Ergebnis steht gleich in deiner Währung.",
+    "amount": "Betrag",
+    "from": "Von",
+    "to": "In",
+    "result": "Umgerechnet",
+    "swap": "Währungen tauschen",
+    "invalid": "Gib eine Zahl oder eine Rechnung wie 89×3+12 ein.",
+    "note": "Beispielkurse für diese Demo. Die App nutzt aktuelle Kurse der Quelle, die du wählst."
   },
   "features": {
     "title": "Wenn du schnell wissen willst, was es kostet",

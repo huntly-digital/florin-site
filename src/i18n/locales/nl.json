@@ -28,7 +28,8 @@
     "eyebrow": "Valutaomrekenaar voor op reis en wonen in het buitenland",
     "title": "Richt op een prijs.\nZie hem in je eigen geld.",
     "lede": "Menukaart, prijskaartje, marktbord: richt je iPhone op een prijs en Florin laat zien wat het kost in je eigen valuta. Meer dan 150 valuta, en alles werkt offline, dus roaming kan uit blijven.",
-    "note": "Gratis. Geen account. Geen reclame."
+    "note": "Gratis. Geen account. Geen reclame.",
+    "shotAlt": "Florin op de iPhone: één bedrag tegelijk omgerekend naar meerdere valuta, bitcoin en goud"
   },
   "scanner": {
     "eyebrow": "Zo werkt de scanner",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "De herkenning gebeurt op je iPhone: er wordt niets geüpload en het werkt offline."
+  },
+  "demo": {
+    "alt": "De prijsscanner van Florin gericht op een prijskaartje: hij leest {price} en toont ongeveer {converted}.",
+    "scan": "Scannen",
+    "point": "Richten",
+    "use": "Deze prijs gebruiken",
+    "items": [
+      "Pizza",
+      "Massage",
+      "Ramen",
+      "Museum"
+    ]
+  },
+  "tryIt": {
+    "title": "Probeer de rekenmachine",
+    "lede": "Typ een som zoals je dat in Florin doet. Drie nachten van 89 plus 12 toeristenbelasting is gewoon 89×3+12, en de uitkomst staat meteen in je eigen geld.",
+    "amount": "Bedrag",
+    "from": "Van",
+    "to": "Naar",
+    "result": "Omgerekend",
+    "swap": "Valuta omwisselen",
+    "invalid": "Typ een getal of een som zoals 89×3+12.",
+    "note": "Voorbeeldkoersen voor deze demo. De app gebruikt actuele koersen van de bron die je kiest."
   },
   "features": {
     "title": "Voor als je even snel wilt weten wat iets kost",

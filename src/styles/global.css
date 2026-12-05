@@ -1,4 +1,5 @@
-/* Florin palette: Midnight theme with the gold accent, Light theme for light mode.
+/* Florin palette: Midnight theme with the gold accent, Light theme for light mode (its gold is
+   darkened so text in it passes WCAG AA on every light surface).
    `data-theme` on <html> (src/scripts/theme.ts) pins either one over the device setting. */
 :root {
   --bg: #0b0c0f;
@@ -27,8 +28,8 @@
     --border: rgba(0, 0, 0, 0.08);
     --text: #1d1b17;
     --muted: #6f6a60;
-    --accent: #b9831f;
-    --accent-deep: #9a6a12;
+    --accent: #8c600e;
+    --accent-deep: #74500b;
     --accent-soft: rgba(185, 131, 31, 0.12);
     --on-accent: #ffffff;
     --shadow: 0 30px 70px rgba(60, 45, 20, 0.18);
@@ -43,8 +44,8 @@
   --border: rgba(0, 0, 0, 0.08);
   --text: #1d1b17;
   --muted: #6f6a60;
-  --accent: #b9831f;
-  --accent-deep: #9a6a12;
+  --accent: #8c600e;
+  --accent-deep: #74500b;
   --accent-soft: rgba(185, 131, 31, 0.12);
   --on-accent: #ffffff;
   --shadow: 0 30px 70px rgba(60, 45, 20, 0.18);
@@ -140,6 +141,12 @@ p {
   color: var(--muted);
 }
 
+/* One focus ring for links, buttons and fields, keyboard only. */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -159,6 +166,21 @@ p {
   color: var(--on-accent);
   font-weight: 600;
   text-decoration: none !important;
+}
+
+.button,
+.store-button {
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.button:hover,
+.store-button:hover {
+  filter: brightness(1.08);
+}
+
+.button:active,
+.store-button:active {
+  transform: scale(0.97);
 }
 
 .button-small {
@@ -412,8 +434,9 @@ p {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .menu-list {
-    animation: none;
+  .menu-list,
+  .mobile-nav {
+    animation: none !important;
   }
 }
 
@@ -478,7 +501,9 @@ p {
   position: absolute;
   inset: -40% -20% auto;
   height: 120%;
-  background: radial-gradient(closest-side, var(--accent-soft), transparent);
+  background:
+    radial-gradient(closest-side at 72% 55%, var(--accent-soft), transparent),
+    radial-gradient(closest-side, var(--accent-soft), transparent);
   pointer-events: none;
 }
 
@@ -491,6 +516,7 @@ p {
 }
 
 .eyebrow {
+  display: block;
   color: var(--accent);
   font-size: 14px;
   font-weight: 600;
@@ -499,8 +525,17 @@ p {
 }
 
 /* The scanner headline runs longer than a slogan in most languages. */
+/* The eyebrow is the h1's first line (it carries the keywords); it keeps the eyebrow's look. */
+.hero h1 .eyebrow {
+  margin-bottom: 14px;
+  font-family: var(--sans);
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+  text-wrap: wrap;
+}
+
 .hero h1 {
-  margin: 8px 0 20px;
+  margin: 0 0 20px;
   font-size: clamp(38px, 5.2vw, 64px);
   text-wrap: balance;
   /* Japanese breaks between phrases, not inside a word. */
@@ -524,9 +559,16 @@ p {
   background: #000;
 }
 
+/* Tall enough for the back phone, which sits lower, so the steps below never overlap it. */
 .hero-phones {
   position: relative;
-  height: 640px;
+  height: 700px;
+}
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .hero-phones .phone {
@@ -711,8 +753,725 @@ p {
   box-shadow: var(--shadow);
 }
 
+.cta-name {
+  margin: -8px 0 18px;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
 .cta-inner .lede {
   margin: 12px 0 28px;
+}
+
+/* Scanner demo (components/ScannerDemo.astro): the app's scanner screen, dark like any camera view, in
+   both themes. Sizes are cqw of the phone; positions are % of the 600×1303 screenshot it copies. One
+   price tag every 4 s, three per 12 s loop (--i is the tag's turn); without motion the first tag stays
+   read and converted. */
+
+.scanner {
+  --gold: #f2c14e;
+  container-type: inline-size;
+  aspect-ratio: 600 / 1303;
+  overflow: hidden;
+  text-align: left;
+  color: #f0f1f4;
+  font-family: var(--sans);
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  background:
+    radial-gradient(42% 22% at 16% 9%, rgba(176, 122, 62, 0.7), transparent),
+    radial-gradient(36% 24% at 90% 24%, rgba(168, 92, 50, 0.65), transparent),
+    radial-gradient(46% 20% at 78% 76%, rgba(150, 118, 70, 0.45), transparent),
+    radial-gradient(42% 26% at 10% 60%, rgba(110, 84, 58, 0.45), transparent),
+    linear-gradient(#2b2219, #15110d 60%, #1c1712);
+}
+
+.scanner > * {
+  position: absolute;
+}
+
+.sd-time {
+  top: 2.4%;
+  left: 15%;
+  font-size: 4.4cqw;
+  font-weight: 600;
+}
+
+.sd-close,
+.sd-chip {
+  top: 6.9%;
+  height: 10cqw;
+  border-radius: 999px;
+  background: rgba(22, 24, 30, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sd-close {
+  left: 3.7%;
+  width: 10cqw;
+}
+
+.sd-close::before,
+.sd-close::after {
+  content: "";
+  position: absolute;
+  left: 30%;
+  right: 30%;
+  top: calc(50% - 0.25cqw);
+  height: 0.5cqw;
+  border-radius: 1px;
+  background: #c9ccd3;
+  rotate: 45deg;
+}
+
+.sd-close::after {
+  rotate: -45deg;
+}
+
+.sd-chip {
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: 1.2cqw;
+  padding: 0 3.4cqw 0 4cqw;
+  font-size: 3.9cqw;
+  font-weight: 600;
+}
+
+.sd-chip svg {
+  width: 4cqw;
+  height: 4cqw;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sd-stack {
+  display: grid;
+}
+
+.sd-slot {
+  grid-area: 1 / 1;
+}
+
+.sd-later {
+  opacity: 0;
+}
+
+.sd-frame {
+  left: 9.67%;
+  width: 80.67%;
+  top: 28.86%;
+  height: 22.26%;
+}
+
+/* The darkened area the scanner reads. */
+.sd-frame::before {
+  content: "";
+  position: absolute;
+  inset: 1.5%;
+  border-radius: 4cqw;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.sd-corners {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.sd-tags {
+  position: absolute;
+  inset: 11% 9.5%;
+}
+
+.sd-tag {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 10.5cqw;
+  border-radius: 3.5cqw;
+  background: #f8f3e6;
+  color: #1d1b17;
+  box-shadow: 0 2cqw 6cqw rgba(0, 0, 0, 0.35);
+}
+
+/* The string hole. */
+.sd-tag::before {
+  content: "";
+  position: absolute;
+  left: 4.4cqw;
+  top: calc(50% - 1.3cqw);
+  width: 2.6cqw;
+  height: 2.6cqw;
+  border-radius: 50%;
+  background: #3b322a;
+}
+
+.sd-item {
+  margin-left: 0.6cqw;
+  font-size: 3.8cqw;
+  color: #6f6a60;
+}
+
+.sd-price {
+  position: relative;
+  align-self: flex-start;
+  font-size: 12cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.sd-hit {
+  position: absolute;
+  inset: -0.6cqw -1.8cqw;
+  border: 0.55cqw solid var(--gold);
+  border-radius: 1.6cqw;
+}
+
+.sd-beam {
+  left: 2%;
+  right: 2%;
+  top: 0;
+  height: 30%;
+  border-bottom: 0.5cqw solid var(--gold);
+  background: linear-gradient(transparent, rgba(242, 193, 78, 0.22));
+  box-shadow: 0 1cqw 3cqw -1cqw rgba(242, 193, 78, 0.8);
+  opacity: 0;
+}
+
+.sd-card {
+  left: 3.7%;
+  right: 3.7%;
+  top: 77.7%;
+  bottom: 4.4%;
+  display: flex;
+  flex-direction: column;
+  padding: 4.4cqw 4cqw 4cqw;
+  border-radius: 6cqw;
+  background: #17181d;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sd-detected,
+.sd-converted {
+  display: block;
+  white-space: nowrap;
+}
+
+.sd-detected {
+  font-family: var(--serif);
+  font-size: 7.6cqw;
+}
+
+.sd-converted {
+  margin-top: 1.4cqw;
+  font-size: 3.8cqw;
+  color: #9a9faa;
+}
+
+.sd-use {
+  position: relative;
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 11.3cqw;
+  padding: 0 3cqw;
+  border-radius: 999px;
+  background: linear-gradient(#f2c14e, #d99a2b);
+  color: #17130a;
+  font-size: 3.8cqw;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* The tap ring. */
+.sd-use::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 0.6cqw solid var(--gold);
+  opacity: 0;
+}
+
+.demo-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  font-size: 14px;
+}
+
+.demo-steps li {
+  counter-increment: step;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px 5px 5px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.demo-steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scanner .sd-slot {
+    animation: sd-slot 12s calc(var(--i) * 4s) infinite both;
+  }
+
+  .sd-hit {
+    animation: sd-hit 12s calc(var(--i) * 4s) infinite both;
+  }
+
+  .sd-detected {
+    animation: sd-detected 12s calc(var(--i) * 4s) infinite both;
+  }
+
+  .sd-converted {
+    animation: sd-converted 12s calc(var(--i) * 4s) infinite both;
+  }
+
+  .sd-tags {
+    animation: sd-drift 4s ease-out infinite;
+  }
+
+  .sd-beam {
+    animation: sd-beam 4s linear infinite;
+  }
+
+  .sd-corners {
+    animation: sd-lock 4s ease-out infinite;
+  }
+
+  .sd-use {
+    animation: sd-tap 4s infinite;
+  }
+
+  .sd-use::after {
+    animation: sd-ring 4s ease-out infinite;
+  }
+
+  /* Longhands: the CSS minifier drops a nameless animation shorthand. */
+  .demo-steps li {
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+  }
+
+  .demo-steps li:nth-child(1) {
+    animation-name: sd-step-1;
+  }
+
+  .demo-steps li:nth-child(2) {
+    animation-name: sd-step-2;
+  }
+
+  .demo-steps li:nth-child(3) {
+    animation-name: sd-step-3;
+  }
+
+  .demo.is-paused *,
+  .demo.is-paused *::after {
+    animation-play-state: paused;
+  }
+}
+
+/* 12 s: a tag's turn is the first third. */
+@keyframes sd-slot {
+  0% {
+    opacity: 0;
+  }
+  2.5%,
+  30.5% {
+    opacity: 1;
+  }
+  33.3%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes sd-hit {
+  0%,
+  11.5% {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+  13.5%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes sd-detected {
+  0%,
+  12.5% {
+    opacity: 0;
+    transform: translateY(25%);
+  }
+  15%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* The price turns into the visitor's money. */
+@keyframes sd-converted {
+  0%,
+  16% {
+    opacity: 0;
+    transform: translateY(70%);
+    filter: blur(3px);
+  }
+  19.5%,
+  100% {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+/* 4 s: one tag. */
+@keyframes sd-drift {
+  0% {
+    transform: translate(2.5cqw, 2cqw) rotate(-2deg);
+  }
+  36%,
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes sd-beam {
+  0% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  6% {
+    opacity: 1;
+  }
+  33% {
+    opacity: 1;
+    transform: translateY(333%);
+  }
+  37%,
+  100% {
+    opacity: 0;
+    transform: translateY(333%);
+  }
+}
+
+@keyframes sd-lock {
+  0%,
+  34% {
+    transform: scale(1.04);
+    opacity: 0.7;
+  }
+  38%,
+  92% {
+    transform: none;
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.04);
+    opacity: 0.7;
+  }
+}
+
+@keyframes sd-tap {
+  0%,
+  60% {
+    transform: none;
+  }
+  63% {
+    transform: scale(0.96);
+  }
+  67%,
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes sd-ring {
+  0%,
+  61% {
+    opacity: 0;
+    transform: none;
+  }
+  63% {
+    opacity: 0.9;
+  }
+  85%,
+  100% {
+    opacity: 0;
+    transform: scale(1.06, 1.4);
+  }
+}
+
+@keyframes sd-step-1 {
+  0%,
+  8% {
+    background: var(--accent-soft);
+    color: var(--text);
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+  12%,
+  100% {
+    background: transparent;
+    color: var(--muted);
+    border-color: var(--border);
+  }
+}
+
+@keyframes sd-step-2 {
+  0%,
+  8%,
+  57%,
+  100% {
+    background: transparent;
+    color: var(--muted);
+    border-color: var(--border);
+  }
+  12%,
+  53% {
+    background: var(--accent-soft);
+    color: var(--text);
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+}
+
+@keyframes sd-step-3 {
+  0%,
+  53% {
+    background: transparent;
+    color: var(--muted);
+    border-color: var(--border);
+  }
+  57%,
+  96% {
+    background: var(--accent-soft);
+    color: var(--text);
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+  100% {
+    background: transparent;
+    color: var(--muted);
+    border-color: var(--border);
+  }
+}
+
+/* Try the calculator (components/TryIt.astro): rows like the app's, the active one outlined in gold. */
+
+.try-grid {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.try-text .lede {
+  margin: 14px 0 18px;
+}
+
+.try-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.try-row {
+  padding: 14px 18px 12px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg-raised);
+}
+
+.try-row-active {
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.try-currency {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.try-currency label {
+  flex: none;
+}
+
+.try-currency select {
+  min-width: 0;
+  max-width: 100%;
+  padding: 6px 30px 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%23888d97' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E")
+    no-repeat right 10px center / 14px;
+  color: var(--text);
+  font: 600 15px var(--sans);
+  text-overflow: ellipsis;
+  appearance: none;
+  cursor: pointer;
+}
+
+.try-amount,
+.try-result {
+  display: block;
+  width: 100%;
+  margin: 8px 0 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: 600 clamp(32px, 4.6vw, 44px) / 1.2 var(--serif);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.try-amount:focus-visible {
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.try-amount[aria-invalid="true"] {
+  color: var(--muted);
+}
+
+.try-under {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 38px;
+}
+
+.try-keys {
+  display: flex;
+  gap: 6px;
+}
+
+.try-keys button,
+.try-swap {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.try-keys button {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  font: 500 19px var(--sans);
+}
+
+.try-keys button:hover,
+.try-swap:hover {
+  background: var(--accent-soft);
+}
+
+.try-keys button:active {
+  transform: scale(0.92);
+}
+
+.try-sum {
+  color: var(--muted);
+  font-size: 15px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.try-swap {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: -27px 0;
+  border-radius: 50%;
+  color: var(--accent);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.try-swap svg {
+  transition: transform 0.35s cubic-bezier(0.3, 0.7, 0.2, 1.2);
+}
+
+.try-swap.is-flipped svg {
+  transform: rotate(180deg);
+}
+
+.try-rate {
+  margin: 2px 4px 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .try-swap svg,
+  .button,
+  .store-button {
+    transition: none;
+  }
+}
+
+/* Reveal (scripts/reveal.ts): only once the script has run, never above the fold, not in print. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .reveals .reveal {
+    transition:
+      opacity 0.7s ease,
+      translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: calc(var(--d, 0) * 90ms);
+  }
+
+  .reveals .reveal:not(.is-visible) {
+    opacity: 0;
+    translate: 0 24px;
+  }
 }
 
 /* Articles: guide, support, privacy, terms */
@@ -962,6 +1721,7 @@ p {
 
   .is-open .mobile-nav {
     display: flex;
+    animation: menu-in 0.2s ease-out;
   }
 
   .mobile-nav a {
@@ -980,7 +1740,7 @@ p {
   }
 
   .hero-phones {
-    height: 560px;
+    height: 615px;
     max-width: 520px;
     width: 100%;
     margin: 0 auto;
@@ -1001,6 +1761,12 @@ p {
   .feature-grid,
   .source-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* minmax(0, …): a select is as wide as its longest currency name otherwise. */
+  .try-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
   }
 
   .article-layout {
@@ -1036,7 +1802,7 @@ p {
   }
 
   .hero-phones {
-    height: 470px;
+    height: 510px;
   }
 
   .hero-phones .phone {

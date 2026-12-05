@@ -1,0 +1,94 @@
+---
+/**
+ * The hero: the converter screenshot behind a live copy of the scanner screen, built in HTML so it
+ * speaks the page's language and money. Price tags from src/data/rates.ts take turns: the beam sweeps,
+ * the reticle locks on, the card shows the price and then its value in the visitor's currency, and
+ * "Use this price" is tapped. Pure CSS (global.css, "Scanner demo"); without motion it is a still
+ * frame of the first tag. The script only pauses it off-screen.
+ */
+import { tags, homeCurrency } from "../data/rates";
+import { dict, type Lang } from "../i18n";
+import { convert, money } from "../scripts/converter";
+import Screenshot from "./Screenshot.astro";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = dict(lang);
+const home = homeCurrency[lang];
+const slots = tags
+  .filter((tag) => tag.code !== home)
+  .slice(0, 3)
+  .map((tag) => ({
+    ...tag,
+    item: t.demo.items[tag.item],
+    // As the app's card shows it: "24.90 EUR", in the visitor's number format.
+    detected: `${new Intl.NumberFormat(lang, { minimumFractionDigits: Number.isInteger(tag.amount) ? 0 : 2 }).format(tag.amount)} ${tag.code}`,
+    converted: money(lang, convert(tag.amount, tag.code, home), home),
+  }));
+const alt = t.demo.alt.replace("{price}", slots[0].text).replace("{converted}", slots[0].converted);
+---
+
+<div class="demo">
+  <div class="hero-phones">
+    <Screenshot class="phone phone-back" lang={lang} index={1} alt={t.hero.shotAlt} eager priority />
+    <div class="phone phone-front scanner" role="img" aria-label={alt}>
+      <span class="sd-time">9:41</span>
+      <span class="sd-close"></span>
+      <span class="sd-chip">
+        <span class="sd-stack">{slots.map((slot, index) => <span class:list={["sd-slot", { "sd-later": index > 0 }]} style={`--i: ${index}`}>{slot.code}</span>)}</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"></path></svg>
+      </span>
+      <div class="sd-frame">
+        <div class="sd-tags">
+          {
+            slots.map((slot, index) => (
+              <div class:list={["sd-tag sd-slot", { "sd-later": index > 0 }]} style={`--i: ${index}`}>
+                <span class="sd-item">{slot.item}</span>
+                <span class="sd-price">
+                  {slot.text}
+                  <i class="sd-hit" />
+                </span>
+              </div>
+            ))
+          }
+        </div>
+        <span class="sd-beam"></span>
+        <svg class="sd-corners" viewBox="0 0 484 290" aria-hidden="true">
+          <path
+            d="M3 47V25Q3 3 25 3H47M437 3H459Q481 3 481 25V47M3 243V265Q3 287 25 287H47M437 287H459Q481 287 481 265V243"
+          ></path>
+        </svg>
+      </div>
+      <div class="sd-card">
+        <div class="sd-stack">
+          {
+            slots.map((slot, index) => (
+              <div class:list={["sd-result sd-slot", { "sd-later": index > 0 }]} style={`--i: ${index}`}>
+                <span class="sd-detected">{slot.detected}</span>
+                <span class="sd-converted">≈ {slot.converted}</span>
+              </div>
+            ))
+          }
+        </div>
+        <span class="sd-use">{t.demo.use}</span>
+      </div>
+    </div>
+  </div>
+  <!-- The same three steps are told in full in the #scanner section. -->
+  <ol class="demo-steps" aria-hidden="true">
+    <li>{t.demo.scan}</li>
+    <li>{t.demo.point}</li>
+    <li>{t.demo.use}</li>
+  </ol>
+</div>
+
+<script>
+  // Nothing moves while the demo is off-screen.
+  const demo = document.querySelector<HTMLElement>(".demo");
+  if (demo && "IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => demo.classList.toggle("is-paused", !entry.isIntersecting)).observe(demo);
+  }
+</script>

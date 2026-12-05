@@ -28,7 +28,8 @@
     "eyebrow": "Seyahat ve yurt dışında yaşam için döviz çevirici",
     "title": "Kamerayı fiyata tutun.\nKendi paranızda görün.",
     "lede": "Menü, etiket, pazar tabelası: iPhone’unuzu bir fiyata tutun, Florin kendi paranızda ne kadar ettiğini göstersin. 150’den fazla para birimi var ve hepsi internetsiz çalışır; roaming kapalı kalabilir.",
-    "note": "Ücretsiz. Hesap yok. Reklam yok."
+    "note": "Ücretsiz. Hesap yok. Reklam yok.",
+    "shotAlt": "iPhone’da Florin: tek bir tutar aynı anda birkaç para birimine, Bitcoin’e ve altına çevrilmiş"
   },
   "scanner": {
     "eyebrow": "Tarayıcı nasıl çalışır",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "Tanıma iPhone’unuzda yapılır: hiçbir şey yüklenmez, çevrimdışı çalışır."
+  },
+  "demo": {
+    "alt": "Florin’in fiyat tarayıcısı bir etikete tutulmuş: {price} okuyor ve yaklaşık {converted} gösteriyor.",
+    "scan": "Tara",
+    "point": "Tut",
+    "use": "Bu fiyatı kullan",
+    "items": [
+      "Pizza",
+      "Masaj",
+      "Ramen",
+      "Müze"
+    ]
+  },
+  "tryIt": {
+    "title": "Hesap makinesini deneyin",
+    "lede": "Hesabı Florin’de yazdığınız gibi yazın. Gecesi 89’dan üç gece artı 12 konaklama vergisi kısaca 89×3+12; sonuç da hemen kendi paranızla görünür.",
+    "amount": "Tutar",
+    "from": "Kaynak",
+    "to": "Hedef",
+    "result": "Çevrilen",
+    "swap": "Para birimlerini değiştir",
+    "invalid": "Bir sayı ya da 89×3+12 gibi bir işlem yazın.",
+    "note": "Bu demo için örnek kurlar. Uygulama, seçtiğiniz kaynaktan güncel kurları kullanır."
   },
   "features": {
     "title": "Bir rakama hemen ihtiyacınız olduğunda",
