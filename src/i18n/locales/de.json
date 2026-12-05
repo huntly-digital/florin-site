@@ -48,7 +48,8 @@
         "text": "Der Preis landet im Umrechner: Du siehst ihn in all deinen Währungen und kannst im Rechner weiterrechnen."
       }
     ],
-    "note": "Die Erkennung läuft auf deinem iPhone: Nichts wird hochgeladen, es geht auch offline."
+    "note": "Die Erkennung läuft auf deinem iPhone: Nichts wird hochgeladen, es geht auch offline.",
+    "guideLink": "Der Preisscanner im Detail"
   },
   "demo": {
     "alt": "Der Preisscanner von Florin, auf ein Preisschild gerichtet: Er liest {price} und zeigt etwa {converted}.",
@@ -128,12 +129,19 @@
       "live": "Live"
     },
     "default": "Standard",
-    "note": "Alle Quellen sind kostenlos, und keine braucht ein Konto. Es sind Referenzkurse: Deine Bank, deine Karte oder die Wechselstube schlagen noch ihre eigene Marge drauf."
+    "note": "Alle Quellen sind kostenlos, und keine braucht ein Konto. Es sind Referenzkurse: Deine Bank, deine Karte oder die Wechselstube schlagen noch ihre eigene Marge drauf.",
+    "bankLink": "Warum der Kurs deiner Bank abweicht",
+    "freshLink": "Wie aktuell die Kurse sind und wie du sie neu lädst"
   },
   "privacyTeaser": {
     "title": "Deine Daten wollen wir gar nicht",
     "text": "Kein Konto, keine Werbung, keine Analyse-Tools. Deine Währungen und Einstellungen bleiben auf deinem Gerät, und wir bekommen sie nie zu sehen.",
     "link": "Zur Datenschutzerklärung"
+  },
+  "faqTeaser": {
+    "title": "Was Reisende oft fragen",
+    "all": "Alle Fragen und Antworten",
+    "guide": "Die ganze Anleitung zu Florin"
   },
   "cta": {
     "title": "Pack Florin für die nächste Reise ein",

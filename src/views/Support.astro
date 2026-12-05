@@ -26,8 +26,8 @@ const t = dict(lang);
   <section class="faq">
     <h2>{t.support.faqTitle}</h2>
     {
-      t.support.faq.map((item) => (
-        <details>
+      t.support.faq.map((item, index) => (
+        <details id={`faq-${index + 1}`}>
           <summary>{item.q}</summary>
           <p>{item.a}</p>
         </details>
@@ -39,3 +39,15 @@ const t = dict(lang);
     <a href={localePath(lang, "/guide")}>{t.nav.guide} →</a>
   </p>
 </div>
+
+<script>
+  // A link to one answer (/support#faq-5, from the home page) opens it.
+  const openTarget = () => {
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (!(target instanceof HTMLDetailsElement)) return;
+    target.open = true;
+    target.scrollIntoView();
+  };
+  openTarget();
+  addEventListener("hashchange", openTarget);
+</script>

@@ -734,6 +734,68 @@ p {
   color: var(--muted);
 }
 
+/* Related reading on the home page (views/Home.astro): links to the guide and support under a section,
+   and the FAQ teaser card, whose answers stay on /support. */
+.related-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 8px 28px;
+  margin: 14px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.section.faq-teaser-section {
+  padding-top: 0;
+}
+
+.faq-teaser {
+  padding: 36px;
+}
+
+.faq-teaser h2 {
+  font-size: clamp(26px, 3.4vw, 34px);
+  margin-bottom: 14px;
+}
+
+.faq-teaser ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.faq-teaser li {
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-teaser li a {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.faq-teaser li a::after {
+  content: "→" / "";
+  color: var(--accent);
+}
+
+.faq-teaser .related-links {
+  justify-content: flex-start;
+  text-align: start;
+  margin-top: 20px;
+}
+
+@media (max-width: 640px) {
+  .faq-teaser {
+    padding: 28px;
+  }
+}
+
 .cta {
   text-align: center;
   padding-bottom: 112px;

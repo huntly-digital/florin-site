@@ -48,7 +48,8 @@
         "text": "Harga masuk ke konverter: Anda melihatnya di semua mata uang Anda dan bisa lanjut menghitung di kalkulator."
       }
     ],
-    "note": "Pengenalan berjalan di iPhone Anda: tidak ada yang diunggah, dan bisa offline."
+    "note": "Pengenalan berjalan di iPhone Anda: tidak ada yang diunggah, dan bisa offline.",
+    "guideLink": "Cara kerja pemindai harga selengkapnya"
   },
   "demo": {
     "alt": "Pemindai harga Florin diarahkan ke label harga: membaca {price} dan menampilkan sekitar {converted}.",
@@ -128,12 +129,19 @@
       "live": "Real-time"
     },
     "default": "Bawaan",
-    "note": "Semua sumber gratis dan tidak ada yang meminta akun. Ini kurs acuan: bank, kartu, atau money changer Anda akan menambahkan margin sendiri."
+    "note": "Semua sumber gratis dan tidak ada yang meminta akun. Ini kurs acuan: bank, kartu, atau money changer Anda akan menambahkan margin sendiri.",
+    "bankLink": "Kenapa kurs bank Anda berbeda",
+    "freshLink": "Seberapa baru kursnya dan cara memperbaruinya"
   },
   "privacyTeaser": {
     "title": "Kami tidak mau data Anda",
     "text": "Tanpa akun, tanpa iklan, tanpa analitik. Mata uang dan pengaturan Anda tetap di perangkat Anda, dan kami tidak pernah melihatnya.",
     "link": "Baca kebijakan privasi"
+  },
+  "faqTeaser": {
+    "title": "Yang sering ditanyakan pelancong",
+    "all": "Semua pertanyaan dan jawaban",
+    "guide": "Panduan lengkap Florin"
   },
   "cta": {
     "title": "Bawa di perjalanan berikutnya",

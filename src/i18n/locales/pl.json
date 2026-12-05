@@ -48,7 +48,8 @@
         "text": "Cena trafia do przelicznika: widzisz ją we wszystkich swoich walutach i możesz liczyć dalej w kalkulatorze."
       }
     ],
-    "note": "Rozpoznawanie działa na iPhonie: nic nie jest wysyłane, działa offline."
+    "note": "Rozpoznawanie działa na iPhonie: nic nie jest wysyłane, działa offline.",
+    "guideLink": "Skaner cen w szczegółach"
   },
   "demo": {
     "alt": "Skaner cen Florin skierowany na metkę: odczytuje {price} i pokazuje około {converted}.",
@@ -128,12 +129,19 @@
       "live": "Na żywo"
     },
     "default": "Domyślne",
-    "note": "Wszystkie źródła są darmowe i żadne nie wymaga konta. To kursy referencyjne: bank, karta albo kantor doliczą swoją marżę."
+    "note": "Wszystkie źródła są darmowe i żadne nie wymaga konta. To kursy referencyjne: bank, karta albo kantor doliczą swoją marżę.",
+    "bankLink": "Dlaczego kurs w Twoim banku jest inny",
+    "freshLink": "Jak świeże są kursy i jak je odświeżyć"
   },
   "privacyTeaser": {
     "title": "Nie chcemy Twoich danych",
     "text": "Bez konta, bez reklam, bez analityki. Twoje waluty i ustawienia zostają na urządzeniu i nigdy ich nie widzimy.",
     "link": "Przeczytaj politykę prywatności"
+  },
+  "faqTeaser": {
+    "title": "O co pytają podróżni",
+    "all": "Wszystkie pytania i odpowiedzi",
+    "guide": "Pełny poradnik Florin"
   },
   "cta": {
     "title": "Zabierz Florin w następną podróż",

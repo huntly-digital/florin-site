@@ -48,7 +48,8 @@
         "text": "O preço vai para o conversor: você vê o valor em todas as suas moedas e pode continuar na calculadora."
       }
     ],
-    "note": "O reconhecimento acontece no seu iPhone: nada é enviado e funciona offline."
+    "note": "O reconhecimento acontece no seu iPhone: nada é enviado e funciona offline.",
+    "guideLink": "Como o scanner de preços funciona, em detalhes"
   },
   "demo": {
     "alt": "O scanner de preços do Florin apontado para uma etiqueta: ele lê {price} e mostra cerca de {converted}.",
@@ -128,12 +129,19 @@
       "live": "Em tempo real"
     },
     "default": "Padrão",
-    "note": "Todas as fontes são gratuitas e nenhuma pede cadastro. São cotações de referência: seu banco, seu cartão ou a casa de câmbio vão cobrar a própria margem em cima."
+    "note": "Todas as fontes são gratuitas e nenhuma pede cadastro. São cotações de referência: seu banco, seu cartão ou a casa de câmbio vão cobrar a própria margem em cima.",
+    "bankLink": "Por que a cotação do seu banco é diferente",
+    "freshLink": "Quão atualizadas estão as cotações e como atualizá-las"
   },
   "privacyTeaser": {
     "title": "Não queremos seus dados",
     "text": "Sem conta, sem anúncios, sem métricas. Suas moedas e ajustes ficam no seu aparelho, e a gente nunca vê nada disso.",
     "link": "Leia a política de privacidade"
+  },
+  "faqTeaser": {
+    "title": "O que os viajantes perguntam",
+    "all": "Todas as perguntas e respostas",
+    "guide": "O guia completo do Florin"
   },
   "cta": {
     "title": "Leve na sua próxima viagem",

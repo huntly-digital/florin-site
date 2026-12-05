@@ -48,7 +48,8 @@
         "text": "Le prix passe dans le convertisseur : vous le voyez dans toutes vos devises et pouvez continuer à la calculatrice."
       }
     ],
-    "note": "La reconnaissance se fait sur votre iPhone : rien n'est envoyé, et ça marche hors ligne."
+    "note": "La reconnaissance se fait sur votre iPhone : rien n'est envoyé, et ça marche hors ligne.",
+    "guideLink": "Le scanner de prix en détail"
   },
   "demo": {
     "alt": "Le scanner de prix de Florin pointé sur une étiquette : il lit {price} et affiche environ {converted}.",
@@ -128,12 +129,19 @@
       "live": "En direct"
     },
     "default": "Par défaut",
-    "note": "Toutes les sources sont gratuites et aucune ne demande de compte. Ce sont des taux de référence : votre banque, votre carte ou le bureau de change ajoutera sa propre marge."
+    "note": "Toutes les sources sont gratuites et aucune ne demande de compte. Ce sont des taux de référence : votre banque, votre carte ou le bureau de change ajoutera sa propre marge.",
+    "bankLink": "Pourquoi le taux de votre banque est différent",
+    "freshLink": "La fraîcheur des taux et comment les actualiser"
   },
   "privacyTeaser": {
     "title": "Vos données ne nous intéressent pas",
     "text": "Pas de compte, pas de pub, pas de statistiques. Vos devises et vos réglages restent sur votre appareil, et nous ne les voyons jamais.",
     "link": "Lire la politique de confidentialité"
+  },
+  "faqTeaser": {
+    "title": "Les questions des voyageurs",
+    "all": "Toutes les questions et réponses",
+    "guide": "Le mode d’emploi complet de Florin"
   },
   "cta": {
     "title": "Glissez Florin dans vos bagages",

@@ -48,7 +48,8 @@
         "text": "Il prezzo passa nel convertitore: lo vedi in tutte le tue valute e puoi continuare con la calcolatrice."
       }
     ],
-    "note": "Il riconoscimento avviene sul tuo iPhone: non si invia nulla e funziona offline."
+    "note": "Il riconoscimento avviene sul tuo iPhone: non si invia nulla e funziona offline.",
+    "guideLink": "Lo scanner di prezzi nel dettaglio"
   },
   "demo": {
     "alt": "Lo scanner dei prezzi di Florin puntato su un cartellino: legge {price} e mostra circa {converted}.",
@@ -128,12 +129,19 @@
       "live": "In tempo reale"
     },
     "default": "Predefinita",
-    "note": "Tutte le fonti sono gratuite e nessuna richiede un account. Sono tassi di riferimento: la tua banca, la carta o l’ufficio cambi ci aggiungeranno il loro margine."
+    "note": "Tutte le fonti sono gratuite e nessuna richiede un account. Sono tassi di riferimento: la tua banca, la carta o l’ufficio cambi ci aggiungeranno il loro margine.",
+    "bankLink": "Perché il tasso della tua banca è diverso",
+    "freshLink": "Quanto sono aggiornati i tassi e come aggiornarli"
   },
   "privacyTeaser": {
     "title": "I tuoi dati non ci interessano",
     "text": "Niente account, niente pubblicità, niente statistiche. Le tue valute e le tue impostazioni restano sul dispositivo e noi non le vediamo mai.",
     "link": "Leggi l’informativa sulla privacy"
+  },
+  "faqTeaser": {
+    "title": "Le domande di chi viaggia",
+    "all": "Tutte le domande e risposte",
+    "guide": "La guida completa a Florin"
   },
   "cta": {
     "title": "Mettilo in valigia per il prossimo viaggio",
