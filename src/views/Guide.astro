@@ -1,0 +1,12 @@
+---
+import Article from "../components/Article.astro";
+import { dict, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const t = dict(Astro.props.lang);
+---
+
+<Article title={t.guide.title} lede={t.guide.lede} sections={t.guide.sections} />

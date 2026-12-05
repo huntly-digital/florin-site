@@ -1,0 +1,58 @@
+---
+import { APP_STORE_URL } from "../config";
+import { dict, localePath, type Lang } from "../i18n";
+import LanguageMenu from "./LanguageMenu.astro";
+import ThemeMenu from "./ThemeMenu.astro";
+
+interface Props {
+  lang: Lang;
+  page: string;
+}
+
+const { lang, page } = Astro.props;
+const t = dict(lang);
+const links = [
+  { page: "/guide", label: t.nav.guide },
+  { page: "/support", label: t.nav.support },
+  { page: "/privacy", label: t.nav.privacy },
+  { page: "/terms", label: t.nav.terms },
+];
+const current = (target: string) => (target === page ? { class: "active", "aria-current": "page" as const } : {});
+---
+
+<header class="site-header">
+  <div class="container header-row">
+    <a href={localePath(lang, "/")} class="brand" aria-label="Florin">
+      <img src="/icon.png" alt="" width="32" height="32" />
+      <span>Florin</span>
+    </a>
+    <nav class="header-nav" aria-label={t.nav.menu}>
+      {links.map((link) => <a href={localePath(lang, link.page)} {...current(link.page)}>{link.label}</a>)}
+    </nav>
+    <div class="header-actions">
+      <ThemeMenu lang={lang} id="theme-header" />
+      <LanguageMenu lang={lang} page={page} id="lang-header" />
+      <a class="button button-small" href={APP_STORE_URL}>{t.nav.download}</a>
+      <button class="menu-button" type="button" aria-label={t.nav.menu} aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav container" aria-label={t.nav.menu}>
+    <a href={localePath(lang, "/")} {...current("/")}>{t.nav.home}</a>
+    {links.map((link) => <a href={localePath(lang, link.page)} {...current(link.page)}>{link.label}</a>)}
+    <div class="mobile-settings">
+      <LanguageMenu lang={lang} page={page} id="lang-mobile" />
+      <ThemeMenu lang={lang} id="theme-mobile" />
+    </div>
+  </nav>
+</header>
+
+<script>
+  const header = document.querySelector(".site-header")!;
+  const button = header.querySelector(".menu-button")!;
+  button.addEventListener("click", () => {
+    button.setAttribute("aria-expanded", String(header.classList.toggle("is-open")));
+  });
+</script>

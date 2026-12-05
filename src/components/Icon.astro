@@ -1,0 +1,22 @@
+---
+/** A line icon from one SVG path, drawn in the text colour. */
+interface Props {
+  d: string;
+  size?: number;
+  stroke?: number;
+  class?: string;
+}
+const { d, size = 18, stroke = 1.7, class: className } = Astro.props;
+---
+
+<svg
+  class={className}
+  viewBox="0 0 24 24"
+  width={size}
+  height={size}
+  fill="none"
+  stroke="currentColor"
+  stroke-width={stroke}
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"><path d={d} /></svg>

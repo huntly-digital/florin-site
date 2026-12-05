@@ -11,8 +11,7 @@ export interface Head {
 
 export const pageUrl = (lang: Lang, page: string) => `${SITE_URL}${localePath(lang, page)}`;
 
-/** Title, description, canonical and hreflang of a page; Seo.tsx sets them in the browser and
- * scripts/prerender.mjs (via entry-server.tsx) writes them into each page's HTML. */
+/** Title, description, canonical and hreflang of a page; src/components/Head.astro writes them into its HTML. */
 export function head(t: Dict, lang: Lang, page: string): Head {
   const text: Record<string, [string, string]> = {
     "/": [t.meta.title, t.meta.description],
@@ -42,4 +41,31 @@ function clip(text: string, max = 160): string {
   const cut = text.slice(0, max - 1);
   const space = cut.lastIndexOf(" ");
   return `${space > max * 0.6 ? cut.slice(0, space) : cut}…`;
+}
+
+/** Open Graph locale of each language (`og:locale`, `og:locale:alternate`). */
+export const ogLocales: Record<Lang, string> = {
+  en: "en_US",
+  de: "de_DE",
+  es: "es_ES",
+  fr: "fr_FR",
+  id: "id_ID",
+  it: "it_IT",
+  nl: "nl_NL",
+  pl: "pl_PL",
+  "pt-BR": "pt_BR",
+  tr: "tr_TR",
+  vi: "vi_VN",
+  uk: "uk_UA",
+  ru: "ru_RU",
+  ja: "ja_JP",
+  ko: "ko_KR",
+  "zh-Hans": "zh_CN",
+  "zh-Hant": "zh_TW",
+};
+
+/** Share image of a page, 1200×630 PNG: `https://goflorin.app/og/de/guide.png` (`home` for `/`; a 404 shares the home one). */
+export function ogImage(lang: Lang, page: string): string {
+  const slug = page === "/" || !(pages as readonly string[]).includes(page) ? "home" : page.slice(1);
+  return `${SITE_URL}/og/${lang}/${slug}.png`;
 }

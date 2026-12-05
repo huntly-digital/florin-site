@@ -1,0 +1,41 @@
+---
+import { SUPPORT_EMAIL } from "../config";
+import { dict, localePath, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = dict(lang);
+---
+
+<div class="container article">
+  <header class="page-header">
+    <h1>{t.support.title}</h1>
+    <p class="lede">{t.support.lede}</p>
+  </header>
+
+  <div class="card contact-card">
+    <a class="button" href={`mailto:${SUPPORT_EMAIL}?subject=Florin`}>{t.support.emailCta}</a>
+    <a class="contact-email" href={`mailto:${SUPPORT_EMAIL}?subject=Florin`}>{SUPPORT_EMAIL}</a>
+    <p>{t.support.response}</p>
+    <p class="fine-print">{t.support.include}</p>
+  </div>
+
+  <section class="faq">
+    <h2>{t.support.faqTitle}</h2>
+    {
+      t.support.faq.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))
+    }
+  </section>
+
+  <p class="fine-print">
+    <a href={localePath(lang, "/guide")}>{t.nav.guide} →</a>
+  </p>
+</div>

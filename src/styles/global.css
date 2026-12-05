@@ -1,5 +1,5 @@
 /* Florin palette: Midnight theme with the gold accent, Light theme for light mode.
-   `data-theme` on <html> (src/theme.ts) pins either one over the device setting. */
+   `data-theme` on <html> (src/scripts/theme.ts) pins either one over the device setting. */
 :root {
   --bg: #0b0c0f;
   --bg-raised: #121419;
@@ -74,6 +74,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -273,7 +274,7 @@ p {
   gap: 12px;
 }
 
-/* Menus: language and theme (components/Menu.tsx) */
+/* Menus: language and theme (components/Menu.astro, scripts/menu.ts) */
 
 .menu {
   position: relative;
@@ -355,6 +356,11 @@ p {
   cursor: pointer;
 }
 
+/* Language options are links. */
+.menu-option:hover {
+  text-decoration: none;
+}
+
 .menu-option.is-active {
   background: var(--accent-soft);
 }
@@ -384,6 +390,11 @@ p {
 .menu-check {
   margin-left: auto;
   flex: none;
+}
+
+.menu-option[aria-selected="false"] .menu-check,
+.menu-list[hidden] {
+  display: none;
 }
 
 @keyframes menu-in {

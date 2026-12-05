@@ -1,0 +1,16 @@
+---
+import { dict, localePath, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = dict(lang);
+---
+
+<div class="container article not-found">
+  <h1>{t.notFound.title}</h1>
+  <p class="lede">{t.notFound.text}</p>
+  <a class="button" href={localePath(lang, "/")}>{t.notFound.back}</a>
+</div>

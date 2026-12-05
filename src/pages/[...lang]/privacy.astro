@@ -1,0 +1,10 @@
+---
+import Base from "../../layouts/Base.astro";
+import { langPaths, type Lang } from "../../i18n";
+import Legal from "../../views/Legal.astro";
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<Base lang={lang} page="/privacy"><Legal lang={lang} page="privacy" /></Base>

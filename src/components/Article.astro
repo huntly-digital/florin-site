@@ -1,0 +1,55 @@
+---
+/** Long-form page: title, lede, an optional intro and titled sections (guide, privacy, terms); the
+ * default slot goes after the sections. */
+import Rich from "./Rich.astro";
+
+interface Props {
+  title: string;
+  lede?: string;
+  intro?: string;
+  sections: { title: string; body: string[] }[];
+  date?: string;
+}
+
+const { title, lede, intro, sections, date } = Astro.props;
+---
+
+<div class="container article">
+  <header class="page-header">
+    <h1>{title}</h1>
+    {
+      lede && (
+        <p class="lede">
+          <Rich text={lede} date={date} />
+        </p>
+      )
+    }
+  </header>
+  <div class="article-layout">
+    <nav class="toc" aria-label={title}>
+      {sections.map((section, index) => <a href={`#s${index + 1}`}>{section.title}</a>)}
+    </nav>
+    <div class="prose">
+      {
+        intro && (
+          <p class="intro">
+            <Rich text={intro} />
+          </p>
+        )
+      }
+      {
+        sections.map((section, index) => (
+          <section id={`s${index + 1}`}>
+            <h2>{section.title}</h2>
+            {section.body.map((paragraph) => (
+              <p>
+                <Rich text={paragraph} date={date} />
+              </p>
+            ))}
+          </section>
+        ))
+      }
+      <slot />
+    </div>
+  </div>
+</div>

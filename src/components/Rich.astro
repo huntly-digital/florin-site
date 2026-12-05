@@ -1,0 +1,21 @@
+---
+/** Text with `{email}` turned into a mail link and `{date}` filled in. */
+import { SUPPORT_EMAIL } from "../config";
+
+interface Props {
+  text: string;
+  date?: string;
+}
+
+const { text, date } = Astro.props;
+const parts = text.replace("{date}", date ?? "").split("{email}");
+---
+
+{
+  parts.map((part, index) => (
+    <Fragment>
+      {index > 0 && <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>}
+      {part}
+    </Fragment>
+  ))
+}

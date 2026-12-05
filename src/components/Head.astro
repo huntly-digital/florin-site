@@ -1,0 +1,72 @@
+---
+/** Every tag of <head> except the inline scripts (Base.astro): meta, SEO, Open Graph, Twitter, JSON-LD, icons. */
+import { APP_STORE_URL, SITE_URL, SUPPORT_EMAIL } from "../config";
+import { dict, languages, type Lang } from "../i18n";
+import { head, ogImage, ogLocales } from "../seo";
+
+interface Props {
+  lang: Lang;
+  /** A page of `pages`, or anything else for the 404. */
+  page: string;
+}
+
+const { lang, page } = Astro.props;
+const { title, description, canonical, alternates } = head(dict(lang), lang, page);
+const image = ogImage(lang, page);
+
+const app = {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  name: "Florin: Currency Converter",
+  alternateName: "Florin Currency",
+  description:
+    "Offline currency converter for iPhone, iPad and Mac: 150+ currencies, crypto and precious metals, a built-in calculator and a live price scanner.",
+  applicationCategory: "FinanceApplication",
+  operatingSystem: "iOS 17.0 or later, iPadOS 17.0 or later, macOS 14.0 or later",
+  url: `${SITE_URL}/`,
+  downloadUrl: APP_STORE_URL,
+  image: `${SITE_URL}/icon.png`,
+  screenshot: `${SITE_URL}/og.png`,
+  inLanguage: languages.map(({ code }) => code),
+  featureList: [
+    "150+ currencies converted at once",
+    "Works offline",
+    "Live price scanner with the camera",
+    "Built-in calculator",
+    "Crypto and precious metals",
+    "Choice of rate sources",
+  ],
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  publisher: { "@type": "Organization", name: "Huntly Digital", email: SUPPORT_EMAIL },
+};
+---
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>{title}</title>
+<meta name="description" content={description} />
+{canonical ? <link rel="canonical" href={canonical} /> : <meta name="robots" content="noindex" />}
+{alternates.map(({ hreflang, href }) => <link rel="alternate" hreflang={hreflang} href={href} />)}
+<meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)" />
+<meta name="apple-itunes-app" content="app-id=6825271830" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Florin" />
+{canonical && <meta property="og:url" content={canonical} />}
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={image} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:alt" content={title} />
+<meta property="og:locale" content={ogLocales[lang]} />
+{languages.filter(({ code }) => code !== lang).map(({ code }) => <meta property="og:locale:alternate" content={ogLocales[code]} />)}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={title} />
+<script type="application/ld+json" set:html={JSON.stringify(app)} />
+<link rel="icon" type="image/png" href="/icon.png" />
+<link rel="apple-touch-icon" href="/icon.png" />
