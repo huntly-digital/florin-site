@@ -42,9 +42,14 @@ const options = languages.map(({ code, name }) => ({ value: code, label: name, l
     } catch {
       // Private mode: the choice lasts until the tab closes.
     }
-    if (event && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
+    const href = option instanceof HTMLAnchorElement ? option.href : option.dataset.href!;
+    if (event && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) {
+      // A real link opens a new tab by itself; a copied option (menu.ts) does it here.
+      if (!(option instanceof HTMLAnchorElement)) open(href, "_blank");
+      return;
+    }
     event?.preventDefault();
     // Keeps the place on the page, like the old in-app switch.
-    location.assign((option as HTMLAnchorElement).href + location.hash);
+    location.assign(href + location.hash);
   });
 </script>
