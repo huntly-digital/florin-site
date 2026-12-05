@@ -28,7 +28,8 @@
     "eyebrow": "Currency converter for travel and life abroad",
     "title": "Point at a price.\nSee it in your money.",
     "lede": "Menus, price tags, market signs: aim your iPhone at a price and Florin shows what it costs in your home currency. 150+ currencies, and it all works offline, so roaming can stay off.",
-    "note": "Free. No account. No ads."
+    "note": "Free. No account. No ads.",
+    "shotAlt": "Florin on iPhone: one amount converted into several currencies, Bitcoin and gold at once"
   },
   "scanner": {
     "eyebrow": "How the scanner works",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "Recognition runs on your iPhone: nothing is uploaded, and it works offline."
+  },
+  "demo": {
+    "alt": "Florin's price scanner aimed at a price tag: it reads {price} and shows about {converted}.",
+    "scan": "Scan",
+    "point": "Point",
+    "use": "Use this price",
+    "items": [
+      "Pizza",
+      "Massage",
+      "Ramen",
+      "Museum"
+    ]
+  },
+  "tryIt": {
+    "title": "Try the calculator",
+    "lede": "Type a sum the way you would in Florin. Three nights at 89 plus a 12 city tax is just 89×3+12, and the answer is already in your money.",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "result": "Converted",
+    "swap": "Swap currencies",
+    "invalid": "Type a number or a sum like 89×3+12.",
+    "note": "Sample rates for this demo. The app uses live rates from the source you choose."
   },
   "features": {
     "title": "For the moment you need a number",

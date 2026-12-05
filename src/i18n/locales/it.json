@@ -28,7 +28,8 @@
     "eyebrow": "Convertitore di valute per viaggiare e vivere all'estero",
     "title": "Inquadra un prezzo.\nVedilo nella tua valuta.",
     "lede": "Un menu, un cartellino, un cartello al mercato: inquadra un prezzo con l'iPhone e Florin ti dice quanto costa nella tua valuta. Oltre 150 valute e funziona tutto offline, così il roaming può restare spento.",
-    "note": "Gratis. Senza account. Senza pubblicità."
+    "note": "Gratis. Senza account. Senza pubblicità.",
+    "shotAlt": "Florin su iPhone: un importo convertito insieme in più valute, bitcoin e oro"
   },
   "scanner": {
     "eyebrow": "Come funziona lo scanner",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "Il riconoscimento avviene sul tuo iPhone: non si invia nulla e funziona offline."
+  },
+  "demo": {
+    "alt": "Lo scanner dei prezzi di Florin puntato su un cartellino: legge {price} e mostra circa {converted}.",
+    "scan": "Scansiona",
+    "point": "Inquadra",
+    "use": "Usa questo prezzo",
+    "items": [
+      "Pizza",
+      "Massaggio",
+      "Ramen",
+      "Museo"
+    ]
+  },
+  "tryIt": {
+    "title": "Prova la calcolatrice",
+    "lede": "Scrivi il conto come faresti in Florin. Tre notti a 89 più 12 di tassa di soggiorno sono semplicemente 89×3+12, e il risultato è già nella tua valuta.",
+    "amount": "Importo",
+    "from": "Da",
+    "to": "A",
+    "result": "Convertito",
+    "swap": "Scambia le valute",
+    "invalid": "Scrivi un numero o un conto come 89×3+12.",
+    "note": "Tassi di esempio per questa demo. L'app usa i tassi aggiornati della fonte che scegli."
   },
   "features": {
     "title": "Per quando ti serve un conto al volo",

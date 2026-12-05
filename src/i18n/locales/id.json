@@ -28,7 +28,8 @@
     "eyebrow": "Konverter mata uang untuk traveling dan tinggal di luar negeri",
     "title": "Arahkan ke harga.\nLihat dalam uang Anda.",
     "lede": "Menu, label harga, papan di pasar: arahkan iPhone ke sebuah harga, dan Florin menunjukkan berapa nilainya dalam mata uang Anda. Lebih dari 150 mata uang, semuanya bisa offline, jadi roaming boleh tetap mati.",
-    "note": "Gratis. Tanpa akun. Tanpa iklan."
+    "note": "Gratis. Tanpa akun. Tanpa iklan.",
+    "shotAlt": "Florin di iPhone: satu jumlah dikonversi sekaligus ke beberapa mata uang, Bitcoin, dan emas"
   },
   "scanner": {
     "eyebrow": "Cara kerja pemindai",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "Pengenalan berjalan di iPhone Anda: tidak ada yang diunggah, dan bisa offline."
+  },
+  "demo": {
+    "alt": "Pemindai harga Florin diarahkan ke label harga: membaca {price} dan menampilkan sekitar {converted}.",
+    "scan": "Pindai",
+    "point": "Arahkan",
+    "use": "Pakai harga ini",
+    "items": [
+      "Piza",
+      "Pijat",
+      "Ramen",
+      "Museum"
+    ]
+  },
+  "tryIt": {
+    "title": "Coba kalkulatornya",
+    "lede": "Ketik hitungan seperti di Florin. Tiga malam seharga 89 ditambah pajak kota 12 cukup ditulis 89×3+12, dan hasilnya langsung dalam mata uang Anda.",
+    "amount": "Jumlah",
+    "from": "Dari",
+    "to": "Ke",
+    "result": "Hasil konversi",
+    "swap": "Tukar mata uang",
+    "invalid": "Ketik angka atau hitungan seperti 89×3+12.",
+    "note": "Kurs contoh untuk demo ini. Aplikasinya memakai kurs terkini dari sumber pilihan Anda."
   },
   "features": {
     "title": "Saat Anda cuma perlu tahu angkanya",
