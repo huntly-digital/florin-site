@@ -7,7 +7,7 @@ export const APPLE_EULA_URL = "https://www.apple.com/legal/internet-services/itu
 /** "Last updated" of the privacy policy and the terms; bump when their text changes. */
 export const POLICY_DATE = new Date(Date.UTC(2026, 9, 22));
 
-/** Screenshot folders in public/screenshots are named by App Store locale; the other languages use their own code. */
+/** Screenshot folders in public/screenshots are named by App Store locale (scripts/screenshots.sh in the app repo); the other languages use their own code. */
 export const SCREENSHOT_LOCALES: Partial<Record<string, string>> = {
   en: "en-US",
   de: "de-DE",

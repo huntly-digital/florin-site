@@ -4,19 +4,8 @@
  * public/screenshots/<App Store locale>/1–6.jpg (600×1303); astro.config.ts writes the AVIF and WebP
  * next to them at build time.
  */
+import { SCREENSHOT_LOCALES, SHOTS_VERSION } from "../config";
 import type { Lang } from "../i18n";
-
-/** Screenshot folders are named by App Store locale (scripts/screenshots.sh in the app repo). */
-const screenshotLocale: Partial<Record<Lang, string>> = {
-  en: "en-US",
-  de: "de-DE",
-  fr: "fr-FR",
-  nl: "nl-NL",
-  es: "es-ES",
-};
-
-/** Bumped with every reshoot: /screenshots/ is cached as immutable (vercel.json). */
-const SHOTS_VERSION = "1.1";
 
 interface Props {
   lang: Lang;
@@ -32,7 +21,7 @@ interface Props {
 
 const { lang, index, alt, class: className, eager = false, priority = false } = Astro.props;
 const src = (format: string) =>
-  `/screenshots/${screenshotLocale[lang] ?? lang}/${index}.${format}?v=${SHOTS_VERSION}`;
+  `/screenshots/${SCREENSHOT_LOCALES[lang] ?? lang}/${index}.${format}?v=${SHOTS_VERSION}`;
 ---
 
 <picture>

@@ -3,11 +3,12 @@
  * satori lays out the card and turns text into SVG paths with the fonts below (npm @fontsource packages, so
  * nothing depends on the build machine's fonts); sharp rasterizes the SVG and quantizes the PNG.
  */
-import { readdirSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import satori, { type Font } from "satori";
 import sharp from "sharp";
+import { SCREENSHOT_LOCALES } from "../config";
 import type { Lang } from "../i18n";
 
 export const WIDTH = 1200;
@@ -47,10 +48,8 @@ function fonts(family: string, weight: 400 | 500 | 600 | 700, text: string): { s
   return { stack: list.map(({ name }) => `"${name}"`).join(", "), fonts: list };
 }
 
-/** Screenshot folders are App Store locales (`en-US`, `de-DE`, `ja`); see src/components/Screenshot.astro. */
 const shotsDir = resolve("public/screenshots");
-const shotLocale = (lang: Lang) =>
-  readdirSync(shotsDir).find((dir) => dir === lang) ?? readdirSync(shotsDir).find((dir) => dir.startsWith(`${lang}-`)) ?? "en-US";
+const shotLocale = (lang: Lang) => SCREENSHOT_LOCALES[lang] ?? lang;
 
 const dataUri = async (file: string, width: number, format: "png" | "jpeg") =>
   `data:image/${format};base64,${(await sharp(read(file)).resize(width)[format]().toBuffer()).toString("base64")}`;
