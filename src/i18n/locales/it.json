@@ -135,8 +135,16 @@
   },
   "privacyTeaser": {
     "title": "I tuoi dati non ci interessano",
-    "text": "Niente account, niente pubblicità, niente statistiche. Le tue valute e le tue impostazioni restano sul dispositivo e noi non le vediamo mai.",
+    "text": "L’app non ha account, pubblicità né statistiche. Le tue valute e le tue impostazioni restano sul dispositivo e noi non le vediamo mai.",
     "link": "Leggi l’informativa sulla privacy"
+  },
+  "consent": {
+    "label": "Cookie",
+    "text": "Con il tuo consenso, questo sito usa i cookie di Google Analytics per contare le visite. L’app non ha statistiche.",
+    "more": "Dettagli",
+    "accept": "Accetta",
+    "decline": "Rifiuta",
+    "settings": "Impostazioni cookie"
   },
   "faqTeaser": {
     "title": "Le domande di chi viaggia",
@@ -292,6 +300,13 @@
         "title": "Nessun tracciamento",
         "body": [
           "Nell’app non c’è codice di analisi, pubblicità o tracciamento, né SDK di terze parti. L’app non usa la tua posizione, i contatti, le foto o altre informazioni personali."
+        ]
+      },
+      {
+        "title": "Questo sito",
+        "body": [
+          "goflorin.app usa Google Analytics per contare le visite, solo se accetti i cookie nel banner. In quel caso Google imposta dei cookie e riceve il tuo indirizzo IP, il browser, il tipo di dispositivo e le pagine che visiti. A questi dati si applica l’informativa sulla privacy di Google.",
+          "Se rifiuti, da Google non viene caricato nulla. Puoi cambiare scelta quando vuoi da «Impostazioni cookie» in fondo a ogni pagina."
         ]
       },
       {

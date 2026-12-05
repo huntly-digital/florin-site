@@ -135,8 +135,16 @@
   },
   "privacyTeaser": {
     "title": "We don't want your data",
-    "text": "No account, no ads, no analytics. Your currencies and settings stay on your device and we never see them.",
+    "text": "The app has no account, no ads and no analytics. Your currencies and settings stay on your device and we never see them.",
     "link": "Read the privacy policy"
+  },
+  "consent": {
+    "label": "Cookies",
+    "text": "With your consent, this website uses Google Analytics cookies to count visits. The app has no analytics.",
+    "more": "Details",
+    "accept": "Accept",
+    "decline": "Decline",
+    "settings": "Cookie settings"
   },
   "faqTeaser": {
     "title": "Questions travellers ask",
@@ -292,6 +300,13 @@
         "title": "No tracking",
         "body": [
           "There's no analytics, advertising or tracking code in the app, and no third-party SDKs. The app doesn't use your location, contacts, photos or any other personal information."
+        ]
+      },
+      {
+        "title": "This website",
+        "body": [
+          "goflorin.app uses Google Analytics to count visits, only if you accept cookies in the banner. Google then sets cookies and receives your IP address, browser, device type and the pages you view. Google's privacy policy applies to that data.",
+          "If you decline, nothing from Google is loaded. You can change your choice at any time with “Cookie settings” at the bottom of any page."
         ]
       },
       {

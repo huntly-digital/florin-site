@@ -135,8 +135,16 @@
   },
   "privacyTeaser": {
     "title": "Kami tidak mau data Anda",
-    "text": "Tanpa akun, tanpa iklan, tanpa analitik. Mata uang dan pengaturan Anda tetap di perangkat Anda, dan kami tidak pernah melihatnya.",
+    "text": "Aplikasinya tanpa akun, tanpa iklan, tanpa analitik. Mata uang dan pengaturan Anda tetap di perangkat Anda, dan kami tidak pernah melihatnya.",
     "link": "Baca kebijakan privasi"
+  },
+  "consent": {
+    "label": "Cookie",
+    "text": "Dengan persetujuan Anda, situs ini memakai cookie Google Analytics untuk menghitung kunjungan. Aplikasinya tidak memakai analitik.",
+    "more": "Selengkapnya",
+    "accept": "Terima",
+    "decline": "Tolak",
+    "settings": "Pengaturan cookie"
   },
   "faqTeaser": {
     "title": "Yang sering ditanyakan pelancong",
@@ -292,6 +300,13 @@
         "title": "Tanpa pelacakan",
         "body": [
           "Aplikasi ini tidak berisi kode analitik, iklan, atau pelacakan, dan tidak memakai SDK pihak ketiga. Aplikasi tidak menggunakan lokasi, kontak, foto, atau informasi pribadi Anda lainnya."
+        ]
+      },
+      {
+        "title": "Situs web ini",
+        "body": [
+          "goflorin.app memakai Google Analytics untuk menghitung kunjungan, hanya jika Anda menerima cookie di banner. Google lalu memasang cookie dan menerima alamat IP, browser, jenis perangkat, dan halaman yang Anda buka. Kebijakan privasi Google berlaku untuk data tersebut.",
+          "Jika Anda menolak, tidak ada apa pun dari Google yang dimuat. Anda bisa mengubah pilihan kapan saja lewat “Pengaturan cookie” di bagian bawah setiap halaman."
         ]
       },
       {

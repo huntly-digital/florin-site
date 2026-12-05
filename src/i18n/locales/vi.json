@@ -135,8 +135,16 @@
   },
   "privacyTeaser": {
     "title": "Chúng tôi không cần dữ liệu của bạn",
-    "text": "Không tài khoản, không quảng cáo, không phân tích. Danh sách tiền tệ và cài đặt của bạn nằm yên trên thiết bị, chúng tôi không bao giờ thấy.",
+    "text": "Ứng dụng không có tài khoản, không quảng cáo, không phân tích. Danh sách tiền tệ và cài đặt của bạn nằm yên trên thiết bị, chúng tôi không bao giờ thấy.",
     "link": "Đọc chính sách quyền riêng tư"
+  },
+  "consent": {
+    "label": "Cookie",
+    "text": "Nếu bạn đồng ý, trang web này dùng cookie của Google Analytics để đếm lượt truy cập. Ứng dụng không có phân tích.",
+    "more": "Chi tiết",
+    "accept": "Đồng ý",
+    "decline": "Từ chối",
+    "settings": "Cài đặt cookie"
   },
   "faqTeaser": {
     "title": "Câu hỏi thường gặp khi đi du lịch",
@@ -292,6 +300,13 @@
         "title": "Không theo dõi",
         "body": [
           "Ứng dụng không chứa mã phân tích, quảng cáo hay theo dõi, và không dùng SDK của bên thứ ba. Ứng dụng không sử dụng vị trí, danh bạ, ảnh hay bất kỳ thông tin cá nhân nào khác của bạn."
+        ]
+      },
+      {
+        "title": "Trang web này",
+        "body": [
+          "goflorin.app dùng Google Analytics để đếm lượt truy cập, chỉ khi bạn chấp nhận cookie trong thông báo. Khi đó Google đặt cookie và nhận địa chỉ IP, trình duyệt, loại thiết bị và các trang bạn xem. Chính sách quyền riêng tư của Google áp dụng cho dữ liệu này.",
+          "Nếu bạn từ chối, không có gì từ Google được tải. Bạn có thể đổi lựa chọn bất cứ lúc nào bằng “Cài đặt cookie” ở cuối mỗi trang."
         ]
       },
       {

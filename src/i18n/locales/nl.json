@@ -135,8 +135,16 @@
   },
   "privacyTeaser": {
     "title": "Wij hoeven je gegevens niet",
-    "text": "Geen account, geen reclame, geen analytics. Je valuta en instellingen blijven op je apparaat en wij krijgen ze nooit te zien.",
+    "text": "De app heeft geen account, geen reclame en geen analytics. Je valuta en instellingen blijven op je apparaat en wij krijgen ze nooit te zien.",
     "link": "Lees het privacybeleid"
+  },
+  "consent": {
+    "label": "Cookies",
+    "text": "Met je toestemming gebruikt deze website cookies van Google Analytics om bezoeken te tellen. De app zelf heeft geen analytics.",
+    "more": "Meer info",
+    "accept": "Accepteren",
+    "decline": "Weigeren",
+    "settings": "Cookie-instellingen"
   },
   "faqTeaser": {
     "title": "Wat reizigers vaak vragen",
@@ -292,6 +300,13 @@
         "title": "Geen tracking",
         "body": [
           "De app bevat geen code voor analytics, advertenties of tracking, en geen SDK’s van derden. De app gebruikt je locatie, contacten, foto’s of andere persoonlijke gegevens niet."
+        ]
+      },
+      {
+        "title": "Deze website",
+        "body": [
+          "goflorin.app gebruikt Google Analytics om bezoeken te tellen, maar alleen als je in de banner cookies accepteert. Google plaatst dan cookies en ontvangt je IP-adres, browser, apparaattype en de pagina’s die je bekijkt. Op die gegevens is het privacybeleid van Google van toepassing.",
+          "Als je weigert, wordt er niets van Google geladen. Je kunt je keuze altijd wijzigen via ‘Cookie-instellingen’ onderaan elke pagina."
         ]
       },
       {
