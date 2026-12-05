@@ -2,6 +2,12 @@
 export const SITE_URL = "https://goflorin.app";
 export const SUPPORT_EMAIL = "support@huntly.digital";
 export const APP_STORE_URL = "https://apps.apple.com/app/id6825271830";
+
+/** Spots on the site that link to the App Store; App Store Connect → Analytics → Campaigns counts downloads per spot (`ct`, one per spot in every language). */
+export type Campaign = "site-nav" | "site-hero" | "site-cta" | "site-footer";
+
+/** App Store link with the developer's provider token (`pt`) and the campaign (`ct`) of the spot it sits in. */
+export const appStoreLink = (ct: Campaign) => `${APP_STORE_URL}?pt=129476482&ct=${ct}&mt=8`;
 export const APPLE_EULA_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
 /** "Last updated" of the privacy policy and the terms; bump when their text changes. */

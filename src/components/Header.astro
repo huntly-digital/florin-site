@@ -1,5 +1,5 @@
 ---
-import { APP_STORE_URL } from "../config";
+import { appStoreLink } from "../config";
 import { dict, localePath, type Lang } from "../i18n";
 import LanguageMenu from "./LanguageMenu.astro";
 import ThemeMenu from "./ThemeMenu.astro";
@@ -32,7 +32,7 @@ const current = (target: string) => (target === page ? { class: "active", "aria-
     <div class="header-actions">
       <ThemeMenu lang={lang} id="theme-header" />
       <LanguageMenu lang={lang} page={page} id="lang-header" />
-      <a class="button button-small" href={APP_STORE_URL}>{t.nav.download}</a>
+      <a class="button button-small" href={appStoreLink("site-nav")}>{t.nav.download}</a>
       <button class="menu-button" type="button" aria-label={t.nav.menu} aria-expanded="false">
         <span></span>
         <span></span>
