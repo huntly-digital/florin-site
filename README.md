@@ -98,8 +98,8 @@ HTML всегда собран как «Авто». `astro preview` отдаёт
 
 - `src/i18n/seo/<lang>.json` — заголовок (`<title>`) и описание каждой страницы (`pages.home|guide|support|privacy|terms`),
   описание приложения для JSON-LD (`app.description`) и подпись картинки для соцсетей (`imageAlt`); структура у всех
-  как у `en.json`. Заголовки ≈ 50–60 символов (японский, корейский, китайский — 25–35), описания ≈ 140–160 (там же
-  70–90). Ключевые слова по языкам — в плане (раздел «SEO keywords»). Новая страница — ключ в `pages` всех 17 файлов.
+  как у `en.json`. Google режет по ширине в пикселях: заголовок — до 580 px (Arial 20 px), описание — до 920 px
+  (Arial 14 px); держим описания до ~880 px — это ≈ 125–130 символов кириллицей, 140–150 латиницей, ~60 в CJK. Ключевые слова по языкам — в плане (раздел «SEO keywords»). Новая страница — ключ в `pages` всех 17 файлов.
 - `src/seo.ts` — `head()` (заголовок, описание, `canonical`, `hreflang`), `structuredData()` (JSON-LD), `ogLocales`,
   `ogImage()`. JSON-LD — один `@graph` на страницу: `Organization` (Huntly Digital), `WebSite`, `MobileApplication`
   (описание на языке страницы, скриншоты из `public/screenshots/`, без рейтинга — оценок пока нет), `WebPage`;

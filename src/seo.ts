@@ -1,4 +1,4 @@
-import { APP_STORE_URL, SCREENSHOT_LOCALES, SHOTS_VERSION, SITE_URL, SUPPORT_EMAIL } from "./config";
+import { APP_STORE_URL, POLICY_DATE, SCREENSHOT_LOCALES, SHOTS_VERSION, SITE_URL, SUPPORT_EMAIL } from "./config";
 import { languages, localePath, pages, type Dict, type Lang, type Page } from "./i18n";
 import en from "./i18n/seo/en.json";
 
@@ -93,6 +93,10 @@ export function structuredData(t: Dict, lang: Lang, page: string): object | unde
       inLanguage: lang,
       isPartOf: { "@id": ids.site },
       primaryImageOfPage: ogImage(lang, page),
+      author: { "@id": ids.org },
+      publisher: { "@id": ids.org },
+      // The legal pages carry their real "last updated" date; the others have no truthful one.
+      ...(page === "/privacy" || page === "/terms" ? { dateModified: POLICY_DATE.toISOString().slice(0, 10) } : {}),
       ...(page === "/" ? { about: { "@id": ids.app } } : { breadcrumb: { "@id": `${url}#breadcrumb` } }),
       ...(page === "/support" && {
         mainEntity: t.support.faq.map(({ q, a }) => ({

@@ -13,6 +13,8 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = dict(lang);
+// The headline's two lines read as one sentence to crawlers too: a space before the break, except in languages written without spaces.
+const lineGap = /^(ja|zh)/.test(lang) ? "" : " ";
 
 const featureIcons = [
   "M4 5h16v4H4zM4 11h16v4H4zM4 17h16v2H4z",
@@ -30,11 +32,12 @@ const lockIcon = "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3";
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-text">
+      <p class="eyebrow">{t.hero.eyebrow}</p>
       <h1>
-        <span class="eyebrow">{t.hero.eyebrow}</span>{" "}
         {
           t.hero.title.split("\n").map((line, index) => (
             <span>
+              {index > 0 && lineGap}
               {index > 0 && <br />}
               {line}
             </span>

@@ -2,23 +2,23 @@
   "pages": {
     "home": {
       "title": "Florin — Offline valutaomrekenaar en prijsscanner voor iPhone",
-      "description": "Gratis valuta omrekenen op reis of als expat: 150+ valuta's, crypto en goud, ook offline. Richt de camera op een prijskaartje en zie de prijs in je eigen valuta."
+      "description": "Gratis valuta omrekenen op reis of als expat: 150+ valuta's, crypto en goud, ook offline. Richt de camera op een prijs en zie hem in je valuta."
     },
     "guide": {
       "title": "Handleiding: prijsscanner, rekenmachine en koersen — Florin",
-      "description": "Zo gebruik je Florin: valuta omrekenen, rekenen in het bedrag, prijzen scannen met de camera, wisselkoersen verversen en kiezen welke bronnen je vertrouwt."
+      "description": "Zo gebruik je Florin: valuta omrekenen, rekenen in het bedrag, prijzen scannen met de camera, wisselkoersen verversen en bronnen kiezen."
     },
     "support": {
       "title": "Support & veelgestelde vragen: offline en koersen — Florin",
-      "description": "Werkt Florin offline? Hoe vaak worden koersen bijgewerkt? Waarom wijkt de koers af van die van je bank? Antwoorden op veelgestelde vragen en hoe je ons mailt."
+      "description": "Werkt Florin offline? Hoe vaak komen er nieuwe koersen? Waarom wijkt de koers af van je bank? Antwoorden en hoe je ons bereikt."
     },
     "privacy": {
       "title": "Privacybeleid: geen tracking, geen account — Florin",
-      "description": "Florin verzamelt geen persoonsgegevens: geen account, analytics of advertenties. Valuta en instellingen blijven op je apparaat; koersen komen van openbare bronnen."
+      "description": "Florin verzamelt geen persoonsgegevens: geen account, analytics of advertenties. Valuta en instellingen blijven op je apparaat."
     },
     "terms": {
       "title": "Gebruiksvoorwaarden van de valutaomrekenaar — Florin",
-      "description": "Voorwaarden van Florin door Huntly Digital: wisselkoersen komen van externe bronnen, zijn alleen ter informatie en geen financieel advies. Apples EULA geldt."
+      "description": "Voorwaarden van Florin: wisselkoersen komen van externe bronnen, zijn alleen ter informatie en geen financieel advies. Apples EULA geldt."
     }
   },
   "app": {

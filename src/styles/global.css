@@ -525,10 +525,8 @@ p {
 }
 
 /* The scanner headline runs longer than a slogan in most languages. */
-/* The eyebrow is the h1's first line (it carries the keywords); it keeps the eyebrow's look. */
-.hero h1 .eyebrow {
-  margin-bottom: 14px;
-  font-family: var(--sans);
+.hero .eyebrow {
+  margin: 0 0 14px;
   line-height: 1.6;
   letter-spacing: 0.08em;
   text-wrap: wrap;

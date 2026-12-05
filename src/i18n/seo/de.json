@@ -2,23 +2,23 @@
   "pages": {
     "home": {
       "title": "Florin — Währungsrechner offline & Preisscanner fürs iPhone",
-      "description": "Kostenloser Währungsrechner für Reisen und das Leben im Ausland: 150+ Währungen, Krypto und Gold, auch offline. Kamera aufs Preisschild, Preis in deiner Währung."
+      "description": "Kostenloser Währungsrechner für Reisen und Leben im Ausland: 150+ Währungen, Krypto, Gold, offline. Preise mit der Kamera scannen."
     },
     "guide": {
       "title": "Anleitung: Preisscanner, Rechner und Wechselkurse — Florin",
-      "description": "So nutzt du Florin: Währungen umrechnen, direkt im Betrag rechnen, Preise mit der Kamera scannen, Wechselkurse aktualisieren und die Kursquellen wählen."
+      "description": "So nutzt du Florin: Währungen umrechnen, im Betrag rechnen, Preise per Kamera scannen, Wechselkurse aktualisieren, Quellen wählen."
     },
     "support": {
       "title": "Hilfe & FAQ: offline, Preisscanner, Wechselkurse — Florin",
-      "description": "Antworten zu Florin: Funktioniert es offline? Wie oft werden die Kurse aktualisiert? Warum weicht der Kurs von dem der Bank ab? Und so erreichst du uns."
+      "description": "Antworten zu Florin: Funktioniert es offline? Wie oft kommen neue Kurse? Warum weicht der Kurs der Bank ab? Und so erreichst du uns."
     },
     "privacy": {
       "title": "Datenschutzerklärung: kein Tracking, kein Konto — Florin",
-      "description": "Florin erhebt keine personenbezogenen Daten: kein Konto, keine Analyse, keine Werbung. Währungen und Einstellungen bleiben auf deinem Gerät, Kurse kommen direkt."
+      "description": "Florin sammelt keine persönlichen Daten: kein Konto, keine Analyse, keine Werbung. Währungen und Einstellungen bleiben auf dem Gerät."
     },
     "terms": {
       "title": "Nutzungsbedingungen des Währungsrechners — Florin",
-      "description": "Bedingungen für Florin von Huntly Digital: Wechselkurse stammen von Drittanbietern, dienen nur zur Information und sind keine Finanzberatung. Es gilt Apples EULA."
+      "description": "Bedingungen für Florin: Kurse stammen von Drittanbietern, dienen nur zur Information und sind keine Finanzberatung. Es gilt Apples EULA."
     }
   },
   "app": {

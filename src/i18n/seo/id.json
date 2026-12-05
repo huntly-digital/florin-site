@@ -2,23 +2,23 @@
   "pages": {
     "home": {
       "title": "Florin — Konverter Mata Uang Offline & Pemindai Harga iPhone",
-      "description": "Aplikasi konversi mata uang gratis untuk traveling dan tinggal di luar negeri: 150+ mata uang, kripto, dan emas, bahkan offline. Arahkan kamera ke label harga."
+      "description": "Konverter mata uang gratis untuk traveling dan tinggal di luar negeri: 150+ mata uang, kripto, dan emas, offline. Pindai harga pakai kamera."
     },
     "guide": {
       "title": "Panduan: pemindai harga, kalkulator, dan kurs — Florin",
-      "description": "Cara memakai Florin: mengonversi mata uang, menghitung langsung di nominal, memindai harga dengan kamera, memperbarui kurs, dan memilih sumber kurs."
+      "description": "Cara memakai Florin: konversi mata uang, hitung langsung di nominal, pindai harga dengan kamera, perbarui kurs, dan pilih sumber kurs."
     },
     "support": {
       "title": "Dukungan & FAQ konverter mata uang — Florin",
-      "description": "Jawaban seputar Florin: apakah bisa offline, seberapa sering kurs diperbarui, kenapa kurs berbeda dengan bank, dan cara menghubungi kami lewat email."
+      "description": "Jawaban seputar Florin: apakah bisa offline, seberapa sering kurs diperbarui, kenapa kurs beda dengan bank, dan cara menghubungi kami."
     },
     "privacy": {
       "title": "Kebijakan Privasi: tanpa pelacakan dan akun — Florin",
-      "description": "Florin tidak mengumpulkan data pribadi: tanpa akun, analitik, atau iklan. Mata uang dan pengaturan tetap di perangkat Anda, kurs diambil langsung dari sumber publik."
+      "description": "Florin tidak mengumpulkan data pribadi: tanpa akun, analitik, atau iklan. Mata uang dan pengaturan tetap di perangkat Anda."
     },
     "terms": {
       "title": "Ketentuan Penggunaan konverter mata uang — Florin",
-      "description": "Ketentuan Florin dari Huntly Digital: kurs berasal dari sumber pihak ketiga, hanya sebagai informasi dan bukan saran keuangan. Berlaku EULA standar Apple."
+      "description": "Ketentuan Florin dari Huntly Digital: kurs berasal dari pihak ketiga, hanya sebagai informasi dan bukan saran keuangan. Berlaku EULA Apple."
     }
   },
   "app": {
