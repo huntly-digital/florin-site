@@ -56,6 +56,8 @@ const dataUri = async (file: string, width: number, format: "png" | "jpeg") =>
   `data:image/${format};base64,${(await sharp(read(file)).resize(width)[format]().toBuffer()).toString("base64")}`;
 
 type Node = { type: string; props: Record<string, unknown> };
+// satori takes React elements; these plain objects are ones, whether or not @types/react is installed.
+const layout = satori as (node: Node, options: Parameters<typeof satori>[1]) => ReturnType<typeof satori>;
 const h = (type: string, style: Record<string, unknown>, children?: unknown, props: Record<string, unknown> = {}): Node => ({
   type,
   props: { style, children, ...props },
@@ -84,7 +86,7 @@ export async function render({ lang, headline, subline }: { lang: Lang; headline
   const title = cjkFamily ? fonts(cjkFamily, 700, headline) : fonts("Noto Serif", 600, headline);
   const lede = fonts(cjkFamily ?? "Noto Sans", 500, subline);
 
-  const svg = await satori(
+  const svg = await layout(
     h(
       "div",
       {
