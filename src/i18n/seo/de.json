@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Währungsrechner offline & Preisscanner fürs iPhone",
+      "description": "Kostenloser Währungsrechner für Reisen und das Leben im Ausland: 150+ Währungen, Krypto und Gold, auch offline. Kamera aufs Preisschild, Preis in deiner Währung."
+    },
+    "guide": {
+      "title": "Anleitung: Preisscanner, Rechner und Wechselkurse — Florin",
+      "description": "So nutzt du Florin: Währungen umrechnen, direkt im Betrag rechnen, Preise mit der Kamera scannen, Wechselkurse aktualisieren und die Kursquellen wählen."
+    },
+    "support": {
+      "title": "Hilfe & FAQ: offline, Preisscanner, Wechselkurse — Florin",
+      "description": "Antworten zu Florin: Funktioniert es offline? Wie oft werden die Kurse aktualisiert? Warum weicht der Kurs von dem der Bank ab? Und so erreichst du uns."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung: kein Tracking, kein Konto — Florin",
+      "description": "Florin erhebt keine personenbezogenen Daten: kein Konto, keine Analyse, keine Werbung. Währungen und Einstellungen bleiben auf deinem Gerät, Kurse kommen direkt."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen des Währungsrechners — Florin",
+      "description": "Bedingungen für Florin von Huntly Digital: Wechselkurse stammen von Drittanbietern, dienen nur zur Information und sind keine Finanzberatung. Es gilt Apples EULA."
+    }
+  },
+  "app": {
+    "description": "Offline-Währungsrechner für iPhone, iPad und Mac: über 150 Währungen, Krypto und Edelmetalle, integrierter Rechner und Live-Preisscanner mit der Kamera."
+  },
+  "imageAlt": "Florin-App-Symbol und ein iPhone-Screenshot des Währungsrechners"
+}

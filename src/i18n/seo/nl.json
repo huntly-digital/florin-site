@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Offline valutaomrekenaar en prijsscanner voor iPhone",
+      "description": "Gratis valuta omrekenen op reis of als expat: 150+ valuta's, crypto en goud, ook offline. Richt de camera op een prijskaartje en zie de prijs in je eigen valuta."
+    },
+    "guide": {
+      "title": "Handleiding: prijsscanner, rekenmachine en koersen — Florin",
+      "description": "Zo gebruik je Florin: valuta omrekenen, rekenen in het bedrag, prijzen scannen met de camera, wisselkoersen verversen en kiezen welke bronnen je vertrouwt."
+    },
+    "support": {
+      "title": "Support & veelgestelde vragen: offline en koersen — Florin",
+      "description": "Werkt Florin offline? Hoe vaak worden koersen bijgewerkt? Waarom wijkt de koers af van die van je bank? Antwoorden op veelgestelde vragen en hoe je ons mailt."
+    },
+    "privacy": {
+      "title": "Privacybeleid: geen tracking, geen account — Florin",
+      "description": "Florin verzamelt geen persoonsgegevens: geen account, analytics of advertenties. Valuta en instellingen blijven op je apparaat; koersen komen van openbare bronnen."
+    },
+    "terms": {
+      "title": "Gebruiksvoorwaarden van de valutaomrekenaar — Florin",
+      "description": "Voorwaarden van Florin door Huntly Digital: wisselkoersen komen van externe bronnen, zijn alleen ter informatie en geen financieel advies. Apples EULA geldt."
+    }
+  },
+  "app": {
+    "description": "Offline valutaomrekenaar voor iPhone, iPad en Mac: 150+ valuta's, crypto en edelmetalen, ingebouwde rekenmachine en een prijsscanner met de camera."
+  },
+  "imageAlt": "Florin-appicoon en een iPhone-screenshot van de valutaomrekenaar"
+}

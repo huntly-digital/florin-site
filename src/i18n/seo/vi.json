@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Chuyển đổi tiền tệ offline & quét giá bằng camera",
+      "description": "Quy đổi tiền tệ miễn phí cho du lịch và sống ở nước ngoài: hơn 150 loại tiền, tiền mã hóa và vàng, cả khi offline. Hướng camera vào giá để xem bằng tiền của bạn."
+    },
+    "guide": {
+      "title": "Hướng dẫn: quét giá, máy tính và tỷ giá — Florin",
+      "description": "Cách dùng Florin: chuyển đổi tiền tệ, tính toán ngay trong số tiền, quét giá bằng camera, cập nhật tỷ giá ngoại tệ và chọn nguồn tỷ giá bạn tin cậy."
+    },
+    "support": {
+      "title": "Hỗ trợ & câu hỏi thường gặp: offline, tỷ giá — Florin",
+      "description": "Florin có dùng được khi offline không? Tỷ giá cập nhật bao lâu một lần? Vì sao khác tỷ giá ngân hàng? Giải đáp câu hỏi thường gặp và cách liên hệ qua email."
+    },
+    "privacy": {
+      "title": "Chính sách quyền riêng tư: không theo dõi — Florin",
+      "description": "Florin không thu thập dữ liệu cá nhân: không tài khoản, không phân tích, không quảng cáo. Tiền tệ và cài đặt nằm trên máy bạn, tỷ giá lấy thẳng từ nguồn công khai."
+    },
+    "terms": {
+      "title": "Điều khoản sử dụng ứng dụng quy đổi tiền tệ — Florin",
+      "description": "Điều khoản của Florin (Huntly Digital): tỷ giá đến từ nguồn bên thứ ba, chỉ để tham khảo và không phải tư vấn tài chính. Áp dụng EULA tiêu chuẩn của Apple."
+    }
+  },
+  "app": {
+    "description": "Ứng dụng chuyển đổi tiền tệ offline cho iPhone, iPad và Mac: hơn 150 loại tiền, tiền mã hóa và kim loại quý, máy tính tích hợp và quét giá bằng camera."
+  },
+  "imageAlt": "Biểu tượng Florin và ảnh chụp màn hình quy đổi tiền tệ trên iPhone"
+}

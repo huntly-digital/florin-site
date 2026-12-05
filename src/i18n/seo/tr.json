@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Çevrimdışı döviz çevirici ve fiyat tarayıcı (iPhone)",
+      "description": "Seyahat ve yurt dışı yaşamı için ücretsiz döviz çevirici: 150’den fazla para birimi, kripto ve altın, internetsiz de. Kamerayı fiyata tutun, kendi paranızda görün."
+    },
+    "guide": {
+      "title": "Kılavuz: fiyat tarayıcı, hesap makinesi ve kurlar — Florin",
+      "description": "Florin nasıl kullanılır: döviz çevirme, tutarın içinde hesaplama, kamerayla fiyat tarama, döviz kurlarını yenileme ve güvendiğiniz kaynakları seçme."
+    },
+    "support": {
+      "title": "Destek ve SSS: çevrimdışı kullanım ve kurlar — Florin",
+      "description": "Florin internetsiz çalışır mı? Kurlar ne sıklıkla güncellenir? Neden bankanın kurundan farklı? Sık sorulan soruların yanıtları ve bize nasıl yazacağınız."
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası: takip yok, hesap yok — Florin",
+      "description": "Florin kişisel veri toplamaz: hesap, analiz ve reklam yok. Para birimleriniz ve ayarlarınız cihazınızda kalır, kurlar doğrudan herkese açık kaynaklardan gelir."
+    },
+    "terms": {
+      "title": "Kullanım Koşulları: döviz çevirici uygulaması — Florin",
+      "description": "Florin koşulları (Huntly Digital): kurlar üçüncü taraf kaynaklardan gelir, yalnızca bilgi amaçlıdır ve yatırım tavsiyesi değildir. Apple EULA geçerlidir."
+    }
+  },
+  "app": {
+    "description": "iPhone, iPad ve Mac için çevrimdışı döviz çevirici: 150’den fazla para birimi, kripto ve değerli metaller, yerleşik hesap makinesi ve kamerayla fiyat tarayıcı."
+  },
+  "imageAlt": "Florin uygulama simgesi ve döviz çeviricinin iPhone ekran görüntüsü"
+}

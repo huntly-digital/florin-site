@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "離線匯率換算 App Florin｜貨幣轉換與價籤掃描",
+      "description": "出國旅遊和海外生活必備的免費匯率換算 App：150 多種貨幣、加密貨幣和黃金一次換算，離線也能用。用相機對準價籤，就能看到換算成你的貨幣的價格。"
+    },
+    "guide": {
+      "title": "使用說明：價籤掃描、計算機與匯率更新 | Florin",
+      "description": "Florin 使用說明：如何新增與排序貨幣、在金額中直接加減乘除、用相機掃描價籤換算價格、更新匯率，以及選擇你信任的匯率來源。"
+    },
+    "support": {
+      "title": "支援與常見問題：離線使用、匯率更新 | Florin",
+      "description": "Florin 可以離線使用嗎？匯率多久更新一次？為什麼和銀行匯率不同？這裡整理了離線使用、價籤掃描和匯率來源等常見問題的解答，以及聯絡我們的方式。"
+    },
+    "privacy": {
+      "title": "隱私權政策：不追蹤、免帳號 | Florin",
+      "description": "Florin 不蒐集任何個人資料：沒有帳號、分析或廣告。你的貨幣和設定只存在裝置上，匯率直接從公開資料來源取得，價籤掃描也完全在裝置上完成。"
+    },
+    "terms": {
+      "title": "使用條款：匯率換算 App | Florin",
+      "description": "Huntly Digital 推出的匯率換算 App Florin 使用條款：匯率來自第三方資料來源，僅供參考，並非理財建議，並適用 Apple 標準 EULA。"
+    }
+  },
+  "app": {
+    "description": "適用於 iPhone、iPad 和 Mac 的離線匯率換算 App：150 多種貨幣、加密貨幣與貴金屬，內建計算機和相機價籤掃描。"
+  },
+  "imageAlt": "Florin App 圖示與 iPhone 匯率換算畫面截圖"
+}

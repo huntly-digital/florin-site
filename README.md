@@ -88,10 +88,18 @@ HTML всегда собран как «Авто». `astro preview` отдаёт
 
 ## SEO
 
-- `src/components/Head.astro` — все теги `<head>`: заголовок, описание, `canonical`, `hreflang`,
-  Open Graph и Twitter (картинка — `https://goflorin.app/og/<язык>/<home|guide|…>.png`, 1200×630),
-  JSON-LD `MobileApplication` (без рейтинга, пока нет оценок; `public/og.png` — обложка App Store).
-- `src/seo.ts` — заголовок, описание, `canonical`, `hreflang`, `og:locale` и картинка страницы.
-  Описание главной — `meta.description` словаря, остальных — из текста страницы, до ~160 символов.
-- `public/robots.txt`; `sitemap.xml` — `src/pages/sitemap.xml.ts` (все страницы × 17 языков с
-  альтернативами), новая страница или язык попадают в него сами.
+- `src/i18n/seo/<lang>.json` — заголовок (`<title>`) и описание каждой страницы (`pages.home|guide|support|privacy|terms`),
+  описание приложения для JSON-LD (`app.description`) и подпись картинки для соцсетей (`imageAlt`); структура у всех
+  как у `en.json`. Заголовки ≈ 50–60 символов (японский, корейский, китайский — 25–35), описания ≈ 140–160 (там же
+  70–90). Ключевые слова по языкам — в плане (раздел «SEO keywords»). Новая страница — ключ в `pages` всех 17 файлов.
+- `src/seo.ts` — `head()` (заголовок, описание, `canonical`, `hreflang`), `structuredData()` (JSON-LD), `ogLocales`,
+  `ogImage()`. JSON-LD — один `@graph` на страницу: `Organization` (Huntly Digital), `WebSite`, `MobileApplication`
+  (описание на языке страницы, скриншоты из `public/screenshots/`, без рейтинга — оценок пока нет), `WebPage`;
+  на внутренних страницах `BreadcrumbList` (названия из `nav`), на `/support` ещё `FAQPage` из `support.faq` словаря —
+  тех же вопросов и ответов, что видны на странице (Google требует совпадения). На 404 JSON-LD нет.
+- `src/components/Head.astro` — все теги `<head>`: заголовок, описание, `canonical`, `robots`
+  (`max-image-preview:large`, на 404 — `noindex`), `hreflang`, Open Graph и Twitter (картинка —
+  `https://goflorin.app/og/<язык>/<home|guide|…>.png`, 1200×630, alt из `imageAlt`), JSON-LD, иконки.
+- `public/robots.txt` указывает на `sitemap.xml` — `src/pages/sitemap.xml.ts` (все страницы × 17 языков с
+  альтернативами и `x-default`); новая страница или язык попадают в него сами. `<lastmod>` — только у политики и
+  условий (`POLICY_DATE`): у остальных страниц честной даты изменения нет, а дата сборки ею не является.
