@@ -11,7 +11,17 @@ export function setupMenus(kind: string, onChoose: (option: HTMLElement, event?:
     const list = root.querySelector<HTMLElement>(".menu-list")!;
     if (source && !list.children.length) {
       list.append(...[...source.children].map((item) => item.cloneNode(true)));
-      list.querySelectorAll('[role="option"]').forEach((option, index) => (option.id = `${list.id}-${index}`));
+      list.querySelectorAll<HTMLElement>('[role="option"]').forEach((option, index) => {
+        option.id = `${list.id}-${index}`;
+        // Copies aren't links: crawlers comparing raw and rendered HTML would see 17 new links per copy.
+        if (option instanceof HTMLAnchorElement) {
+          const plain = document.createElement("span");
+          for (const { name, value } of option.attributes) if (name !== "href") plain.setAttribute(name, value);
+          plain.dataset.href = option.getAttribute("href")!;
+          plain.append(...option.childNodes);
+          option.replaceWith(plain);
+        }
+      });
     }
     setup(root, onChoose);
   });
