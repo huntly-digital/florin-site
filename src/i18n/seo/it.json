@@ -2,23 +2,23 @@
   "pages": {
     "home": {
       "title": "Florin — Convertitore di valute offline e scanner di prezzi",
-      "description": "Convertitore di valuta gratis per viaggiare e vivere all'estero: oltre 150 valute, cripto e oro, anche offline. Inquadra un prezzo e vedilo nella tua valuta."
+      "description": "Convertitore di valuta gratis e offline per viaggiare e vivere all'estero: 150+ valute, cripto e oro. Inquadra un prezzo e vedilo nella tua valuta."
     },
     "guide": {
       "title": "Guida: scanner di prezzi, calcolatrice e cambio — Florin",
-      "description": "Come usare Florin: convertire valute, fare calcoli nell'importo, scansionare i prezzi con la fotocamera, aggiornare i tassi di cambio e scegliere le fonti."
+      "description": "Come usare Florin: convertire valute, calcolare nell'importo, scansionare prezzi con la fotocamera, aggiornare i tassi e sceglierne le fonti."
     },
     "support": {
       "title": "Assistenza e domande frequenti sul convertitore — Florin",
-      "description": "Florin funziona offline? Ogni quanto si aggiornano i tassi? Perché non coincidono con quelli della banca? Le risposte alle domande più comuni e come scriverci."
+      "description": "Florin funziona offline? Ogni quanto si aggiornano i tassi? Perché non coincidono con quelli della banca? Risposte e come scriverci."
     },
     "privacy": {
       "title": "Informativa sulla privacy: niente tracciamento — Florin",
-      "description": "Florin non raccoglie dati personali: niente account, analisi o pubblicità. Valute e impostazioni restano sul tuo dispositivo e i tassi arrivano da fonti pubbliche."
+      "description": "Florin non raccoglie dati personali: niente account, analisi o pubblicità. Valute e impostazioni restano sul tuo dispositivo."
     },
     "terms": {
       "title": "Termini di utilizzo del convertitore di valute — Florin",
-      "description": "Termini di Florin di Huntly Digital: i tassi di cambio arrivano da fonti terze, sono solo indicativi e non sono consulenza finanziaria. Vale l'EULA di Apple."
+      "description": "Termini di Florin: i tassi di cambio arrivano da fonti terze, sono indicativi e non sono consulenza finanziaria. Vale l'EULA di Apple."
     }
   },
   "app": {

@@ -48,7 +48,8 @@
         "text": "De prijs gaat naar de omrekenaar: je ziet hem in al je valuta en kunt verder in de rekenmachine."
       }
     ],
-    "note": "De herkenning gebeurt op je iPhone: er wordt niets geüpload en het werkt offline."
+    "note": "De herkenning gebeurt op je iPhone: er wordt niets geüpload en het werkt offline.",
+    "guideLink": "Zo werkt de prijsscanner precies"
   },
   "demo": {
     "alt": "De prijsscanner van Florin gericht op een prijskaartje: hij leest {price} en toont ongeveer {converted}.",
@@ -128,12 +129,19 @@
       "live": "Live"
     },
     "default": "Standaard",
-    "note": "Alle bronnen zijn gratis en geen enkele vraagt om een account. Het gaat om referentiekoersen: je bank, je kaart of het wisselkantoor rekent er nog een eigen marge bovenop."
+    "note": "Alle bronnen zijn gratis en geen enkele vraagt om een account. Het gaat om referentiekoersen: je bank, je kaart of het wisselkantoor rekent er nog een eigen marge bovenop.",
+    "bankLink": "Waarom de koers van je bank anders is",
+    "freshLink": "Hoe vers de koersen zijn en hoe je ze ververst"
   },
   "privacyTeaser": {
     "title": "Wij hoeven je gegevens niet",
     "text": "Geen account, geen reclame, geen analytics. Je valuta en instellingen blijven op je apparaat en wij krijgen ze nooit te zien.",
     "link": "Lees het privacybeleid"
+  },
+  "faqTeaser": {
+    "title": "Wat reizigers vaak vragen",
+    "all": "Alle vragen en antwoorden",
+    "guide": "De volledige handleiding van Florin"
   },
   "cta": {
     "title": "Neem Florin mee op je volgende reis",

@@ -23,15 +23,15 @@ const current = (target: string) => (target === page ? { class: "active", "aria-
 <header class="site-header">
   <div class="container header-row">
     <a href={localePath(lang, "/")} class="brand" aria-label="Florin">
-      <img src="/icon.png" alt="" width="32" height="32" />
+      <img src="/icon-64.png" alt="" width="32" height="32" />
       <span>Florin</span>
     </a>
     <nav class="header-nav" aria-label={t.nav.menu}>
       {links.map((link) => <a href={localePath(lang, link.page)} {...current(link.page)}>{link.label}</a>)}
     </nav>
     <div class="header-actions">
-      <ThemeMenu lang={lang} id="theme-header" />
-      <LanguageMenu lang={lang} page={page} id="lang-header" />
+      <ThemeMenu lang={lang} id="theme-header" copy />
+      <LanguageMenu lang={lang} page={page} id="lang-header" copy />
       <a class="button button-small" href={appStoreLink("site-nav")}>{t.nav.download}</a>
       <button class="menu-button" type="button" aria-label={t.nav.menu} aria-expanded="false">
         <span></span>
@@ -43,8 +43,8 @@ const current = (target: string) => (target === page ? { class: "active", "aria-
     <a href={localePath(lang, "/")} {...current("/")}>{t.nav.home}</a>
     {links.map((link) => <a href={localePath(lang, link.page)} {...current(link.page)}>{link.label}</a>)}
     <div class="mobile-settings">
-      <LanguageMenu lang={lang} page={page} id="lang-mobile" />
-      <ThemeMenu lang={lang} id="theme-mobile" />
+      <LanguageMenu lang={lang} page={page} id="lang-mobile" copy />
+      <ThemeMenu lang={lang} id="theme-mobile" copy />
     </div>
   </nav>
 </header>

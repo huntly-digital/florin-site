@@ -7,9 +7,10 @@ interface Props {
   lang: Lang;
   id: string;
   placement?: "down" | "up";
+  copy?: boolean;
 }
 
-const { lang, id, placement } = Astro.props;
+const { lang, id, placement, copy } = Astro.props;
 const t = dict(lang);
 const icons = {
   system: "M4 5h16v11H4zM9 20h6M12 16v4",
@@ -25,18 +26,19 @@ const options = (["system", "light", "dark"] as const).map((value) => ({
 }));
 ---
 
-<Menu kind="theme" id={id} label={t.theme.label} icon={icons.system} value="system" placement={placement} options={options} />
+<Menu kind="theme" id={id} label={t.theme.label} icon={icons.system} value="system" placement={placement} copy={copy} options={options} />
 
 <script>
   import { select, setupMenus } from "../scripts/menu";
   import { setTheme, stored, type Theme } from "../scripts/theme";
 
   const menus = document.querySelectorAll<HTMLElement>('[data-menu="theme"]');
-  // The HTML is built as "Auto"; the stored theme is already applied (Base.astro), show it here too.
-  menus.forEach((menu) => select(menu, stored()));
   setupMenus("theme", (option) => {
     const theme = option.dataset.value as Theme;
     setTheme(theme);
     menus.forEach((menu) => select(menu, theme));
   });
+  // The HTML is built as "Auto"; the stored theme is already applied (Base.astro), show it here too
+  // (after setupMenus, which fills the copied option lists).
+  menus.forEach((menu) => select(menu, stored()));
 </script>

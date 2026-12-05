@@ -13,6 +13,8 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = dict(lang);
+// The headline's two lines read as one sentence to crawlers too: a space before the break, except in languages written without spaces.
+const lineGap = /^(ja|zh)/.test(lang) ? "" : " ";
 
 const featureIcons = [
   "M4 5h16v4H4zM4 11h16v4H4zM4 17h16v2H4z",
@@ -25,16 +27,23 @@ const featureIcons = [
 /** The app's name on the App Store, shown once under its icon like a store listing. */
 const APP_NAME = "Florin: Currency Converter";
 const lockIcon = "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3";
+// Guide sections are `#s<n>` (Article.astro): 4 is the price scanner, 6 the rates' freshness.
+const guide = localePath(lang, "/guide");
+const support = localePath(lang, "/support");
+// Teaser questions from support.faq (offline, update frequency, bank rate); answers stay on /support with its FAQPage JSON-LD.
+// Each links to its own answer: Support.astro gives FAQ item n the id `faq-<n+1>`.
+const faqTeaser = [0, 2, 4].map((index) => ({ question: t.support.faq[index].q, href: `${support}#faq-${index + 1}` }));
 ---
 
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-text">
+      <p class="eyebrow">{t.hero.eyebrow}</p>
       <h1>
-        <span class="eyebrow">{t.hero.eyebrow}</span>{" "}
         {
           t.hero.title.split("\n").map((line, index) => (
             <span>
+              {index > 0 && lineGap}
               {index > 0 && <br />}
               {line}
             </span>
@@ -67,6 +76,9 @@ const lockIcon = "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3";
       }
     </ol>
     <p class="fine-print steps-note">{t.scanner.note}</p>
+    <p class="related-links">
+      <a href={`${guide}#s4`}>{t.scanner.guideLink}&nbsp;→</a>
+    </p>
   </div>
 </section>
 
@@ -143,6 +155,10 @@ const lockIcon = "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3";
       }
     </div>
     <p class="fine-print">{t.sources.note}</p>
+    <p class="related-links">
+      <a href={`${support}#faq-5`}>{t.sources.bankLink}&nbsp;→</a>
+      <a href={`${guide}#s6`}>{t.sources.freshLink}&nbsp;→</a>
+    </p>
   </div>
 </section>
 
@@ -159,9 +175,30 @@ const lockIcon = "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3";
   </div>
 </section>
 
+<section class="section faq-teaser-section" aria-labelledby="faq-teaser-title">
+  <div class="container">
+    <div class="card faq-teaser reveal">
+      <h2 id="faq-teaser-title">{t.faqTeaser.title}</h2>
+      <ul>
+        {
+          faqTeaser.map(({ question, href }) => (
+            <li>
+              <a href={href}>{question}</a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="related-links">
+        <a href={support}>{t.faqTeaser.all}&nbsp;→</a>
+        <a href={guide}>{t.faqTeaser.guide}&nbsp;→</a>
+      </p>
+    </div>
+  </div>
+</section>
+
 <section class="section cta">
   <div class="container cta-inner reveal">
-    <img src="/icon.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
+    <img src="/icon-192.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
     <p class="cta-name">{APP_NAME}</p>
     <h2>{t.cta.title}</h2>
     <p class="lede">{t.cta.text}</p>

@@ -4,7 +4,17 @@
  * closes it; closing with Esc or a choice returns focus to the button.
  */
 export function setupMenus(kind: string, onChoose: (option: HTMLElement, event?: MouseEvent) => void) {
-  document.querySelectorAll<HTMLElement>(`[data-menu="${kind}"]`).forEach((root) => setup(root, onChoose));
+  const roots = [...document.querySelectorAll<HTMLElement>(`[data-menu="${kind}"]`)];
+  // The HTML holds the options of one menu per kind (Menu.astro `copy`); the others get copies, ids renumbered.
+  const source = roots.map((root) => root.querySelector(".menu-list")!).find((list) => list.children.length);
+  roots.forEach((root) => {
+    const list = root.querySelector<HTMLElement>(".menu-list")!;
+    if (source && !list.children.length) {
+      list.append(...[...source.children].map((item) => item.cloneNode(true)));
+      list.querySelectorAll('[role="option"]').forEach((option, index) => (option.id = `${list.id}-${index}`));
+    }
+    setup(root, onChoose);
+  });
 }
 
 /** Marks `value` as chosen and shows it (label, and the option's icon if it has one) on the button. */

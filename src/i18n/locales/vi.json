@@ -48,7 +48,8 @@
         "text": "Giá được đưa vào bộ quy đổi: bạn thấy nó ở mọi loại tiền của mình và có thể tính tiếp bằng máy tính."
       }
     ],
-    "note": "Nhận dạng chạy ngay trên iPhone: không tải gì lên và dùng được ngoại tuyến."
+    "note": "Nhận dạng chạy ngay trên iPhone: không tải gì lên và dùng được ngoại tuyến.",
+    "guideLink": "Máy quét giá hoạt động thế nào, chi tiết từng bước"
   },
   "demo": {
     "alt": "Máy quét giá của Florin hướng vào nhãn giá: đọc được {price} và hiện khoảng {converted}.",
@@ -128,12 +129,19 @@
       "live": "Theo thời gian thực"
     },
     "default": "Mặc định",
-    "note": "Tất cả các nguồn đều miễn phí và không cần tài khoản. Đây là tỷ giá tham khảo: ngân hàng, thẻ hay quầy đổi tiền sẽ cộng thêm phần chênh lệch của họ."
+    "note": "Tất cả các nguồn đều miễn phí và không cần tài khoản. Đây là tỷ giá tham khảo: ngân hàng, thẻ hay quầy đổi tiền sẽ cộng thêm phần chênh lệch của họ.",
+    "bankLink": "Vì sao tỷ giá ngân hàng của bạn khác",
+    "freshLink": "Tỷ giá mới đến đâu và cách cập nhật"
   },
   "privacyTeaser": {
     "title": "Chúng tôi không cần dữ liệu của bạn",
     "text": "Không tài khoản, không quảng cáo, không phân tích. Danh sách tiền tệ và cài đặt của bạn nằm yên trên thiết bị, chúng tôi không bao giờ thấy.",
     "link": "Đọc chính sách quyền riêng tư"
+  },
+  "faqTeaser": {
+    "title": "Câu hỏi thường gặp khi đi du lịch",
+    "all": "Tất cả câu hỏi và trả lời",
+    "guide": "Hướng dẫn đầy đủ về Florin"
   },
   "cta": {
     "title": "Mang theo trong chuyến đi tới",

@@ -48,7 +48,8 @@
         "text": "Fiyat çeviriciye geçer: tüm para birimlerinizde görür, hesap makinesinde devam edebilirsiniz."
       }
     ],
-    "note": "Tanıma iPhone’unuzda yapılır: hiçbir şey yüklenmez, çevrimdışı çalışır."
+    "note": "Tanıma iPhone’unuzda yapılır: hiçbir şey yüklenmez, çevrimdışı çalışır.",
+    "guideLink": "Fiyat tarayıcı nasıl çalışır, ayrıntılı anlatım"
   },
   "demo": {
     "alt": "Florin’in fiyat tarayıcısı bir etikete tutulmuş: {price} okuyor ve yaklaşık {converted} gösteriyor.",
@@ -128,12 +129,19 @@
       "live": "Canlı"
     },
     "default": "Varsayılan",
-    "note": "Tüm kaynaklar ücretsizdir ve hiçbiri hesap istemez. Bunlar referans kurlardır: bankanız, kartınız ya da döviz bürosu üstüne kendi marjını ekler."
+    "note": "Tüm kaynaklar ücretsizdir ve hiçbiri hesap istemez. Bunlar referans kurlardır: bankanız, kartınız ya da döviz bürosu üstüne kendi marjını ekler.",
+    "bankLink": "Bankanızın kuru neden farklı",
+    "freshLink": "Kurlar ne kadar güncel ve nasıl yenilenir"
   },
   "privacyTeaser": {
     "title": "Verilerinizi istemiyoruz",
     "text": "Hesap yok, reklam yok, analiz yok. Para birimleriniz ve ayarlarınız aygıtınızda kalır, biz onları hiçbir zaman görmeyiz.",
     "link": "Gizlilik politikasını okuyun"
+  },
+  "faqTeaser": {
+    "title": "Gezginlerin sık sorduğu sorular",
+    "all": "Tüm sorular ve yanıtlar",
+    "guide": "Florin kılavuzunun tamamı"
   },
   "cta": {
     "title": "Bir sonraki seyahatte yanınızda olsun",

@@ -48,7 +48,8 @@
         "text": "The price drops into the converter, so you see it in every currency you keep and can carry on in the calculator."
       }
     ],
-    "note": "Recognition runs on your iPhone: nothing is uploaded, and it works offline."
+    "note": "Recognition runs on your iPhone: nothing is uploaded, and it works offline.",
+    "guideLink": "How the price scanner works in detail"
   },
   "demo": {
     "alt": "Florin's price scanner aimed at a price tag: it reads {price} and shows about {converted}.",
@@ -128,12 +129,19 @@
       "live": "Live"
     },
     "default": "Default",
-    "note": "Every source is free and none of them needs an account. These are reference rates: your bank, card or exchange booth will add its own margin."
+    "note": "Every source is free and none of them needs an account. These are reference rates: your bank, card or exchange booth will add its own margin.",
+    "bankLink": "Why your bank's rate is different",
+    "freshLink": "How fresh the rates are and how to refresh them"
   },
   "privacyTeaser": {
     "title": "We don't want your data",
     "text": "No account, no ads, no analytics. Your currencies and settings stay on your device and we never see them.",
     "link": "Read the privacy policy"
+  },
+  "faqTeaser": {
+    "title": "Questions travellers ask",
+    "all": "All questions and answers",
+    "guide": "The full Florin guide"
   },
   "cta": {
     "title": "Take it on your next trip",

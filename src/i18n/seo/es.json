@@ -2,23 +2,23 @@
   "pages": {
     "home": {
       "title": "Florin — Conversor de divisas offline y escáner de precios",
-      "description": "Conversor de monedas gratis para viajar y vivir fuera: más de 150 divisas, cripto y oro, incluso sin conexión. Apunta la cámara a un precio y míralo en tu moneda."
+      "description": "Conversor de monedas gratis para viajar y vivir fuera: 150+ divisas, cripto y oro, offline. Apunta la cámara a un precio y míralo en tu moneda."
     },
     "guide": {
       "title": "Guía: escáner de precios, calculadora y divisas — Florin",
-      "description": "Cómo usar Florin: convierte divisas, calcula dentro del importe, escanea precios con la cámara, actualiza los tipos de cambio y elige las fuentes que prefieras."
+      "description": "Cómo usar Florin: convierte divisas, calcula en el importe, escanea precios con la cámara, actualiza los tipos de cambio y elige sus fuentes."
     },
     "support": {
       "title": "Soporte y preguntas frecuentes del conversor — Florin",
-      "description": "Respuestas sobre Florin: si funciona sin conexión, cada cuánto se actualizan los tipos de cambio, por qué no coinciden con los de tu banco y cómo escribirnos."
+      "description": "Respuestas sobre Florin: si funciona sin conexión, cada cuánto se actualizan los tipos, por qué difieren de tu banco y cómo escribirnos."
     },
     "privacy": {
       "title": "Política de privacidad: sin rastreo ni cuenta — Florin",
-      "description": "Florin no recopila datos personales: sin cuenta, analíticas ni anuncios. Tus monedas y ajustes se quedan en tu dispositivo y los tipos llegan de fuentes públicas."
+      "description": "Florin no recopila datos personales: sin cuenta, analíticas ni anuncios. Tus monedas y ajustes se quedan en tu dispositivo."
     },
     "terms": {
       "title": "Condiciones de uso del conversor de divisas — Florin",
-      "description": "Condiciones de Florin, de Huntly Digital: los tipos vienen de fuentes externas, son solo informativos y no son asesoramiento financiero. Rige el EULA de Apple."
+      "description": "Condiciones de Florin: los tipos de cambio vienen de terceros, son informativos y no son asesoramiento financiero. Rige el EULA de Apple."
     }
   },
   "app": {
