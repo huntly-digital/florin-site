@@ -1,0 +1,42 @@
+---
+/** Auto follows the device and switches with it; light and dark pin the site. */
+import { dict, type Lang } from "../i18n";
+import Menu from "./Menu.astro";
+
+interface Props {
+  lang: Lang;
+  id: string;
+  placement?: "down" | "up";
+}
+
+const { lang, id, placement } = Astro.props;
+const t = dict(lang);
+const icons = {
+  system: "M4 5h16v11H4zM9 20h6M12 16v4",
+  light:
+    "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4",
+  dark: "M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z",
+};
+const options = (["system", "light", "dark"] as const).map((value) => ({
+  value,
+  label: t.theme[value],
+  hint: value === "system" ? t.theme.systemHint : undefined,
+  icon: icons[value],
+}));
+---
+
+<Menu kind="theme" id={id} label={t.theme.label} icon={icons.system} value="system" placement={placement} options={options} />
+
+<script>
+  import { select, setupMenus } from "../scripts/menu";
+  import { setTheme, stored, type Theme } from "../scripts/theme";
+
+  const menus = document.querySelectorAll<HTMLElement>('[data-menu="theme"]');
+  // The HTML is built as "Auto"; the stored theme is already applied (Base.astro), show it here too.
+  menus.forEach((menu) => select(menu, stored()));
+  setupMenus("theme", (option) => {
+    const theme = option.dataset.value as Theme;
+    setTheme(theme);
+    menus.forEach((menu) => select(menu, theme));
+  });
+</script>

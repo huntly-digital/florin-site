@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Convertisseur de devises hors ligne & scanner de prix",
+      "description": "Convertisseur de devises gratuit pour voyager et s'expatrier : 150+ devises, crypto et or, même hors ligne. Visez une étiquette, voyez le prix dans votre monnaie."
+    },
+    "guide": {
+      "title": "Mode d'emploi : scanner de prix, calculatrice, taux — Florin",
+      "description": "Comment utiliser Florin : convertir des devises, calculer dans le montant, scanner un prix avec l'appareil photo, actualiser les taux et choisir leurs sources."
+    },
+    "support": {
+      "title": "Assistance et FAQ du convertisseur de devises — Florin",
+      "description": "Florin marche-t-il hors ligne ? Quand les taux sont-ils mis à jour ? Pourquoi diffèrent-ils de ceux de la banque ? Réponses aux questions fréquentes et contact."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité : ni pistage ni compte — Florin",
+      "description": "Florin ne collecte aucune donnée personnelle : ni compte, ni statistiques, ni pub. Vos réglages restent sur votre appareil ; les taux viennent de sources publiques."
+    },
+    "terms": {
+      "title": "Conditions d'utilisation du convertisseur — Florin",
+      "description": "Conditions de Florin, par Huntly Digital : les taux de change viennent de sources tierces, sont indicatifs et ne sont pas un conseil financier. EULA d'Apple."
+    }
+  },
+  "app": {
+    "description": "Convertisseur de devises hors ligne pour iPhone, iPad et Mac : plus de 150 devises, crypto et métaux précieux, calculatrice intégrée et scanner de prix par l'appareil photo."
+  },
+  "imageAlt": "Icône de Florin et capture d'écran du convertisseur de devises sur iPhone"
+}

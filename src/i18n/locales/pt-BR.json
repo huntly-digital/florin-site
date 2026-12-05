@@ -28,7 +28,8 @@
     "eyebrow": "Conversor de moedas para viagens e para quem mora fora",
     "title": "Aponte para um preço.\nVeja na sua moeda.",
     "lede": "Cardápio, etiqueta, placa de feira: aponte o iPhone para um preço e o Florin mostra quanto dá na sua moeda. Mais de 150 moedas e tudo funciona offline, então o roaming pode ficar desligado.",
-    "note": "Grátis. Sem conta. Sem anúncios."
+    "note": "Grátis. Sem conta. Sem anúncios.",
+    "shotAlt": "Florin no iPhone: um valor convertido de uma vez em várias moedas, bitcoin e ouro"
   },
   "scanner": {
     "eyebrow": "Como o scanner funciona",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "O reconhecimento acontece no seu iPhone: nada é enviado e funciona offline."
+  },
+  "demo": {
+    "alt": "O scanner de preços do Florin apontado para uma etiqueta: ele lê {price} e mostra cerca de {converted}.",
+    "scan": "Escanear",
+    "point": "Apontar",
+    "use": "Usar este preço",
+    "items": [
+      "Pizza",
+      "Massagem",
+      "Lámen",
+      "Museu"
+    ]
+  },
+  "tryIt": {
+    "title": "Experimente a calculadora",
+    "lede": "Digite a conta do jeito que faria no Florin. Três diárias de 89 mais 12 de taxa de turismo é só 89×3+12, e o resultado já aparece na sua moeda.",
+    "amount": "Valor",
+    "from": "De",
+    "to": "Para",
+    "result": "Convertido",
+    "swap": "Inverter moedas",
+    "invalid": "Digite um número ou uma conta como 89×3+12.",
+    "note": "Cotações de exemplo para esta demonstração. O app usa cotações atualizadas da fonte que você escolher."
   },
   "features": {
     "title": "Para quando você só quer saber quanto dá",

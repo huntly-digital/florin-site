@@ -1,0 +1,117 @@
+---
+/**
+ * "Try the calculator": a sum typed like in the app, converted at the sample rates of src/data/rates.ts
+ * (no network). The HTML already holds the answer for the preset sum; the script recomputes as you type.
+ */
+import { codes, homeCurrency, type Code } from "../data/rates";
+import { dict, type Lang } from "../i18n";
+import { describe } from "../scripts/converter";
+import Icon from "./Icon.astro";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = dict(lang);
+const to = homeCurrency[lang];
+const from: Code = to === "EUR" ? "USD" : "EUR";
+const preset = "89×3+12";
+const shown = describe(lang, preset, from, to);
+const names = new Intl.DisplayNames(lang, { type: "currency" });
+const collator = new Intl.Collator(lang);
+const options = codes
+  .map((code) => ({ code, label: `${names.of(code)} (${code})` }))
+  .sort((a, b) => collator.compare(a.label, b.label));
+const keys = ["+", "−", "×", "÷"];
+const swapIcon = "M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4";
+---
+
+<section class="section try" id="try">
+  <div class="container try-grid">
+    <header class="try-text reveal">
+      <h2 id="try-title">{t.tryIt.title}</h2>
+      <p class="lede">{t.tryIt.lede}</p>
+      <p class="fine-print">{t.tryIt.note}</p>
+    </header>
+    <div class="card try-card reveal" role="group" aria-labelledby="try-title" data-invalid={t.tryIt.invalid}>
+      <div class="try-row try-row-active">
+        <div class="try-currency">
+          <label for="try-from">{t.tryIt.from}</label>
+          <select id="try-from">{options.map((option) => <option value={option.code} selected={option.code === from}>{option.label}</option>)}</select>
+        </div>
+        <label for="try-amount" class="visually-hidden">{t.tryIt.amount}</label>
+        <input
+          id="try-amount"
+          class="try-amount"
+          value={preset}
+          inputmode="decimal"
+          autocomplete="off"
+          spellcheck="false"
+          enterkeyhint="done"
+          aria-describedby="try-sum"
+        />
+        <div class="try-under">
+          <div class="try-keys">{keys.map((key) => <button type="button" data-key={key}>{key}</button>)}</div>
+          <span id="try-sum" class="try-sum">{shown.sum}</span>
+        </div>
+      </div>
+      <button type="button" class="try-swap" aria-label={t.tryIt.swap} title={t.tryIt.swap}>
+        <Icon d={swapIcon} size={20} stroke={1.8} />
+      </button>
+      <div class="try-row">
+        <div class="try-currency">
+          <label for="try-to">{t.tryIt.to}</label>
+          <select id="try-to">{options.map((option) => <option value={option.code} selected={option.code === to}>{option.label}</option>)}</select>
+        </div>
+        <label for="try-result" class="visually-hidden">{t.tryIt.result}</label>
+        <output id="try-result" class="try-result" for="try-amount try-from try-to" aria-live="polite">{shown.result}</output>
+      </div>
+      <p id="try-rate" class="try-rate">{shown.rate}</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  import type { Code } from "../data/rates";
+  import { describe } from "../scripts/converter";
+
+  const card = document.querySelector<HTMLElement>(".try-card");
+  if (card) {
+    const lang = document.documentElement.lang;
+    const byId = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const input = byId<HTMLInputElement>("try-amount");
+    const from = byId<HTMLSelectElement>("try-from");
+    const to = byId<HTMLSelectElement>("try-to");
+    const swap = card.querySelector<HTMLButtonElement>(".try-swap")!;
+
+    const update = () => {
+      const shown = describe(lang, input.value, from.value as Code, to.value as Code);
+      const typed = input.value.trim() !== "";
+      input.setAttribute("aria-invalid", String(typed && !shown.valid));
+      byId("try-result").textContent = shown.result;
+      byId("try-sum").textContent = typed && !shown.valid ? card.dataset.invalid! : shown.sum;
+      byId("try-rate").textContent = shown.rate;
+    };
+
+    input.addEventListener("input", update);
+    from.addEventListener("change", update);
+    to.addEventListener("change", update);
+    // The keypad's operators, for phones whose decimal keyboard has none.
+    card.querySelectorAll<HTMLButtonElement>("[data-key]").forEach((key) =>
+      key.addEventListener("click", () => {
+        const end = input.value.length;
+        input.setRangeText(key.dataset.key!, input.selectionStart ?? end, input.selectionEnd ?? end, "end");
+        input.focus();
+        update();
+      }),
+    );
+    swap.addEventListener("click", () => {
+      [from.value, to.value] = [to.value, from.value];
+      swap.classList.toggle("is-flipped");
+      update();
+    });
+    // Restored form state (back/forward) must match the result.
+    update();
+  }
+</script>

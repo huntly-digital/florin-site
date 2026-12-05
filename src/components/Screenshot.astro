@@ -1,0 +1,40 @@
+---
+/**
+ * An iPhone screenshot of the app in the page's language, as AVIF/WebP/JPEG. Sources are the JPEGs in
+ * public/screenshots/<App Store locale>/1–6.jpg (600×1303); astro.config.ts writes the AVIF and WebP
+ * next to them at build time.
+ */
+import { SCREENSHOT_LOCALES, SHOTS_VERSION } from "../config";
+import type { Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+  /** 1–6 */
+  index: number;
+  /** Empty only for a decorative duplicate. */
+  alt: string;
+  class?: string;
+  /** Above the fold: loaded at once; `high` for the largest one. */
+  eager?: boolean;
+  priority?: boolean;
+}
+
+const { lang, index, alt, class: className, eager = false, priority = false } = Astro.props;
+const src = (format: string) =>
+  `/screenshots/${SCREENSHOT_LOCALES[lang] ?? lang}/${index}.${format}?v=${SHOTS_VERSION}`;
+---
+
+<picture>
+  <source srcset={src("avif")} type="image/avif" />
+  <source srcset={src("webp")} type="image/webp" />
+  <img
+    class={className}
+    src={src("jpg")}
+    alt={alt}
+    width="600"
+    height="1303"
+    decoding="async"
+    loading={eager ? "eager" : "lazy"}
+    fetchpriority={priority ? "high" : undefined}
+  />
+</picture>

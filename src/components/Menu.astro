@@ -1,0 +1,86 @@
+---
+/**
+ * Dropdown markup (language, theme); src/scripts/menu.ts makes it work. `up` opens above the button
+ * (footer); inside the mobile menu the panel sits in the flow. Options with `href` are real links.
+ */
+import Icon from "./Icon.astro";
+
+export interface Option {
+  value: string;
+  label: string;
+  hint?: string;
+  /** SVG path of the option's icon. */
+  icon?: string;
+  /** Language of the label, so screen readers read "Deutsch" in German. */
+  lang?: string;
+  href?: string;
+}
+
+interface Props {
+  /** `data-menu`, which script drives it: "theme" or "lang". */
+  kind: string;
+  /** Unique on the page: the listbox id and its options' ids. */
+  id: string;
+  label: string;
+  icon: string;
+  value: string;
+  options: Option[];
+  placement?: "down" | "up";
+  columns?: 1 | 2;
+}
+
+const { kind, id, label, icon, value, options, placement = "down", columns = 1 } = Astro.props;
+const selected = options.find((option) => option.value === value) ?? options[0];
+const check = "M5 12.5l4.5 4.5L19 7.5";
+---
+
+<div class:list={["menu", `menu-${placement}`, { "menu-wide": columns === 2 }]} data-menu={kind}>
+  <button
+    type="button"
+    class="menu-trigger"
+    aria-haspopup="listbox"
+    aria-expanded="false"
+    aria-label={`${label}: ${selected.label}`}
+    title={label}
+  >
+    <Icon d={selected.icon ?? icon} />
+    <span class="menu-trigger-label" lang={selected.lang}>{selected.label}</span>
+    <svg class="menu-chevron" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+      <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  <ul id={id} class="menu-list" role="listbox" tabindex="-1" aria-label={label} hidden>
+    {
+      options.map((option, index) => {
+        const attributes = {
+          id: `${id}-${index}`,
+          role: "option" as const,
+          class: "menu-option",
+          lang: option.lang,
+          "aria-selected": option === selected ? ("true" as const) : ("false" as const),
+          "data-value": option.value,
+          "data-label": option.label,
+        };
+        const content = (
+          <Fragment>
+            {option.icon && <Icon d={option.icon} />}
+            <span class="menu-option-text">
+              {option.label}
+              {option.hint && <small>{option.hint}</small>}
+            </span>
+            <Icon d={check} size={16} stroke={2} class="menu-check" />
+          </Fragment>
+        );
+        return option.href ? (
+          <li role="none">
+            <a href={option.href} {...attributes}>
+              {content}
+            </a>
+          </li>
+        ) : (
+          <li {...attributes}>{content}</li>
+        );
+      })
+    }
+  </ul>
+</div>

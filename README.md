@@ -1,16 +1,16 @@
 # Florin — сайт
 
 Сайт приложения Florin (Huntly Digital): главная, руководство, поддержка, политика
-конфиденциальности, условия использования. React + Vite + TypeScript, 17 языков, деплой на Vercel.
+конфиденциальности, условия использования. Статический сайт на Astro + TypeScript, 17 языков, деплой на Vercel.
 Само приложение — в `huntly-digital/florin-currency`.
 
 Менеджер пакетов — [bun](https://bun.sh) (`bun.lock`).
 
 ```bash
 bun install
-bun run dev      # http://localhost:5173
-bun run build    # проверка типов, сборка и предрендер всех страниц в dist/
-bun run preview  # http://localhost:4173 — собранный сайт, как на Vercel
+bun run dev      # http://localhost:4321
+bun run build    # astro check (типы) и сборка всех страниц в dist/
+bun run preview  # http://localhost:4321 — собранный dist/
 ```
 
 ## Деплой
@@ -23,21 +23,40 @@ Vercel: импортировать репозиторий, настройки с
 (`/expenses`) и общая главная. Прежний адрес `florin.huntly.digital` постоянно (308) перенаправляет
 на тот же путь на `goflorin.app` — правило с `has: host` в `vercel.json`; поддомен должен оставаться
 подключённым к проекту Vercel, иначе редирект перестанет работать. Адрес сайта в коде — `SITE_URL`
-в `src/config.ts` (и в `index.html`, `public/robots.txt`).
+в `src/config.ts` (и `site` в `astro.config.ts`, `public/robots.txt`).
 
 Адреса для App Store Connect: `https://<домен>/support` (Support URL) и `https://<домен>/privacy`
 (Privacy Policy URL); на другом языке — `https://<домен>/de/support`.
 
 ## Устройство
 
-- `src/pages/` — страницы: `Home`, `Guide`, `Support`, `Legal` (политика и условия), `NotFound`.
-- `src/i18n/locales/<lang>.json` — тексты на 17 языках приложения; структура у всех как у
-  `en.json`. Новый ключ — во все словари. Язык задаёт адрес (см. «Адреса и языки»).
+- `src/pages/` — только маршруты: `[...lang].astro` (главная), `[...lang]/<страница>.astro`, `404.astro`,
+  `sitemap.xml.ts`. Каждый файл берёт `getStaticPaths` из `langPaths()` и рисует вид из `src/views/`.
+- `src/views/` — содержимое страниц: `Home`, `Guide`, `Support`, `Legal` (политика и условия), `NotFound`.
+- `src/layouts/Base.astro` — оболочка: `<html lang>`, `<head>` (теги — `src/components/Head.astro`,
+  плюс встроенные скрипты темы и языка), шапка, `<main>`, подвал.
+- `src/components/` — шапка, подвал, меню языка и темы, кнопка App Store, скриншот, статья;
+  для главной — `ScannerDemo` (живой сканер в первом экране) и `TryIt` (калькулятор «Попробуйте»).
+- `src/scripts/` — браузерный код: обычный TS в `<script>` компонентов, Astro собирает его в
+  `/_astro/*.js` или встраивает. Фреймворка в браузере нет: меню и тема — около 3 КБ на каждой странице,
+  на главной ещё около 2 КБ (gzip): калькулятор (`converter.ts`), появление блоков при прокрутке
+  (`reveal.ts`), пауза сканера вне экрана. Проверка калькулятора: `bun src/scripts/converter.check.ts`.
+- `src/styles/global.css` — все стили. Сканер на главной — чистая CSS-анимация (раздел «Scanner demo»);
+  все анимации — только при `prefers-reduced-motion: no-preference`, иначе остаётся неподвижный кадр.
+  Блоки `.reveal` прячет только запущенный `reveal.ts` (класс `reveals` на `<html>`), и только те, что
+  ниже первого экрана: без JS всё видно сразу.
+- `src/i18n/index.ts` — языки, страницы, `localePath`, `match`; `src/i18n/locales/<lang>.json` — тексты
+  на 17 языках приложения, структура у всех как у `en.json`. Новый ключ — во все словари, в разметке —
+  `dict(lang).раздел.ключ`. Язык задаёт адрес (см. «Адреса и языки»).
 - `src/config.ts` — почта поддержки, ссылка на App Store, дата обновления политики и условий
   (`POLICY_DATE` — менять вместе с их текстом).
 - `src/data/sources.ts` — источники курсов, как в приложении (`RateProviderID.swift`).
+- `src/data/rates.ts` — примерные курсы для демо на главной (сканер и калькулятор; сеть не нужна,
+  на странице так и написано), валюта посетителя по языку страницы и ценники сканера.
 - `public/screenshots/<App Store locale>/1–6.jpg` — скриншоты iPhone (после пересъёмки поднять
-  `SHOTS_VERSION` в `src/pages/Home.tsx`: папка кешируется как immutable). Снимаются в репозитории
+  `SHOTS_VERSION` в `src/components/Screenshot.astro`: папка кешируется как immutable). AVIF и WebP
+  рядом с ними делает сборка (интеграция в `astro.config.ts`, sharp), в `dev` — на лету; в репозитории
+  только JPEG. Снимаются в репозитории
   приложения (`scripts/screenshots.sh`, кадры `build/screenshots/raw/iphone/<locale>/`) и
   экспортируются сюда JPEG шириной 600 px:
 
@@ -53,32 +72,51 @@ query: один файл на адрес нельзя было бы сделат
 только английский. Поэтому язык — часть пути, и у каждой страницы на каждом языке свой HTML-файл.
 
 - Старые ссылки `?lang=` работают: `vercel.json` перенаправляет точные коды (`/guide?lang=de` →
-  `/de/guide`, 308), остальное (`?lang=de-AT`, `?lang=zh-TW`) ловит клиент (`src/main.tsx`) и уходит на
-  нужный адрес. Язык из `?lang=` запоминается, как раньше.
+  `/de/guide`, 308), остальное (`?lang=de-AT`, `?lang=zh-TW`) ловит встроенный скрипт в `<head>`
+  (`redirect()` из `src/i18n`, его вставляет `Base.astro`) и до отрисовки уходит на нужный адрес. Язык
+  из `?lang=` запоминается, как раньше.
 - На английском адресе посетителя, который раньше выбрал другой язык (localStorage) или у которого
   браузер на другом языке, клиент переводит на его язык. Выбор «English» в меню запоминается и это
   отключает. Адрес с префиксом языка всегда показывает свой язык.
-- Переключатель языка меняет адрес; внутренние ссылки строит `path()` из `useI18n()`.
+- Пункты меню языка — обычные ссылки на ту же страницу на другом языке; выбор запоминается
+  (`florin.lang`). Внутренние ссылки строит `localePath(lang, page)`.
 
-## Предрендер
+## Сборка
 
-`bun run build` после обычной сборки собирает `src/entry-server.tsx` для Node (`vite build --ssr`) и
-запускает `scripts/prerender.mjs`: тот рендерит `react-dom/server` каждую страницу (`pages` в
-`src/i18n`) на каждом языке в `dist/<путь>.html` — с `<html lang>`, `<title>`, `description`,
-`canonical`, `hreflang`, Open Graph и текстом страницы в разметке, — плюс `404.html` и `sitemap.xml`.
-В браузере `src/main.tsx` загружает словарь языка из адреса и гидрирует готовую разметку
-(`hydrateRoot`); пустой `404.html` рендерится с нуля. Тема в HTML всегда «Авто», сохранённая
-подхватывается сразу после гидрации (тёмную до первой отрисовки по-прежнему ставит скрипт в `index.html`).
+Astro (`output: "static"`, `build.format: "file"`, `trailingSlash: "never"`) пишет каждую страницу на
+каждом языке в `dist/<путь>.html` (`dist/de/guide.html`, `dist/de.html`, `dist/index.html`) — с
+`<html lang>`, заголовком, описанием, `canonical`, `hreflang`, Open Graph и всем текстом в разметке, —
+плюс `404.html` и `sitemap.xml`. Тема (`florin.theme`) ставится встроенным скриптом до первой отрисовки,
+HTML всегда собран как «Авто». `astro preview` отдаёт и `/de/guide`, но правила `vercel.json`
+(редиректы, заголовки) проверяются только на Vercel.
 
-Код, который выполняется при рендере, не должен трогать `window`/`document`/`localStorage` вне
-эффектов, иначе предрендер упадёт или гидрация разойдётся с разметкой.
+Функции `redirect`, `match` (`src/i18n`) и `apply`, `stored` (`src/scripts/theme.ts`) вставляются в
+`<head>` своим исходным текстом, поэтому не должны обращаться ни к чему вне себя, кроме аргументов и
+глобальных объектов браузера.
 
 ## SEO
 
-- `index.html` — заголовок, описание, Open Graph (`public/og.png` — обложка App Store из
-  `frame_screenshots.swift`, 1200 px) и JSON-LD `MobileApplication` (без рейтинга, пока нет оценок).
-- `src/seo.ts` — заголовок, описание, `canonical` и `hreflang` страницы; их пишет в HTML предрендер и
-  обновляет при переходах `src/components/Seo.tsx`. Описание главной — `meta.description` словаря,
-  остальных — из текста страницы, до ~160 символов.
-- `public/robots.txt`; `sitemap.xml` генерирует предрендер (все страницы × 17 языков с альтернативами),
-  новая страница или язык попадают в него сами.
+- `src/i18n/seo/<lang>.json` — заголовок (`<title>`) и описание каждой страницы (`pages.home|guide|support|privacy|terms`),
+  описание приложения для JSON-LD (`app.description`) и подпись картинки для соцсетей (`imageAlt`); структура у всех
+  как у `en.json`. Заголовки ≈ 50–60 символов (японский, корейский, китайский — 25–35), описания ≈ 140–160 (там же
+  70–90). Ключевые слова по языкам — в плане (раздел «SEO keywords»). Новая страница — ключ в `pages` всех 17 файлов.
+- `src/seo.ts` — `head()` (заголовок, описание, `canonical`, `hreflang`), `structuredData()` (JSON-LD), `ogLocales`,
+  `ogImage()`. JSON-LD — один `@graph` на страницу: `Organization` (Huntly Digital), `WebSite`, `MobileApplication`
+  (описание на языке страницы, скриншоты из `public/screenshots/`, без рейтинга — оценок пока нет), `WebPage`;
+  на внутренних страницах `BreadcrumbList` (названия из `nav`), на `/support` ещё `FAQPage` из `support.faq` словаря —
+  тех же вопросов и ответов, что видны на странице (Google требует совпадения). На 404 JSON-LD нет.
+- `src/components/Head.astro` — все теги `<head>`: заголовок, описание, `canonical`, `robots`
+  (`max-image-preview:large`, на 404 — `noindex`), `hreflang`, Open Graph и Twitter (картинка —
+  `https://goflorin.app/og/<язык>/<home|guide|…>.png`, 1200×630, alt из `imageAlt`), JSON-LD, иконки.
+- `public/robots.txt` указывает на `sitemap.xml` — `src/pages/sitemap.xml.ts` (все страницы × 17 языков с
+  альтернативами и `x-default`); новая страница или язык попадают в него сами. `<lastmod>` — только у политики и
+  условий (`POLICY_DATE`): у остальных страниц честной даты изменения нет, а дата сборки ею не является.
+
+## Картинки для ссылок (OG)
+
+`src/pages/og/[lang]/[slug].png.ts` при сборке рисует `dist/og/<язык>/<home|guide|support|privacy|terms>.png`
+(1200×630, 85 файлов, ~70 КБ каждый, ~15 с) — по адресу из `ogImage()` в `src/seo.ts`. Макет —
+`src/og/render.ts`: satori раскладывает карточку (заголовок и строка под ним из словаря, иконка, скриншот
+`2.jpg` языка в рамке телефона) и превращает текст в контуры, sharp растрирует SVG и сжимает PNG до палитры.
+Шрифты — npm-пакеты `@fontsource/noto-*` (Noto Serif/Sans, для ja/ko/zh — Noto Sans JP/KR/SC/TC), берутся только
+нужные подмножества, системные шрифты не используются. Новая страница: добавить её `slug` и тексты в эндпоинт.

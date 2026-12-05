@@ -28,7 +28,8 @@
     "eyebrow": "Quy đổi tiền tệ cho chuyến đi và cuộc sống ở nước ngoài",
     "title": "Hướng vào giá.\nXem bằng tiền của bạn.",
     "lede": "Thực đơn, nhãn giá, biển ở chợ: hướng iPhone vào một mức giá và Florin cho bạn biết nó đáng bao nhiêu bằng tiền của bạn. Hơn 150 loại tiền, tất cả đều chạy không cần mạng, nên bạn cứ việc tắt chuyển vùng.",
-    "note": "Miễn phí. Không cần tài khoản. Không quảng cáo."
+    "note": "Miễn phí. Không cần tài khoản. Không quảng cáo.",
+    "shotAlt": "Florin trên iPhone: một số tiền được quy đổi cùng lúc sang nhiều loại tiền, Bitcoin và vàng"
   },
   "scanner": {
     "eyebrow": "Máy quét giá hoạt động thế nào",
@@ -48,6 +49,29 @@
       }
     ],
     "note": "Nhận dạng chạy ngay trên iPhone: không tải gì lên và dùng được ngoại tuyến."
+  },
+  "demo": {
+    "alt": "Máy quét giá của Florin hướng vào nhãn giá: đọc được {price} và hiện khoảng {converted}.",
+    "scan": "Quét",
+    "point": "Hướng",
+    "use": "Dùng giá này",
+    "items": [
+      "Pizza",
+      "Mát-xa",
+      "Ramen",
+      "Bảo tàng"
+    ]
+  },
+  "tryIt": {
+    "title": "Thử máy tính",
+    "lede": "Gõ phép tính như khi dùng Florin. Ba đêm giá 89 cộng 12 thuế lưu trú chỉ cần gõ 89×3+12, kết quả hiện ngay bằng tiền của bạn.",
+    "amount": "Số tiền",
+    "from": "Từ",
+    "to": "Sang",
+    "result": "Đã quy đổi",
+    "swap": "Đổi chiều hai loại tiền",
+    "invalid": "Hãy gõ một số hoặc phép tính như 89×3+12.",
+    "note": "Tỷ giá mẫu cho bản demo này. Ứng dụng dùng tỷ giá mới nhất từ nguồn bạn chọn."
   },
   "features": {
     "title": "Cho lúc bạn cần biết ngay con số",

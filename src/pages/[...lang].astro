@@ -1,0 +1,10 @@
+---
+import Base from "../layouts/Base.astro";
+import { langPaths, type Lang } from "../i18n";
+import Home from "../views/Home.astro";
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<Base lang={lang} page="/"><Home lang={lang} /></Base>

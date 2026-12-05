@@ -1,0 +1,40 @@
+---
+/** The HTML shell of every page: head (Head.astro plus the inline scripts), header, main, footer. */
+import Footer from "../components/Footer.astro";
+import Head from "../components/Head.astro";
+import Header from "../components/Header.astro";
+import { languages, localePath, match, pages, redirect, type Lang } from "../i18n";
+import { apply, stored } from "../scripts/theme";
+import "../styles/global.css";
+
+interface Props {
+  lang: Lang;
+  /** A page of `pages`; anything else is the 404, which never redirects. */
+  page: string;
+}
+
+const { lang, page } = Astro.props;
+const known = (pages as readonly string[]).includes(page);
+const json = JSON.stringify;
+// Both run before the first paint, so they are inlined from their source (see redirect() and apply()).
+const theme = `(${apply})((${stored})())`;
+const paths = Object.fromEntries(languages.map(({ code }) => [code, localePath(code, page)]));
+const codes = languages.map(({ code }) => code);
+const language = `(${redirect})(${json(lang)}, ${json(paths)}, ${json(codes)}, ${match})`;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <Head lang={lang} page={page} />
+    <script is:inline set:html={theme} />
+    {known && <script is:inline set:html={language} />}
+  </head>
+  <body>
+    <Header lang={lang} page={page} />
+    <main>
+      <slot />
+    </main>
+    <Footer lang={lang} page={page} />
+  </body>
+</html>

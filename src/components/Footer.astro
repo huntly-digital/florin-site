@@ -1,0 +1,53 @@
+---
+import { APPLE_EULA_URL, SUPPORT_EMAIL } from "../config";
+import { dict, localePath, type Lang } from "../i18n";
+import AppStoreButton from "./AppStoreButton.astro";
+import LanguageMenu from "./LanguageMenu.astro";
+import ThemeMenu from "./ThemeMenu.astro";
+
+interface Props {
+  lang: Lang;
+  page: string;
+}
+
+const { lang, page } = Astro.props;
+const t = dict(lang);
+const path = (target: string) => localePath(lang, target);
+---
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href={path("/")} class="brand">
+        <img src="/icon.png" alt="" width="32" height="32" />
+        <span>Florin</span>
+      </a>
+      <p>{t.footer.tagline}</p>
+      <AppStoreButton lang={lang} campaign="site-footer" />
+    </div>
+    <div>
+      <h2>{t.footer.product}</h2>
+      <a href={path("/")}>{t.nav.home}</a>
+      <a href={path("/guide")}>{t.nav.guide}</a>
+      <a href={path("/support")}>{t.nav.support}</a>
+    </div>
+    <div>
+      <h2>{t.footer.legal}</h2>
+      <a href={path("/privacy")}>{t.nav.privacy}</a>
+      <a href={path("/terms")}>{t.nav.terms}</a>
+      <a href={APPLE_EULA_URL}>{t.footer.eula}</a>
+    </div>
+    <div>
+      <h2>{t.footer.contact}</h2>
+      <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
+      <div class="footer-settings">
+        <LanguageMenu lang={lang} page={page} id="lang-footer" placement="up" />
+        <ThemeMenu lang={lang} id="theme-footer" placement="up" />
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>{t.footer.madeBy}</span>
+    <span>{t.footer.rights}</span>
+  </div>
+</footer>

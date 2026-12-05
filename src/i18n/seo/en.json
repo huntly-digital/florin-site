@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Offline Currency Converter & Price Scanner for iPhone",
+      "description": "Free currency converter for travel and life abroad: 150+ currencies, crypto and gold, even offline. Point the camera at a price tag to see it in your money."
+    },
+    "guide": {
+      "title": "Guide: Price Scanner, Calculator and Exchange Rates — Florin",
+      "description": "How to use Florin: convert currencies, do math right in the amount, scan prices with the camera, refresh exchange rates and pick the sources you trust."
+    },
+    "support": {
+      "title": "Support & FAQ: Offline Use, Scanner and Rates — Florin",
+      "description": "Answers to common questions about Florin: does it work offline, how often rates update, why your bank's rate differs, and how to reach us by email."
+    },
+    "privacy": {
+      "title": "Privacy Policy: No Tracking, No Account — Florin",
+      "description": "Florin collects no personal data: no account, no analytics, no ads. Your currencies and settings stay on your device; rates come straight from public sources."
+    },
+    "terms": {
+      "title": "Terms of Use: Currency Converter App — Florin",
+      "description": "Terms for Florin by Huntly Digital: exchange rates come from third-party sources, are for information only and aren't financial advice. Apple's EULA applies."
+    }
+  },
+  "app": {
+    "description": "Offline currency converter for iPhone, iPad and Mac: 150+ currencies, crypto and precious metals, a built-in calculator and a live camera price scanner."
+  },
+  "imageAlt": "Florin app icon and an iPhone screenshot of the currency converter"
+}

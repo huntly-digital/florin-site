@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Conversor de moedas offline e scanner de preços",
+      "description": "Conversor de moedas grátis para viajar e morar fora: mais de 150 moedas, cripto e ouro, mesmo offline. Aponte a câmera para um preço e veja o valor na sua moeda."
+    },
+    "guide": {
+      "title": "Guia: scanner de preços, calculadora e cotações — Florin",
+      "description": "Como usar o Florin: converter moedas, fazer contas no valor, escanear preços com a câmera, atualizar as cotações e escolher as fontes em que você confia."
+    },
+    "support": {
+      "title": "Suporte e perguntas frequentes do conversor — Florin",
+      "description": "O Florin funciona offline? Com que frequência as cotações atualizam? Por que diferem das do banco? Respostas às dúvidas mais comuns e como falar com a gente."
+    },
+    "privacy": {
+      "title": "Política de Privacidade: sem rastreamento — Florin",
+      "description": "O Florin não coleta dados pessoais: sem conta, sem análises, sem anúncios. Suas moedas e ajustes ficam no aparelho, e as cotações vêm direto de fontes públicas."
+    },
+    "terms": {
+      "title": "Termos de Uso do conversor de moedas — Florin",
+      "description": "Termos do Florin, da Huntly Digital: as cotações vêm de fontes de terceiros, são apenas informativas e não são aconselhamento financeiro. Vale o EULA da Apple."
+    }
+  },
+  "app": {
+    "description": "Conversor de moedas offline para iPhone, iPad e Mac: mais de 150 moedas, cripto e metais preciosos, calculadora integrada e scanner de preços com a câmera."
+  },
+  "imageAlt": "Ícone do Florin e captura de tela do conversor de moedas no iPhone"
+}

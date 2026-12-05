@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "home": {
+      "title": "Florin — Przelicznik walut offline i skaner cen na iPhone’a",
+      "description": "Darmowy kalkulator walut na podróże i życie za granicą: ponad 150 walut, krypto i złoto, także offline. Skieruj aparat na metkę i zobacz cenę we własnej walucie."
+    },
+    "guide": {
+      "title": "Poradnik: skaner cen, kalkulator i kursy walut — Florin",
+      "description": "Jak korzystać z Florin: przeliczanie walut, liczenie wprost w kwocie, skanowanie cen aparatem, odświeżanie kursów walut i wybór źródeł, którym ufasz."
+    },
+    "support": {
+      "title": "Pomoc i FAQ: przelicznik walut offline — Florin",
+      "description": "Czy Florin działa offline? Jak często aktualizują się kursy? Dlaczego różnią się od kursu w banku? Odpowiedzi na częste pytania i kontakt mailowy z nami."
+    },
+    "privacy": {
+      "title": "Polityka prywatności: bez śledzenia i konta — Florin",
+      "description": "Florin nie zbiera danych osobowych: bez konta, analityki i reklam. Twoje waluty i ustawienia zostają na urządzeniu, a kursy pochodzą prosto z publicznych źródeł."
+    },
+    "terms": {
+      "title": "Warunki korzystania z przelicznika walut — Florin",
+      "description": "Warunki aplikacji Florin od Huntly Digital: kursy walut pochodzą z zewnętrznych źródeł, mają charakter informacyjny i nie są poradą finansową. Obowiązuje EULA Apple."
+    }
+  },
+  "app": {
+    "description": "Przelicznik walut offline na iPhone’a, iPada i Maca: ponad 150 walut, krypto i metale szlachetne, wbudowany kalkulator i skaner cen aparatem."
+  },
+  "imageAlt": "Ikona aplikacji Florin i zrzut ekranu przelicznika walut na iPhonie"
+}

@@ -1,0 +1,174 @@
+---
+import AppStoreButton from "../components/AppStoreButton.astro";
+import Icon from "../components/Icon.astro";
+import ScannerDemo from "../components/ScannerDemo.astro";
+import Screenshot from "../components/Screenshot.astro";
+import TryIt from "../components/TryIt.astro";
+import { kinds, sources } from "../data/sources";
+import { dict, localePath, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = dict(lang);
+
+const featureIcons = [
+  "M4 5h16v4H4zM4 11h16v4H4zM4 17h16v2H4z",
+  "M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM8 7h8M8 12h2M14 12h2M8 16h2M14 16h2",
+  "M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 20h.01M3 3l18 18",
+  "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9 8h4.5a2 2 0 0 1 0 4H9zm0 4h5a2 2 0 0 1 0 4H9zM11 6.5V8M11 16v1.5",
+  "M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M16 4v4M10 10v4M18 16v4",
+  "M12 3a9 9 0 1 0 0 18c1 0 1.5-.7 1.5-1.5 0-1.2-1-1.5-1-2.5 0-.8.7-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.1-4-7.5-9-7.5zM7.5 11h.01M10 7.5h.01M15 7.5h.01",
+];
+/** The app's name on the App Store, shown once under its icon like a store listing. */
+const APP_NAME = "Florin: Currency Converter";
+const lockIcon = "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3";
+---
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1>
+        <span class="eyebrow">{t.hero.eyebrow}</span>{" "}
+        {
+          t.hero.title.split("\n").map((line, index) => (
+            <span>
+              {index > 0 && <br />}
+              {line}
+            </span>
+          ))
+        }
+      </h1>
+      <p class="lede">{t.hero.lede}</p>
+      <AppStoreButton lang={lang} large campaign="site-hero" />
+      <p class="note">{t.hero.note}</p>
+    </div>
+    <ScannerDemo lang={lang} />
+  </div>
+</section>
+
+<section class="section" id="scanner">
+  <div class="container">
+    <header class="section-header reveal">
+      <p class="eyebrow">{t.scanner.eyebrow}</p>
+      <h2>{t.scanner.title}</h2>
+    </header>
+    <ol class="feature-grid steps">
+      {
+        t.scanner.steps.map((step, index) => (
+          <li class="card feature reveal" style={`--d: ${index}`}>
+            <span class="feature-icon">{index + 1}</span>
+            <h3>{step.title}</h3>
+            <p>{step.text}</p>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="fine-print steps-note">{t.scanner.note}</p>
+  </div>
+</section>
+
+<TryIt lang={lang} />
+
+<section class="section" id="features">
+  <div class="container">
+    <header class="section-header reveal">
+      <h2>{t.features.title}</h2>
+      <p class="lede">{t.features.lede}</p>
+    </header>
+    <div class="feature-grid">
+      {
+        t.features.items.map((item, index) => (
+          <article class="card feature reveal" style={`--d: ${index % 3}`}>
+            <span class="feature-icon">
+              <Icon d={featureIcons[index]} size={24} stroke={1.6} />
+            </span>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section gallery-section">
+  <div class="container">
+    <header class="section-header reveal">
+      <h2>{t.gallery.title}</h2>
+    </header>
+    <div class="gallery">
+      {
+        t.gallery.captions.map((caption, index) => (
+          <figure class="reveal" style={`--d: ${index % 3}`}>
+            <Screenshot class="phone" lang={lang} index={index + 1} alt={caption} />
+            <figcaption>{caption}</figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sources">
+  <div class="container">
+    <header class="section-header reveal">
+      <h2>{t.sources.title}</h2>
+      <p class="lede">{t.sources.lede}</p>
+    </header>
+    <div class="source-grid">
+      {
+        kinds.map((kind, index) => (
+          <article class="card source-card reveal" style={`--d: ${index}`}>
+            <h3>{t.sources.kinds[kind]}</h3>
+            <ul>
+              {sources
+                .filter((source) => source.kinds.includes(kind))
+                .map((source) => (
+                  <li>
+                    <a href={source.url} rel="noopener">
+                      {source.name}
+                    </a>
+                    <span class="source-meta">
+                      {t.sources.frequency[source.frequency]}
+                      {source.defaultFor.includes(kind) && <em class="badge">{t.sources.default}</em>}
+                    </span>
+                  </li>
+                ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+    <p class="fine-print">{t.sources.note}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="card privacy-card reveal">
+      <span class="feature-icon"><Icon d={lockIcon} size={24} stroke={1.6} /></span>
+      <div>
+        <h2>{t.privacyTeaser.title}</h2>
+        <p>{t.privacyTeaser.text}</p>
+        <a href={localePath(lang, "/privacy")}>{t.privacyTeaser.link} →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta">
+  <div class="container cta-inner reveal">
+    <img src="/icon.png" alt="" width="88" height="88" loading="lazy" decoding="async" />
+    <p class="cta-name">{APP_NAME}</p>
+    <h2>{t.cta.title}</h2>
+    <p class="lede">{t.cta.text}</p>
+    <AppStoreButton lang={lang} large campaign="site-cta" />
+  </div>
+</section>
+
+<script>
+  import "../scripts/reveal";
+</script>
