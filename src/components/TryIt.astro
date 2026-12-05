@@ -62,7 +62,7 @@ const swapIcon = "M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4";
       <div class="try-row">
         <div class="try-currency">
           <label for="try-to">{t.tryIt.to}</label>
-          <select id="try-to">{options.map((option) => <option value={option.code} selected={option.code === to}>{option.label}</option>)}</select>
+          <select id="try-to">{options.filter((option) => option.code === to).map((option) => <option value={option.code} selected>{option.label}</option>)}</select>
         </div>
         <label for="try-result" class="visually-hidden">{t.tryIt.result}</label>
         <output id="try-result" class="try-result" for="try-amount try-from try-to" aria-live="polite">{shown.result}</output>
@@ -84,6 +84,11 @@ const swapIcon = "M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4";
     const from = byId<HTMLSelectElement>("try-from");
     const to = byId<HTMLSelectElement>("try-to");
     const swap = card.querySelector<HTMLButtonElement>(".try-swap")!;
+    // The HTML lists the currencies once, in "from" ("to" holds only its preset); copy them over.
+    const chosen = to.value;
+    to.replaceChildren(
+      ...[...from.options].map(({ text, value }) => new Option(text, value, value === chosen, value === chosen)),
+    );
 
     const update = () => {
       const shown = describe(lang, input.value, from.value as Code, to.value as Code);

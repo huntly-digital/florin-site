@@ -2,6 +2,7 @@
 /**
  * Dropdown markup (language, theme); src/scripts/menu.ts makes it work. `up` opens above the button
  * (footer); inside the mobile menu the panel sits in the flow. Options with `href` are real links.
+ * A page renders each kind's options once: menus with `copy` get an empty list that menu.ts fills.
  */
 import Icon from "./Icon.astro";
 
@@ -27,9 +28,11 @@ interface Props {
   options: Option[];
   placement?: "down" | "up";
   columns?: 1 | 2;
+  /** No options in the HTML (search engines would read every label once per copy); menu.ts copies them. */
+  copy?: boolean;
 }
 
-const { kind, id, label, icon, value, options, placement = "down", columns = 1 } = Astro.props;
+const { kind, id, label, icon, value, options, placement = "down", columns = 1, copy = false } = Astro.props;
 const selected = options.find((option) => option.value === value) ?? options[0];
 const check = "M5 12.5l4.5 4.5L19 7.5";
 ---
@@ -51,6 +54,7 @@ const check = "M5 12.5l4.5 4.5L19 7.5";
   </button>
   <ul id={id} class="menu-list" role="listbox" tabindex="-1" aria-label={label} hidden>
     {
+      !copy &&
       options.map((option, index) => {
         const attributes = {
           id: `${id}-${index}`,
